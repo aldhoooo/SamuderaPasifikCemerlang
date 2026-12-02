@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://samuderapasifikcemerlang.com/sitemap.xml
+Sitemap: https://samuderapasifikcemerlang.com/batam/sitemap.xml
+Sitemap: https://samuderapasifikcemerlang.com/kendari/sitemap.xml

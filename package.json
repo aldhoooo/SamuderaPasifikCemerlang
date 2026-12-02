@@ -1,0 +1,11 @@
+{
+  "name": "spc-website-assets",
+  "private": true,
+  "scripts": {
+    "build": "node tools/build-assets.cjs"
+  },
+  "devDependencies": {
+    "clean-css": "5.3.3",
+    "terser": "5.51.2"
+  }
+}

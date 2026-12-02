@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Blog & News | Marine Supplier & Ship Chandler Tips | PT Samudera Pasifik Cemerlang Kendari</title>
+  <meta name="description" content="Artikel, panduan produk, dan tips seputar marine supplier, ship chandler, alat keselamatan kapal, alat navigasi kapal & peralatan kapal dari PT Samudera Pasifik Cemerlang — Kendari, Southeast Sulawesi, Indonesia."/>
+
+  <!-- PWA -->
+  <link rel="manifest" href="manifest.json"/>
+  <meta name="theme-color" content="#0a2d6e"/>
+  <link rel="icon" href="assets/images/icons/favicon.svg" type="image/svg+xml"/>
+  <link rel="icon" href="assets/images/icons/favicon.ico" sizes="any"/>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800;900&family=Open+Sans:wght@400;500;600&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+  <link rel="stylesheet" href="css/style.css?v=1.2"/>
+
+</head>
+<body data-page="blog">
+<div id="topbarMount"></div>
+<div id="headerMount"></div>
+
+<section class="page-hero">
+  <div class="container">
+    <div class="page-hero-inner">
+      <h1 class="page-hero-title"><span data-i18n="blog.hero_label">Blog</span> <span data-i18n="blog.hero_span">&amp; News</span></h1>
+      <nav class="breadcrumb">
+        <a href="index.html">Home</a>
+        <i class="fas fa-chevron-right"></i>
+        <span>Blog</span>
+      </nav>
+    </div>
+  </div>
+</section>
+
+<div class="container">
+  <div class="blog-layout">
+
+    <!-- BLOG MAIN -->
+    <main>
+      <!-- Search + Filter -->
+      <div class="blog-toolbar">
+        <div class="blog-toolbar-search">
+          <input type="text" id="blogSearchInput" data-i18n-placeholder="blog.search_ph" placeholder="Search articles…"/>
+          <button class="search-btn" onclick="blogSearch()"><i class="fas fa-search"></i></button>
+        </div>
+        <div class="tabs-wrap blog-toolbar-tabs">
+          <button class="tab-btn active" data-cat="all"        onclick="filterBlog(this)">All</button>
+          <button class="tab-btn"        data-cat="safety"     onclick="filterBlog(this)">Safety</button>
+          <button class="tab-btn"        data-cat="welding"    onclick="filterBlog(this)" data-i18n="blog.sb_welding">Welding</button>
+          <button class="tab-btn"        data-cat="industry"   onclick="filterBlog(this)">Industry</button>
+          <button class="tab-btn"        data-cat="products"   onclick="filterBlog(this)">Products</button>
+        </div>
+      </div>
+
+      <div class="blog-grid" id="blogGrid">
+        <!-- Injected by JS -->
+      </div>
+
+      <div id="blogEmpty" style="display:none;text-align:center;padding:60px 20px;">
+        <div style="font-size:3rem;margin-bottom:12px;">📭</div>
+        <h3 style="color:var(--color-primary);" data-i18n="blog.empty_t">No articles found</h3>
+        <p style="color:var(--color-text-muted);margin-bottom:20px;" data-i18n="blog.empty_d">Try a different search or category.</p>
+        <button class="btn btn-navy" onclick="resetBlog()"><i class="fas fa-undo"></i> Reset</button>
+      </div>
+
+      <!-- Pagination -->
+      <div class="pagination" id="blogPagination" style="margin-top:var(--space-xl);"></div>
+    </main>
+
+    <!-- SIDEBAR -->
+    <aside class="blog-sidebar">
+
+      <!-- Search -->
+      <div class="sidebar-widget">
+        <div class="sidebar-widget-header"><i class="fas fa-search" style="margin-right:6px;"></i> <span data-i18n="blog.sb_search">Search</span></div>
+        <div class="sidebar-widget-body">
+          <div style="display:flex;gap:6px;">
+            <input type="text" id="sidebarSearch" placeholder="Search articles…" style="flex:1;padding:9px 12px;border:1px solid var(--color-border);border-radius:var(--radius-sm);font-size:.8rem;outline:none;"/>
+            <button onclick="blogSearchSidebar()" style="padding:9px 14px;background:var(--color-primary);border:none;border-radius:var(--radius-sm);color:#fff;cursor:pointer;font-size:.8rem;"><i class="fas fa-search"></i></button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Categories -->
+      <div class="sidebar-widget">
+        <div class="sidebar-widget-header"><i class="fas fa-folder" style="margin-right:6px;"></i> <span data-i18n="blog.sb_cats">Categories</span></div>
+        <div class="sidebar-widget-body">
+          <div style="display:flex;flex-direction:column;gap:4px;">
+            <button onclick="filterBlogById('all')"      class="filter-cat-btn active" id="sc-all" data-i18n="blog.sb_all">All Posts</button>
+            <button onclick="filterBlogById('safety')"   class="filter-cat-btn" id="sc-safety" data-i18n="blog.sb_safety">Marine Safety</button>
+            <button onclick="filterBlogById('welding')"  class="filter-cat-btn" id="sc-welding">Welding</button>
+            <button onclick="filterBlogById('lifting')"  class="filter-cat-btn" id="sc-lifting" data-i18n="blog.sb_lifting">Lifting Equipment</button>
+            <button onclick="filterBlogById('industry')" class="filter-cat-btn" id="sc-industry" data-i18n="blog.sb_industry">Industry News</button>
+            <button onclick="filterBlogById('products')" class="filter-cat-btn" id="sc-products" data-i18n="blog.sb_products">Product Guides</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Recent Posts -->
+      <div class="sidebar-widget">
+        <div class="sidebar-widget-header"><i class="fas fa-clock" style="margin-right:6px;"></i> <span data-i18n="blog.recent">Recent Posts</span></div>
+        <div class="sidebar-widget-body">
+          <div id="recentPosts"></div>
+        </div>
+      </div>
+
+      <!-- WhatsApp CTA -->
+      <div class="wa-inquiry-widget">
+        <i class="fab fa-whatsapp"></i>
+        <h4 data-i18n="blog.wa_advice_t">Need Expert Advice?</h4>
+        <p data-i18n="blog.wa_advice_d">Chat with our marine equipment specialists on WhatsApp for technical guidance.</p>
+        <a href="https://wa.me/6281268577849" target="_blank" class="btn btn-whatsapp" id="ctaWaBtnBlogWidget" style="width:100%;justify-content:center;">
+          <i class="fab fa-whatsapp"></i> <span data-i18n="blog.wa_chat">Chat Now</span>
+        </a>
+      </div>
+
+      <!-- Tag Cloud -->
+      <div class="sidebar-widget">
+        <div class="sidebar-widget-header"><i class="fas fa-tags" style="margin-right:6px;"></i> <span data-i18n="blog.tags_header">Tags</span></div>
+        <div class="sidebar-widget-body">
+          <div class="tag-cloud">
+            <a href="#">SOLAS</a><a href="#">Life Jackets</a><a href="#">MIG Welding</a>
+            <a href="#">Marine Safety</a><a href="#">Indonesia Maritime</a><a href="#">Fire Safety</a>
+            <a href="#">Navigation</a><a href="#">Loctite</a><a href="#">WEICON</a>
+            <a href="#">Lifting</a><a href="#">Offshore</a><a href="#">Sulawesi</a>
+          </div>
+        </div>
+      </div>
+
+    </aside>
+  </div>
+</div>
+
+<!-- CTA -->
+<section class="cta-section" style="margin-top:var(--space-2xl);">
+  <div class="container" style="position:relative;z-index:1;text-align:center;">
+    <h2 class="cta-title" data-i18n="blog.cta_title">Want to Source Marine Products?</h2>
+    <p class="cta-desc" data-i18n="blog.cta_desc">Browse our full product catalogue or send us an enquiry on WhatsApp.</p>
+    <div class="cta-actions">
+      <a href="shop.html" class="btn btn-primary"><i class="fas fa-boxes"></i> <span data-i18n="blog.cta_browse">Browse Products</span></a>
+      <a href="https://wa.me/6281268577849" target="_blank" class="btn btn-whatsapp" id="ctaWaBtnBlogCta"><i class="fab fa-whatsapp"></i> <span data-i18n="blog.cta_wa">WhatsApp Us</span></a>
+    </div>
+  </div>
+</section>
+
+<div id="footerMount"></div>
+<div id="cartMount"></div>
+<script src="js/lang/en.js?v=1.2"></script>
+<script src="js/lang/id.js?v=1.2"></script>
+<script src="js/lang/i18n.js?v=1.2"></script>
+<script src="js/products.js?v=1.2"></script>
+<script src="js/components.js?v=1.2"></script>
+<script src="js/main.js?v=1.2"></script>
+<script>
+const BLOG_URLS = {
+  "b001": "blog/b20260305/panduan-lengkap-alat-navigasi-kapal-fungsi-dan-cara-memilihnya.html",
+  "b002": "blog/b20260318/alat-keselamatan-wajib-di-kapal-panduan-lengkap-untuk-pemilik-dan-operator-kapal.html",
+  "b003": "blog/b20260402/mengenal-alat-komunikasi-kapal-dari-radio-vhf-hingga-komunikasi-satelit.html",
+  "b004": "blog/b20260414/tips-pengadaan-suku-cadang-dan-logistik-skala-besar-agar-lebih-hemat-bagi-perusahaan-pelayaran.html",
+  "b005": "blog/b20260428/mengenal-jenis-jenis-bollard-bolder-dermaga-untuk-menjaga-keamanan-sandar-kapal.html",
+  "b006": "blog/b20260512/si-kecil-berotot-mengapa-tugboat-mampu-menarik-kapal-raksasa.html"
+};
+const BLOG_POSTS = [
+  {
+    id:'b001', cat:'products', image:'assets/images/blog/b001-navigasi.webp',
+    title:'Panduan Lengkap Alat Navigasi Kapal: Fungsi dan Cara Memilihnya',
+    excerpt:'Dari kompas hingga radar dan GPS, kenali fungsi masing-masing alat navigasi kapal serta cara memilih yang sesuai kebutuhan armada Anda.',
+    date:'5 Mar 2026', author:'SPC Team', readTime:'6 min read',
+  },
+  {
+    id:'b002', cat:'safety', image:'assets/images/blog/cat-safety.webp',
+    title:'Alat Keselamatan Wajib di Kapal: Panduan Lengkap untuk Pemilik dan Operator Kapal',
+    excerpt:'Life jacket, lifebuoy, hingga alat pemadam api — kenali kelengkapan keselamatan yang wajib ada di atas kapal sesuai standar SOLAS.',
+    date:'18 Mar 2026', author:'SPC Team', readTime:'6 min read',
+  },
+  {
+    id:'b003', cat:'products', image:'assets/images/blog/b003-komunikasi.webp',
+    title:'Mengenal Alat Komunikasi Kapal: Dari Radio VHF hingga Komunikasi Satelit',
+    excerpt:'Komunikasi yang andal adalah kunci keselamatan pelayaran. Simak jenis-jenis alat komunikasi kapal dan fungsinya masing-masing.',
+    date:'2 Apr 2026', author:'SPC Team', readTime:'5 min read',
+  },
+  {
+    id:'b004', cat:'industry', image:'assets/images/blog/b004-logistik.webp',
+    title:'Tips Pengadaan Suku Cadang & Logistik Skala Besar agar Lebih Hemat bagi Perusahaan Pelayaran',
+    excerpt:'Pengadaan suku cadang dan logistik dalam jumlah besar bisa jadi lebih hemat jika dikelola dengan strategi yang tepat.',
+    date:'14 Apr 2026', author:'SPC Team', readTime:'5 min read',
+  },
+  {
+    id:'b005', cat:'safety', image:'assets/images/blog/b005-bollard.webp',
+    title:'Mengenal Jenis-Jenis Bollard (Bolder) Dermaga untuk Menjaga Keamanan Sandar Kapal',
+    excerpt:'Bollard dermaga berperan penting menjaga kapal tetap aman saat bersandar. Kenali jenis-jenisnya dan fungsinya masing-masing.',
+    date:'28 Apr 2026', author:'SPC Team', readTime:'5 min read',
+  },
+  {
+    id:'b006', cat:'industry', image:'assets/images/blog/b006-tugboat.webp',
+    title:'"Si Kecil Berotot": Mengapa Tugboat Mampu Menarik Kapal Raksasa?',
+    excerpt:'Meski berukuran kecil, tugboat mampu menarik kapal kargo raksasa. Ini rahasia di balik tenaga luar biasa kapal tunda tersebut.',
+    date:'12 May 2026', author:'SPC Team', readTime:'4 min read',
+  },
+];
+
+const POSTS_PER_PAGE = 6;
+let blogPage     = 1;
+let filteredPosts = [...BLOG_POSTS];
+let blogCat      = 'all';
+
+function renderBlogs() {
+  const grid  = document.getElementById('blogGrid');
+  const empty = document.getElementById('blogEmpty');
+
+  if (!filteredPosts.length) {
+    grid.innerHTML = '';
+    empty.style.display = 'block';
+    document.getElementById('blogPagination').innerHTML = '';
+    return;
+  }
+
+  empty.style.display = 'none';
+  const start = (blogPage - 1) * POSTS_PER_PAGE;
+  const page  = filteredPosts.slice(start, start + POSTS_PER_PAGE);
+
+  grid.innerHTML = page.map(p => `
+    <article class="blog-card reveal">
+      <div class="blog-img" style="${p.image ? 'padding:0;' : ''}">
+        ${p.image ? `<img src="${p.image}" alt="${p.title}" style="width:100%;height:100%;object-fit:cover;">` : p.emoji}
+        <span class="blog-cat-tag">${p.cat.toUpperCase()}</span>
+      </div>
+      <div class="blog-body">
+        <div class="blog-meta">
+          <span><i class="fas fa-calendar-alt"></i> ${p.date}</span>
+          <span><i class="fas fa-user"></i> ${p.author}</span>
+          <span><i class="fas fa-clock"></i> ${p.readTime}</span>
+        </div>
+        <a href="${BLOG_URLS[p.id]}"><h2 class="blog-title">${p.title}</h2></a>
+        <p class="blog-excerpt">${p.excerpt}</p>
+        <a href="${BLOG_URLS[p.id]}" class="blog-read-more">
+          Read More <i class="fas fa-arrow-right"></i>
+        </a>
+      </div>
+    </article>`).join('');
+
+  renderBlogPagination();
+  if (typeof initReveal === 'function') initReveal();
+}
+
+function renderBlogPagination() {
+  const total = Math.ceil(filteredPosts.length / POSTS_PER_PAGE);
+  const pag = document.getElementById('blogPagination');
+  if (total <= 1) { pag.innerHTML = ''; return; }
+  let html = `<button class="page-btn" onclick="goBlogPage(${blogPage-1})" ${blogPage===1?'disabled':''}><i class="fas fa-chevron-left"></i></button>`;
+  for (let i = 1; i <= total; i++) {
+    html += `<button class="page-btn ${i===blogPage?'active':''}" onclick="goBlogPage(${i})">${i}</button>`;
+  }
+  html += `<button class="page-btn" onclick="goBlogPage(${blogPage+1})" ${blogPage===total?'disabled':''}><i class="fas fa-chevron-right"></i></button>`;
+  pag.innerHTML = html;
+}
+
+function goBlogPage(n) {
+  const total = Math.ceil(filteredPosts.length / POSTS_PER_PAGE);
+  if (n < 1 || n > total) return;
+  blogPage = n;
+  renderBlogs();
+  document.querySelector('.blog-layout').scrollIntoView({ behavior:'smooth', block:'start' });
+}
+
+function filterBlog(btn) {
+  document.querySelectorAll('.tabs-wrap .tab-btn').forEach(b => b.classList.remove('active'));
+  btn.classList.add('active');
+  filterBlogById(btn.dataset.cat);
+}
+
+function filterBlogById(cat) {
+  blogCat = cat;
+  blogPage = 1;
+  filteredPosts = cat === 'all' ? [...BLOG_POSTS] : BLOG_POSTS.filter(p => p.cat === cat);
+  document.querySelectorAll('[id^="sc-"]').forEach(b => b.classList.remove('active'));
+  const sc = document.getElementById(`sc-${cat}`);
+  if (sc) sc.classList.add('active');
+  renderBlogs();
+}
+
+function blogSearch() {
+  const q = document.getElementById('blogSearchInput').value.trim().toLowerCase();
+  if (!q) { filteredPosts = [...BLOG_POSTS]; } else {
+    filteredPosts = BLOG_POSTS.filter(p =>
+      p.title.toLowerCase().includes(q) || p.excerpt.toLowerCase().includes(q) || p.cat.includes(q)
+    );
+  }
+  blogPage = 1;
+  renderBlogs();
+}
+
+function blogSearchSidebar() {
+  const q = document.getElementById('sidebarSearch').value.trim().toLowerCase();
+  document.getElementById('blogSearchInput').value = q;
+  blogSearch();
+}
+
+function resetBlog() {
+  filteredPosts = [...BLOG_POSTS];
+  blogPage = 1;
+  document.getElementById('blogSearchInput').value = '';
+  renderBlogs();
+}
+
+function renderRecentPosts() {
+  document.getElementById('recentPosts').innerHTML = BLOG_POSTS.slice(0, 5).map(p => `
+    <div class="recent-post">
+      <div class="recent-post-img" style="${p.image ? 'overflow:hidden;' : ''}">${p.image ? `<img src="${p.image}" alt="${p.title}" style="width:100%;height:100%;object-fit:cover;">` : p.emoji}</div>
+      <div>
+        <a href="${BLOG_URLS[p.id]}" class="recent-post-title">${p.title}</a>
+        <div class="recent-post-date"><i class="fas fa-calendar-alt" style="color:var(--color-accent);font-size:.6rem;"></i> ${p.date}</div>
+      </div>
+    </div>`).join('');
+}
+
+document.getElementById('blogSearchInput').addEventListener('keydown', e => e.key === 'Enter' && blogSearch());
+document.getElementById('sidebarSearch').addEventListener('keydown', e => e.key === 'Enter' && blogSearchSidebar());
+
+document.addEventListener('DOMContentLoaded', () => {
+  renderBlogs();
+  renderRecentPosts();
+});
+</script>
+</body>
+</html>

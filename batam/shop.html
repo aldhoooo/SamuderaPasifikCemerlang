@@ -1,0 +1,398 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Shop — Marine Supplier, Ship Chandler & Ship Supply Products | PT Samudera Pasifik Cemerlang</title>
+  <meta name="description" content="Belanja 2000+ produk marine, safety equipment, deck equipment, mooring equipment & navigational equipment dari marine supplier & ship chandler terpercaya di Batam. Terpal kapal tongkang, life jacket, lifebuoy, anchor chain, tali kapal, jangkar kapal, shackle, wire sling, zinc anode, valve marine, grease, oli kapal, filter kapal, aki kapal & cat Chugoku. Bersertifikat SOLAS, IMO, MED. Pengiriman cepat ke seluruh Kepulauan Riau."/>
+
+  <!-- PWA -->
+  <link rel="manifest" href="manifest.json"/>
+  <meta name="theme-color" content="#0a2d6e"/>
+  <link rel="icon" href="assets/images/icons/favicon.svg" type="image/svg+xml"/>
+  <link rel="icon" href="assets/images/icons/favicon.ico" sizes="any"/>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800;900&family=Open+Sans:wght@400;500;600&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+  <link rel="stylesheet" href="css/style.css?v=1.0.1"/>
+
+
+</head>
+<body data-page="shop">
+
+<div id="topbarMount"></div>
+<div id="headerMount"></div>
+
+<!-- PAGE HERO -->
+<section class="page-hero">
+  <div class="container">
+    <div class="page-hero-inner">
+      <h1 class="page-hero-title"><span data-i18n="shop.hero_label">Our</span> <span data-i18n="shop.hero_span">Products</span></h1>
+      <nav class="breadcrumb">
+        <a href="index.html">Home</a>
+        <i class="fas fa-chevron-right"></i>
+        <span id="breadcrumbCat" data-i18n="shop.breadcrumb">All Products</span>
+      </nav>
+    </div>
+  </div>
+</section>
+
+  <!-- Mobile sidebar toggle (shown < 1000px) -->
+  <div class="container" style="padding-top:var(--space-lg);">
+    <button class="shop-sidebar-toggle" id="shopSidebarToggle">
+      <i class="fas fa-filter"></i> Filter Products
+      <i class="fas fa-chevron-right" style="margin-left:auto;"></i>
+    </button>
+  </div>
+<!-- SHOP LAYOUT -->
+<div class="container">
+  <div class="shop-layout">
+
+    <!-- SIDEBAR -->
+    <aside class="shop-sidebar">
+
+      <!-- Sidebar close (mobile) -->
+      <div class="shop-sidebar-close" id="shopSidebarClose-wrap">
+        <h3 data-i18n="shop.filter_btn">Filter Products</h3>
+        <button id="shopSidebarClose"><i class="fas fa-times"></i></button>
+      </div>
+      <!-- Category Filter -->
+      <div class="filter-widget">
+        <div class="filter-widget-header">
+          <span><i class="fas fa-filter" style="margin-right:6px;"></i> <span data-i18n="shop.cat_header">Categories</span></span>
+          <i class="fas fa-chevron-down"></i>
+        </div>
+        <div class="filter-widget-body">
+          <div class="filter-cat-list" id="catFilterList">
+            <!-- Injected by JS -->
+          </div>
+        </div>
+      </div>
+
+      <!-- Tag Cloud -->
+      <div class="filter-widget">
+        <div class="filter-widget-header">
+          <span><i class="fas fa-tags" style="margin-right:6px;"></i> <span data-i18n="shop.tags_header">Popular Tags</span></span>
+          <i class="fas fa-chevron-down"></i>
+        </div>
+        <div class="filter-widget-body">
+          <div class="filter-tags" id="tagCloud">
+            <!-- Injected by JS -->
+          </div>
+        </div>
+      </div>
+
+      <!-- WhatsApp Widget -->
+      <div class="wa-inquiry-widget">
+        <i class="fab fa-whatsapp"></i>
+        <h4 data-i18n="shop.wa_help_t">Need Help Choosing?</h4>
+        <p data-i18n="shop.wa_help_d">Chat with our marine equipment experts on WhatsApp for a fast, personalized recommendation.</p>
+        <a href="https://wa.me/6281268577849?text=Hello!%20I%20need%20help%20choosing%20a%20product." target="_blank" class="btn btn-whatsapp" id="ctaWaBtnShop" style="width:100%;justify-content:center;">
+          <i class="fab fa-whatsapp"></i> Chat Now
+        </a>
+      </div>
+    </aside>
+
+    <!-- MAIN CONTENT -->
+    <main class="shop-main">
+      <!-- Toolbar -->
+      <div class="shop-toolbar">
+        <div class="shop-results-count" id="resultsCount"><strong>0</strong> products found</div>
+        <div class="shop-controls">
+          <select class="sort-select" id="sortSelect" onchange="sortProducts()">
+            <option value="default" data-i18n="shop.sort_default">Default Sorting</option>
+            <option value="name-az" data-i18n="shop.sort_az">Name A → Z</option>
+            <option value="name-za" data-i18n="shop.sort_za">Name Z → A</option>
+            <option value="price-low" data-i18n="shop.sort_pl">Price: Low → High</option>
+            <option value="price-high" data-i18n="shop.sort_ph">Price: High → Low</option>
+          </select>
+          <div class="view-toggle">
+            <button class="view-btn active" id="gridViewBtn" onclick="setView('grid')" title="Grid view"><i class="fas fa-th"></i></button>
+            <button class="view-btn"        id="listViewBtn" onclick="setView('list')" title="List view"><i class="fas fa-list"></i></button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Search bar for shop -->
+      <div style="margin-bottom:var(--space-lg);">
+        <div class="shop-search-bar">
+          <input type="text" id="shopSearchInput" data-i18n-placeholder="shop.search_ph" placeholder="Search products by name, category or keyword..." style="background:var(--color-white);"/>
+          <button class="search-btn" onclick="shopSearch()"><i class="fas fa-search"></i></button>
+        </div>
+      </div>
+
+      <!-- Products Grid -->
+      <div class="products-grid" id="shopGrid">
+        <!-- Injected by JS -->
+      </div>
+
+      <!-- Empty state -->
+      <div id="emptyState" style="display:none;text-align:center;padding:60px 20px;">
+        <div style="font-size:4rem;margin-bottom:16px;">🔍</div>
+        <h3 style="color:var(--color-primary);margin-bottom:8px;" data-i18n="shop.no_found">No products found</h3>
+        <p style="color:var(--color-text-muted);margin-bottom:24px;">Try a different search term or category.</p>
+        <button class="btn btn-navy" onclick="resetFilters()"><i class="fas fa-undo"></i> Reset Filters</button>
+      </div>
+
+      <!-- Pagination -->
+      <div class="pagination" id="pagination"></div>
+    </main>
+
+  </div>
+</div>
+
+<!-- CTA strip -->
+<section style="background:var(--color-off-white);padding:var(--space-xl) 0;border-top:1px solid var(--color-light-gray);">
+  <div class="container" style="text-align:center;">
+    <p style="font-family:Montserrat,sans-serif;font-size:1rem;font-weight:700;color:var(--color-primary);margin-bottom:12px;">Can't find what you're looking for?</p>
+    <p style="font-size:.875rem;color:var(--color-text-muted);margin-bottom:20px;">We source thousands of marine and industrial products. Contact us with your requirement.</p>
+    <a href="https://wa.me/6281268577849" target="_blank" class="btn btn-whatsapp" id="ctaWaBtnShopStrip"><i class="fab fa-whatsapp"></i> Send Your Requirement on WhatsApp</a>
+  </div>
+</section>
+
+<div id="footerMount"></div>
+<div id="cartMount"></div>
+
+<script src="js/lang/en.js?v=1.0.1"></script>
+<script src="js/lang/id.js?v=1.0.1"></script>
+<script src="js/lang/i18n.js?v=1.0.1"></script>
+<script src="js/products.js?v=1.0.1"></script>
+<script src="js/components.js?v=1.0.1"></script>
+<script src="js/main.js?v=1.0.1"></script>
+<script>
+/* ── Shop Page Logic ───────────────────────────────────── */
+const ITEMS_PER_PAGE = 12;
+let currentPage  = 1;
+let filteredList = [...PRODUCTS];
+let currentCat   = 'all';
+let currentTag   = '';
+let currentSort  = 'default';
+let searchQuery  = '';
+
+function init() {
+  // Read URL params
+  const params = new URLSearchParams(window.location.search);
+  currentCat  = params.get('cat') || 'all';
+  searchQuery = params.get('q')   || '';
+  if (searchQuery) document.getElementById('shopSearchInput').value = searchQuery;
+
+  // Update breadcrumb
+  const catMeta = CATEGORIES.find(c => c.id === currentCat);
+  if (catMeta) document.getElementById('breadcrumbCat').textContent = catMeta.label;
+
+  renderCatFilter();
+  renderTagCloud();
+  applyFilters();
+}
+
+function renderCatFilter() {
+  const list = document.getElementById('catFilterList');
+  const parents = CATEGORIES.filter(c => c.parent === null);
+  list.innerHTML = parents.map(parent => {
+    const subs = CATEGORIES.filter(c => c.parent === parent.id);
+    const isParentActive = currentCat === parent.id || subs.some(s => s.id === currentCat);
+    const subsHtml = subs.length ? `
+      <div class="filter-subcat-list ${isParentActive ? 'open' : ''}">
+        ${subs.map(sub => `
+          <button class="filter-subcat-btn ${currentCat === sub.id ? 'active' : ''}"
+                  onclick="setCat('${sub.id}')">
+            <span class="filter-subcat-dash">—</span>${sub.label}
+          </button>`).join('')}
+      </div>` : '';
+    if (parent.id === 'all') {
+      return `<button class="filter-cat-btn ${currentCat === 'all' ? 'active' : ''}"
+                      onclick="setCat('all')">
+                ${parent.icon ? parent.icon + ' ' : ''}${parent.label}
+              </button>`;
+    }
+    return `
+      <div class="filter-cat-group">
+        <button class="filter-cat-btn ${isParentActive ? 'active' : ''}"
+                onclick="toggleParentCat('${parent.id}')">
+          <span class="filter-cat-label">${parent.icon ? parent.icon + ' ' : ''}${parent.label}</span>
+          <i class="fas fa-chevron-${isParentActive ? 'down' : 'right'} filter-cat-arrow"></i>
+        </button>
+        ${subsHtml}
+      </div>`;
+  }).join('');
+}
+
+function toggleParentCat(parentId) {
+  const group = [...document.querySelectorAll('.filter-cat-group')].find(g =>
+    g.querySelector('.filter-cat-btn')?.getAttribute('onclick')?.includes(`'${parentId}'`)
+  );
+  if (!group) return;
+  const subList = group.querySelector('.filter-subcat-list');
+  const arrow = group.querySelector('.filter-cat-arrow');
+  const btn = group.querySelector('.filter-cat-btn');
+  if (subList) {
+    const isOpen = subList.classList.toggle('open');
+    arrow?.classList.toggle('fa-chevron-right', !isOpen);
+    arrow?.classList.toggle('fa-chevron-down', isOpen);
+    if (!isOpen && CATEGORIES.find(c => c.parent === parentId && c.id === currentCat)) {
+      setCat(parentId === 'all' ? 'all' : parentId);
+    }
+  }
+}
+
+function renderTagCloud() {
+  const allTags = [...new Set(PRODUCTS.flatMap(p => p.tags))].slice(0, 20);
+  document.getElementById('tagCloud').innerHTML = allTags.map(t =>
+    `<button class="filter-tag ${currentTag===t?'active':''}" onclick="setTag('${t}')">${t}</button>`
+  ).join('');
+}
+
+function setCat(cat) {
+  currentCat = cat; currentPage = 1; currentTag = '';
+  const meta = CATEGORIES.find(c => c.id === cat);
+  document.getElementById('breadcrumbCat').textContent = meta?.label || 'All Products';
+  renderCatFilter();
+  applyFilters();
+}
+
+function setTag(tag) {
+  currentTag = currentTag === tag ? '' : tag;
+  currentPage = 1;
+  renderTagCloud();
+  applyFilters();
+}
+
+function shopSearch() {
+  searchQuery = document.getElementById('shopSearchInput').value.trim().toLowerCase();
+  currentPage = 1;
+  applyFilters();
+}
+document.getElementById('shopSearchInput').addEventListener('keydown', e => e.key==='Enter' && shopSearch());
+
+function sortProducts() {
+  currentSort = document.getElementById('sortSelect').value;
+  currentPage = 1;
+  applyFilters();
+}
+
+function applyFilters() {
+  // Collect all category ids to match (parent = match all its subcategories)
+  const subIds = CATEGORIES.filter(c => c.parent === currentCat).map(c => c.id);
+  const matchCats = subIds.length ? subIds : (currentCat !== 'all' ? [currentCat] : null);
+
+  filteredList = PRODUCTS.filter(p => {
+    if (matchCats && !matchCats.includes(p.cat)) return false;
+    if (currentTag && !p.tags.includes(currentTag)) return false;
+    if (searchQuery && !p.name.toLowerCase().includes(searchQuery) && !p.short.toLowerCase().includes(searchQuery) && !p.tags.some(t=>t.includes(searchQuery))) return false;
+    return true;
+  });
+
+  // Sort
+  if (currentSort === 'name-az')    filteredList.sort((a,b) => a.name.localeCompare(b.name));
+  if (currentSort === 'name-za')    filteredList.sort((a,b) => b.name.localeCompare(a.name));
+  if (currentSort === 'price-low')  filteredList.sort((a,b) => (a.price==='POA'?99999:+a.price) - (b.price==='POA'?99999:+b.price));
+  if (currentSort === 'price-high') filteredList.sort((a,b) => (b.price==='POA'?-1:+b.price) - (a.price==='POA'?-1:+a.price));
+
+  renderProducts();
+  renderPagination();
+}
+
+function resetFilters() {
+  currentCat = 'all'; currentTag = ''; searchQuery = ''; currentPage = 1;
+  document.getElementById('shopSearchInput').value = '';
+  document.getElementById('sortSelect').value = 'default';
+  renderCatFilter(); renderTagCloud(); applyFilters();
+}
+
+function renderProducts() {
+  const grid = document.getElementById('shopGrid');
+  const empty = document.getElementById('emptyState');
+  const count = document.getElementById('resultsCount');
+  count.innerHTML = `<strong>${filteredList.length}</strong> product${filteredList.length!==1?'s':''} found`;
+
+  if (!filteredList.length) { grid.innerHTML = ''; empty.style.display = 'block'; return; }
+  empty.style.display = 'none';
+
+  const start = (currentPage - 1) * ITEMS_PER_PAGE;
+  const page  = filteredList.slice(start, start + ITEMS_PER_PAGE);
+  const isListView = grid.classList.contains('list-view');
+
+  grid.innerHTML = page.map(p => {
+    const badgeHtml = p.badge ? `<div class="product-badges"><span class="badge badge-${p.badge}">${p.badgeLabel}</span></div>` : '';
+    const priceHtml = p.price === 'POA'
+      ? `<span class="price-poa">Price on Application</span>`
+      : `<span class="price-current">AED ${parseFloat(p.price).toFixed(2)}</span>${p.oldPrice ? `<span class="price-old">AED ${parseFloat(p.oldPrice).toFixed(2)}</span>` : ''}`;
+
+    return `
+      <div class="product-card"
+           data-id="${p.id}" data-name="${p.name.replace(/"/g,'&quot;')}"
+           data-price="${p.price}" data-category="${p.cat}" data-emoji="${p.emoji}">
+        ${badgeHtml}
+        <div class="product-img-wrap">
+          <div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font-size:${isListView?'3rem':'4rem'};background:linear-gradient(135deg,#f0f5ff,#e8f0fe);">${p.emoji}</div>
+          <div class="product-actions-overlay">
+            <button class="overlay-btn btn-primary" onclick="addToCart(this.closest('.product-card'))">${T("shop.add_inquiry")}</button>
+            <a href="produk/${getProductSlug(p)}/" class="overlay-btn btn-navy" style="background:#071f4e;color:#fff;text-decoration:none;">${T("shop.quick_view")}</a>
+          </div>
+        </div>
+        <div class="product-body">
+          <div class="product-category-tag">${p.cat.toUpperCase()}</div>
+          <a href="produk/${getProductSlug(p)}/"><h3 class="product-name">${p.name}</h3></a>
+          <p class="product-desc">${getLocalizedDesc(p)}</p>
+          <div class="product-footer">
+            <div class="price-wrap">${priceHtml}</div>
+            <button class="add-to-cart-btn" onclick="addToCart(this.closest('.product-card'))"><i class="fas fa-plus"></i> ${T("shop.add")}</button>
+          </div>
+        </div>
+      </div>`;
+  }).join('');
+}
+
+function renderPagination() {
+  const total = Math.ceil(filteredList.length / ITEMS_PER_PAGE);
+  const pag = document.getElementById('pagination');
+  if (total <= 1) { pag.innerHTML = ''; return; }
+
+  let html = `<button class="page-btn" onclick="goPage(${currentPage-1})" ${currentPage===1?'disabled':''}>
+    <i class="fas fa-chevron-left"></i></button>`;
+
+  for (let i = 1; i <= total; i++) {
+    if (i === 1 || i === total || Math.abs(i - currentPage) <= 1) {
+      html += `<button class="page-btn ${i===currentPage?'active':''}" onclick="goPage(${i})">${i}</button>`;
+    } else if (Math.abs(i - currentPage) === 2) {
+      html += `<span class="page-btn ellipsis">…</span>`;
+    }
+  }
+
+  html += `<button class="page-btn" onclick="goPage(${currentPage+1})" ${currentPage===total?'disabled':''}>
+    <i class="fas fa-chevron-right"></i></button>`;
+  pag.innerHTML = html;
+}
+
+function goPage(n) {
+  const total = Math.ceil(filteredList.length / ITEMS_PER_PAGE);
+  if (n < 1 || n > total) return;
+  currentPage = n;
+  renderProducts();
+  renderPagination();
+  document.querySelector('.shop-main').scrollIntoView({ behavior: 'smooth', block: 'start' });
+}
+
+function setView(v) {
+  const grid = document.getElementById('shopGrid');
+  grid.classList.toggle('list-view', v === 'list');
+  document.getElementById('gridViewBtn').classList.toggle('active', v === 'grid');
+  document.getElementById('listViewBtn').classList.toggle('active', v === 'list');
+  renderProducts();
+}
+
+// Collapsible filter widgets
+document.querySelectorAll('.filter-widget-header').forEach(h => {
+  h.addEventListener('click', () => h.closest('.filter-widget').classList.toggle('collapsed'));
+});
+
+document.addEventListener('DOMContentLoaded', init);
+
+// Keep product-desc text in sync with the EN/ID lang switcher
+document.addEventListener('langchange', () => {
+  renderProducts();
+});
+</script>
+</body>
+</html>

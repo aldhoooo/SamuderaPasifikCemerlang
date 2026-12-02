@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://samuderapasifikcemerlang.com/batam/sitemap.xml
