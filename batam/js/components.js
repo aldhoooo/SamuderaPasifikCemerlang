@@ -13,7 +13,7 @@ const SITE = {
   // phoneWA2: '628117753350',
   waDisplay: '+62 823 1299 3232',
   // waDisplay2: '+62 811 7753 350',
-  email:   'sales.spc2222@gmail.com',
+  email:   'salesspcbatam2222@gmail.com',
   address: 'Ruko Modern White Sand, Blok 4 No. 8 & 9, Sadai, Kec. Bengkong, Batam City, Riau Islands, Indonesia 29444',
   hours:   'Mon–Fri: 8:00 AM – 5:00 PM | Sat: 8:00 AM – 12:00 PM',
   socials: {
@@ -357,7 +357,7 @@ function renderCartSidebar() {
   </div>
   <a class="wa-float" title="Chat on WhatsApp" aria-label="Chat on WhatsApp" id="waFloat">
     <i class="fab fa-whatsapp"></i>
-    <span class="wa-float-count">2</span>
+    <span class="wa-float-count">1</span>
   </a>
 </div>
 
