@@ -96,7 +96,7 @@ const CartUI = {
   },
 
   toggleWaMenu(e) {
-    if (!cart.items.length) { showToast('Your inquiry list is empty!', 'error'); return; }
+    if (!cart.items.length) { showToast(window.T ? T('product.empty_inquiry') : 'Your inquiry list is empty!', 'error'); return; }
     e.stopPropagation();
     document.getElementById('cartWaMenu')?.classList.toggle('open');
   },
@@ -125,7 +125,7 @@ const CartUI = {
   },
 
   sendWA(phone) {
-    if (!cart.items.length) { showToast('Your inquiry list is empty!', 'error'); return; }
+    if (!cart.items.length) { showToast(window.T ? T('product.empty_inquiry') : 'Your inquiry list is empty!', 'error'); return; }
     window.open(cart.buildWAMessage(phone), '_blank');
   }
 };
@@ -157,11 +157,11 @@ function addToCart(el) {
   const btn = el.classList.contains('add-to-cart-btn') ? el : card.querySelector('.add-to-cart-btn');
   if (btn) {
     const orig = btn.innerHTML;
-    btn.innerHTML = '<i class="fas fa-check"></i> Added!';
+    btn.innerHTML = '<i class="fas fa-check"></i> ' + (window.T ? T('product.inquiry_added') : 'Added!');
     btn.classList.add('in-cart'); btn.disabled = true;
     setTimeout(() => { btn.innerHTML = orig; btn.classList.remove('in-cart'); btn.disabled = false; }, 2000);
   }
-  showToast(`${product.name.substring(0, 40)}… added to inquiry`);
+  showToast(`${product.name.substring(0, 40)}… ${window.T ? T('product.added_to_inquiry') : 'added to inquiry'}`);
   CartUI.open();
 }
 

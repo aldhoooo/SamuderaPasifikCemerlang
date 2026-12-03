@@ -5,7 +5,7 @@
 const PRODUCTS = [
   /* ── ANCHOR CHAINS & SHACKLES ───────────────────────────────────────── */
   {
-    id: 'tc-anchor-0408', name: 'Chain Galvanis – Rantai Galvanis',
+    id: 'tc-anchor-0408', name: 'Chain Galvanis – Rantai Galvanis', nameEN: "Galvanized Chain", nameID: "Rantai Galvanis",
     short: 'Chain Galvanis digunakan untuk pengikatan, pengamanan, penarikan, dan berbagai kebutuhan industri maupun kelautan.',
     descEN: 'Galvanized Chain is used for securing, fastening, towing, and general industrial or marine applications. Its galvanized coating provides excellent resistance to rust and corrosion, making it suitable for outdoor and high-humidity environments.',
     descID: 'Chain Galvanis digunakan untuk pengikatan, pengamanan, penarikan, dan berbagai kebutuhan industri maupun kelautan. Lapisan galvanis memberikan perlindungan terhadap karat dan korosi sehingga cocok digunakan di lingkungan luar ruangan dan area dengan kelembapan tinggi.',
@@ -15,7 +15,7 @@ const PRODUCTS = [
     specs: [''],
   },
   {
-    id: 'tc-anchor-0409', name: 'Anchor - Jangkar',
+    id: 'tc-anchor-0409', name: 'Anchor - Jangkar', nameEN: "Anchor", nameID: "Jangkar",
     short: 'Jangkar kapal yang kuat dan andal untuk menjaga posisi kapal tetap aman.',
     descEN: 'Marine anchor designed to provide reliable holding power for various types of vessels. Made from durable materials for long-lasting performance in marine environments.',
     descID: 'Jangkar kapal yang dirancang untuk memberikan daya cengkeram yang kuat pada berbagai jenis kapal. Terbuat dari material berkualitas untuk penggunaan yang tahan lama di lingkungan laut.',
@@ -25,7 +25,7 @@ const PRODUCTS = [
     specs: ['1.920 KG','1.740 KG','1.590 KG','1.440 KG','1.290 KG','1.020 KG','900 KG','780 KG','570 KG','480 KG','420 KG','360 KG','300 KG','150 KG'],
   },
   {
-    id: 'tc-anchor-0410', name: 'Anchor Swivel - Swivel Jangkar',
+    id: 'tc-anchor-0410', name: 'Anchor Swivel - Swivel Jangkar', nameEN: "Anchor Swivel", nameID: "Swivel Jangkar",
     short: 'Penghubung jangkar dan rantai yang membantu mengurangi lilitan saat beroperasi.',
     descEN: 'Anchor swivel designed to connect anchors and chains while reducing twisting and tangling. Built from durable materials for reliable performance in marine applications.',
     descID: 'Swivel Jangkar atau kili-kil jangkar yang digunakan sebagai penghubung antara jangkar dan rantai untuk mengurangi putaran dan lilitan. Dibuat dari material berkualitas untuk kinerja yang andal dalam aplikasi maritim.',
@@ -35,7 +35,7 @@ const PRODUCTS = [
     specs: [],
   },
   {
-    id: 'tc-anchor-0411', name: 'Anchor Chains - Rantai Jangkar',
+    id: 'tc-anchor-0411', name: 'Anchor Chains - Rantai Jangkar', nameEN: "Anchor Chains", nameID: "Rantai Jangkar",
     short: 'Rantai jangkar berkekuatan tinggi untuk kebutuhan tambat dan penahan kapal.',
     descEN: 'Anchor chains designed for secure anchoring and mooring operations. Manufactured from high-strength materials to ensure durability and reliable performance in marine environments.',
     descID: 'Rantai jangkar yang dirancang untuk kebutuhan penahan dan tambat kapal. Diproduksi dari material berkekuatan tinggi untuk memastikan ketahanan dan performa yang andal di lingkungan maritim.',
@@ -45,7 +45,7 @@ const PRODUCTS = [
     specs: [],
   },
   {
-    id: 'tc-anchor-0412', name: 'Windlass Anchor - Mesin Derek Jangkar',
+    id: 'tc-anchor-0412', name: 'Windlass Anchor - Mesin Derek Jangkar', nameEN: "Windlass Anchor", nameID: "Mesin Derek Jangkar",
     short: 'Mesin derek jangkar untuk memudahkan proses penurunan dan pengangkatan jangkar kapal.',
     descEN: 'Anchor windlass designed for efficient anchor handling operations. Provides reliable performance for lowering and retrieving anchors, making onboard operations safer and more convenient.',
     descID: 'Mesin derek jangkar yang dirancang untuk memudahkan proses pengoperasian jangkar kapal. Memberikan kinerja yang andal dalam penurunan dan pengangkatan jangkar sehingga operasional kapal menjadi lebih aman dan efisien.',
@@ -55,7 +55,7 @@ const PRODUCTS = [
     specs: [],
   },
   {
-    id: 'tc-anchor-0413', name: 'Pneumatic Quick Release - Kait Penarik Lepas Cepat',
+    id: 'tc-anchor-0413', name: 'Pneumatic Quick Release - Kait Penarik Lepas Cepat', nameEN: "Pneumatic Quick Release", nameID: "Kait Penarik Lepas Cepat",
     short: 'Sistem pelepas cepat berbasis pneumatik untuk operasi tambat yang aman dan efisien.',
     descEN: 'Pneumatic quick release system designed for fast and controlled release during mooring operations. Engineered to enhance safety, efficiency, and operational reliability in marine applications.',
     descID: 'Sistem pelepas cepat berbasis pneumatik yang dirancang untuk pelepasan yang cepat dan terkendali pada operasi tambat kapal. Membantu meningkatkan keselamatan, efisiensi, dan keandalan operasional di lingkungan maritim.',
@@ -65,7 +65,7 @@ const PRODUCTS = [
     specs: [],
   },
   {
-    id: 'tc-anchor-0414', name: 'Anchor Shackle - Segel Jangkar Kapal',
+    id: 'tc-anchor-0414', name: 'Anchor Shackle - Segel Jangkar Kapal', nameEN: "Anchor Shackle", nameID: "Segel Jangkar Kapal",
     short: 'Shackle berkekuatan tinggi untuk menghubungkan jangkar, rantai, dan perlengkapan tambat.',
     descEN: 'Anchor shackle designed for secure connections between anchors, chains, and marine equipment. Manufactured from durable materials to ensure strength, reliability, and long service life.',
     descID: 'Segel jangkar yang dirancang untuk menghubungkan jangkar, rantai, dan perlengkapan maritim secara aman. Diproduksi dari material berkualitas untuk memberikan kekuatan, keandalan, dan daya tahan yang optimal.',
@@ -75,7 +75,7 @@ const PRODUCTS = [
     specs: [],
   },
   {
-    id: 'tc-anchor-0415', name: 'Kenter Shackle - Alat Sambung Rantai',
+    id: 'tc-anchor-0415', name: 'Kenter Shackle - Alat Sambung Rantai', nameEN: "Kenter Shackle", nameID: "Alat Sambung Rantai",
     short: 'Kenter Shackle or Ship Anchor Chain Seal is an anchor chain accessory that functions to connect one anchor chain to another anchor chain.',
     descEN: 'Kenter Shackle or Ship Anchor Chain Seal is an anchor chain accessory that functions to connect one anchor chain to another anchor chain.',
     descID: 'Kenter Shackle atau Segel Rantai Jangkar Kapal merupakan salah satu aksesoris rantai jangkar yang berfungsi untuk menyambungkan antara rantai jangkar ke rantai jangkar lainnya.',
@@ -85,7 +85,7 @@ const PRODUCTS = [
     specs: [],
   },
   {
-    id: 'tc-anchor-0416', name: 'Segel Dapra Kapal',
+    id: 'tc-anchor-0416', name: 'Segel Dapra Kapal', nameEN: "Segel Dapra Kapal", nameID: "Segel Dapra Kapal",
     short: 'securely connect fender chains, ropes, or rigging equipment to a ship’s hull and mooring points, made of galvanized steel or stainless steel.',
     descEN: 'securely connect fender chains, ropes, or rigging equipment to a ship’s hull and mooring points, made of galvanized steel or stainless steel.',
     descID: 'alat untuk Menghubungkan rantai dapra, tali, atau alat rigging ke lambung kapal dan titik tambat secara kuat serta aman yang terbuat dari baja galvanis atau stainless steel.',
@@ -99,7 +99,7 @@ const PRODUCTS = [
 
   /* ── SHIP SAPREPARTS ───────────────────────────────────────── */
   {
-    id: 'tc-spareparts-0424', name: 'Submersible Pump - Pompa Celup',
+    id: 'tc-spareparts-0424', name: 'Submersible Pump - Pompa Celup', nameEN: "Submersible Pump", nameID: "Pompa Celup",
     short: 'Pompa celup yang andal untuk pemindahan dan pengurasan air di berbagai aplikasi.',
     descEN: 'Submersible pump designed for efficient water transfer and drainage applications. Built to operate while fully submerged, providing reliable performance for industrial, marine, and general-purpose use.',
     descID: 'Pompa celup yang dirancang untuk kebutuhan pemindahan dan pengurasan air secara efisien. Dapat beroperasi dalam kondisi terendam dan memberikan kinerja yang andal untuk aplikasi industri, maritim, dan penggunaan umum.',
@@ -109,7 +109,7 @@ const PRODUCTS = [
     specs: [''],
   },
   {
-    id: 'tc-spareparts-0425', name: 'O-ring Kit',
+    id: 'tc-spareparts-0425', name: 'O-ring Kit', nameEN: "O-ring Kit", nameID: "O-ring Kit",
     short: 'Set O-ring lengkap untuk kebutuhan sealing dan pencegahan kebocoran pada berbagai aplikasi.',
     descEN: 'O-ring kit containing a variety of sizes for sealing applications. Designed to help prevent leaks and ensure reliable performance in hydraulic, pneumatic, automotive, and industrial systems.',
     descID: 'Set O-ring yang terdiri dari berbagai ukuran untuk kebutuhan sealing. Dirancang untuk membantu mencegah kebocoran dan memastikan kinerja yang andal pada sistem hidrolik, pneumatik, otomotif, dan industri.',
@@ -119,7 +119,7 @@ const PRODUCTS = [
     specs: [''],
   },
   {
-    id: 'tc-spareparts-0426', name: 'Munual Pump - Pompa Manual',
+    id: 'tc-spareparts-0426', name: 'Munual Pump - Pompa Manual', nameEN: "Manual Pump", nameID: "Pompa Manual",
     short: 'Pompa manual yang praktis dan mudah digunakan untuk pemindahan berbagai jenis cairan.',
     descEN: 'Manual pump designed for simple and efficient fluid transfer applications. Durable, easy to operate, and suitable for industrial, marine, and general-purpose use.',
     descID: 'Pompa manual yang dirancang untuk memudahkan proses pemindahan cairan secara praktis dan efisien. Kuat, mudah digunakan, dan cocok untuk kebutuhan industri, maritim, maupun penggunaan umum.',
@@ -129,7 +129,7 @@ const PRODUCTS = [
     specs: [''],
   },
   {
-    id: 'tc-spareparts-0427', name: 'Aki Accu Genset Kapal - Marine battery',
+    id: 'tc-spareparts-0427', name: 'Aki Accu Genset Kapal - Marine battery', nameEN: "Marine battery", nameID: "Aki Accu Genset Kapal",
     short: 'Aki berkinerja tinggi untuk mendukung sistem kelistrikan genset dan kapal secara andal.',
     descEN: 'Marine generator battery designed to provide stable and reliable power for vessel electrical systems and generator applications. Built for durability and dependable performance in demanding marine environments.',
     descID: 'Aki genset kapal yang dirancang untuk menyediakan daya listrik yang stabil dan andal bagi sistem kelistrikan kapal serta genset. Memiliki daya tahan tinggi dan cocok digunakan pada lingkungan maritim yang menuntut.',
@@ -139,7 +139,7 @@ const PRODUCTS = [
     specs: [''],
   },
   {
-    id: 'tc-spareparts-0428', name: 'Filter Donaldson',
+    id: 'tc-spareparts-0428', name: 'Filter Donaldson', nameEN: "Filter Donaldson", nameID: "Filter Donaldson",
     short: 'To protect machinery, vehicles, heavy equipment, and industrial processes from contamination by dust, dirt, water, and harmful particles.',
     descEN: 'To protect machinery, vehicles, heavy equipment, and industrial processes from contamination by dust, dirt, water, and harmful particles.',
     descID: 'Untuk melindungi mesin, kendaraan, alat berat, dan proses industri dari kontaminasi debu, kotoran, air, serta partikel berbahaya.',
@@ -149,7 +149,7 @@ const PRODUCTS = [
     specs: [''],
   },
   {
-    id: 'tc-spareparts-0429', name: 'Filter Sakura',
+    id: 'tc-spareparts-0429', name: 'Filter Sakura', nameEN: "Filter Sakura", nameID: "Filter Sakura",
     short: 'To protect machinery, vehicles, heavy equipment, and industrial processes from contamination by dust, dirt, water, and harmful particles.',
     descEN: 'To protect machinery, vehicles, heavy equipment, and industrial processes from contamination by dust, dirt, water, and harmful particles.',
     descID: 'Untuk melindungi mesin, kendaraan, alat berat, dan proses industri dari kontaminasi debu, kotoran, air, serta partikel berbahaya.',
@@ -159,7 +159,7 @@ const PRODUCTS = [
     specs: [''],
   },
   {
-    id: 'tc-spareparts-0430', name: 'Filter Weichai',
+    id: 'tc-spareparts-0430', name: 'Filter Weichai', nameEN: "Filter Weichai", nameID: "Filter Weichai",
     short: 'To protect machinery, vehicles, heavy equipment, and industrial processes from contamination by dust, dirt, water, and harmful particles.',
     descEN: 'To protect machinery, vehicles, heavy equipment, and industrial processes from contamination by dust, dirt, water, and harmful particles.',
     descID: 'Untuk melindungi mesin, kendaraan, alat berat, dan proses industri dari kontaminasi debu, kotoran, air, serta partikel berbahaya.',
@@ -169,7 +169,7 @@ const PRODUCTS = [
     specs: [''],
   },
   {
-    id: 'tc-spareparts-0431', name: 'Filter jimco',
+    id: 'tc-spareparts-0431', name: 'Filter jimco', nameEN: "Filter jimco", nameID: "Filter jimco",
     short: 'To protect machinery, vehicles, heavy equipment, and industrial processes from contamination by dust, dirt, water, and harmful particles.',
     descEN: 'To protect machinery, vehicles, heavy equipment, and industrial processes from contamination by dust, dirt, water, and harmful particles.',
     descID: 'Untuk melindungi mesin, kendaraan, alat berat, dan proses industri dari kontaminasi debu, kotoran, air, serta partikel berbahaya.',
@@ -179,7 +179,7 @@ const PRODUCTS = [
     specs: [''],
   },
   {
-    id: 'tc-spareparts-0432', name: 'Filter fleetguard',
+    id: 'tc-spareparts-0432', name: 'Filter fleetguard', nameEN: "Filter fleetguard", nameID: "Filter fleetguard",
     short: 'To protect machinery, vehicles, heavy equipment, and industrial processes from contamination by dust, dirt, water, and harmful particles.',
     descEN: 'To protect machinery, vehicles, heavy equipment, and industrial processes from contamination by dust, dirt, water, and harmful particles.',
     descID: 'Untuk melindungi mesin, kendaraan, alat berat, dan proses industri dari kontaminasi debu, kotoran, air, serta partikel berbahaya.',
@@ -193,7 +193,7 @@ const PRODUCTS = [
 
   /* ── MARINE EQUIPMENT ───────────────────────────────────────── */
   {
-    id: 'mrn-equ-0101', name: 'Barge Tarpaulin A3 - Terpal Kapal',
+    id: 'mrn-equ-0101', name: 'Barge Tarpaulin A3 - Terpal Kapal', nameEN: "Barge Tarpaulin A3", nameID: "Terpal Kapal",
     short: 'A3 ship tarpaulin is used to protect cargo from rain, heat, wind on barges.',
     descEN: 'A3 ship tarpaulin is used to protect cargo from rain, heat, wind on barges.',
     descID: 'Terpal kapal A3 digunakan untuk melindungi muatan dari hujan, panas, angin pada kapal tongkang',
@@ -203,7 +203,7 @@ const PRODUCTS = [
     specs: [''],
   },
   {
-    id: 'mrn-equ-0102', name: 'Barge Tarpaulin A5 - Terpal Kapal',
+    id: 'mrn-equ-0102', name: 'Barge Tarpaulin A5 - Terpal Kapal', nameEN: "Barge Tarpaulin A5", nameID: "Terpal Kapal",
     short: 'A5 ship tarpaulin is used to protect cargo from rain, heat, wind on barges.',
     descEN: 'A5 ship tarpaulin is used to protect cargo from rain, heat, wind on barges.',
     descID: 'Terpal kapal A5 digunakan untuk melindungi muatan dari hujan, panas, angin pada kapal tongkang',
@@ -213,7 +213,7 @@ const PRODUCTS = [
     specs: [''],
   },
   {
-    id: 'mrn-equ-0103', name: 'Zinc Anode',
+    id: 'mrn-equ-0103', name: 'Zinc Anode', nameEN: "Zinc Anode", nameID: "Anoda Seng",
     short: 'A metal plate used to prevent corrosion, installed on ship hulls or structures submerged in seawater.',
     descEN: 'A metal plate used to prevent corrosion, installed on ship hulls or structures submerged in seawater.',
     descID: 'Lempengan logam yang digunakan untuk mencegah karat dipasang pada lambung kapal atau struktur yang terendak air laut.',
@@ -226,7 +226,7 @@ const PRODUCTS = [
 
   /* ── MARINE LUBRICANTS & CHEMICALS ───────────────────────────────────────── */
   {
-    id: 'mrn-oil-0101', name: 'Pertamina Oil SAE 40',
+    id: 'mrn-oil-0101', name: 'Pertamina Oil SAE 40', nameEN: "Pertamina Oil SAE 40", nameID: "Pertamina Oil SAE 40",
     short: 'MEDITRAN S 40 heavy duty diesel engine lubricant, which is formulated from base oil that has a high viscosity index and balanced additives.',
     descEN: 'MEDITRAN S 40 heavy duty diesel engine lubricant, which is formulated from base oil that has a high viscosity index and balanced additives.',
     descID: 'MEDITRAN S 40 pelumas mesin diesel tugas berat, yang diformulasikan dari base oil yang mempunyai viscosity index tinggi dan aditif yang seimbang.',
@@ -236,7 +236,7 @@ const PRODUCTS = [
     specs: [''],
   },
   {
-    id: 'mrn-oil-0102', name: 'Pertamina Oil Turalik V48',
+    id: 'mrn-oil-0102', name: 'Pertamina Oil Turalik V48', nameEN: "Pertamina Oil Turalik V48", nameID: "Pertamina Oil Turalik V48",
     short: 'Turalik 48 is a high performance hydraulic lubricant formulated from selected base oils and anti-wear (AW), anti-oxidant, anti-rust and anti-foam additives.',
     descEN: 'Turalik 48 is a high performance hydraulic lubricant formulated from selected base oils and anti-wear (AW), anti-oxidant, anti-rust and anti-foam additives.',
     descID: 'Turalik 48 adalah pelumas hidrolik berkinerja tinggi yang diformulasikan dari minyak dasar pilihan dan additive anti-wear (AW), anti-oksidan, anti-karat, serta anti-busa.',
@@ -246,7 +246,7 @@ const PRODUCTS = [
     specs: [''],
   },
   {
-    id: 'mrn-oil-0103', name: 'Pertamina Oil Turalik 43',
+    id: 'mrn-oil-0103', name: 'Pertamina Oil Turalik 43', nameEN: "Pertamina Oil Turalik 43", nameID: "Pertamina Oil Turalik 43",
     short: 'Pertamina hydraulic oil is commonly used for factory machinery, heavy equipment, and other equipment requiring hydraulic oil.',
     descEN: 'Pertamina hydraulic oil is commonly used for factory machinery, heavy equipment, and other equipment requiring hydraulic oil.',
     descID: 'oli hidrolik Pertamina biasa digunakan untuk mesin pabrik,alat berat dan peralatan yang memerlukan oli hidrolik.',
@@ -256,7 +256,7 @@ const PRODUCTS = [
     specs: [''],
   },
   {
-    id: 'mrn-oil-0104', name: 'Pertamina Meditran Oil SAE 10W',
+    id: 'mrn-oil-0104', name: 'Pertamina Meditran Oil SAE 10W', nameEN: "Pertamina Meditran Oil SAE 10W", nameID: "Pertamina Meditran Oil SAE 10W",
     short: 'MEDITRAN S 10W can be used to lubricate high-speed diesel engines—whether turbocharged, supercharged, or naturally aspirated—in vehicles, heavy equipment, industrial applications, and marine vessels.',
     descEN: 'MEDITRAN S 10W can be used to lubricate high-speed diesel engines—whether turbocharged, supercharged, or naturally aspirated—in vehicles, heavy equipment, industrial applications, and marine vessels.',
     descID: 'MEDITRAN S 10W dapat digunakan untuk pelumasan mesin diesel kendaraan, alat berat, industri maupun perkapalan putaran tinggi jenis turbocharged, supercharged, atau naturally aspirated.',
@@ -266,7 +266,7 @@ const PRODUCTS = [
     specs: [''],
   },
   {
-    id: 'mrn-oil-0105', name: 'Pertamina Meditran Oil SAE 30',
+    id: 'mrn-oil-0105', name: 'Pertamina Meditran Oil SAE 30', nameEN: "Pertamina Meditran Oil SAE 30", nameID: "Pertamina Meditran Oil SAE 30",
     short: 'Suitable for use with all types of engines, including those in ships.',
     descEN: 'Suitable for use with all types of engines, including those in ships.',
     descID: 'Penggunaan untuk segala jenis mesin, termasuk kapal.',
@@ -276,7 +276,7 @@ const PRODUCTS = [
     specs: [''],
   },
   {
-    id: 'mrn-oil-0106', name: 'Pertamina Turalik 52',
+    id: 'mrn-oil-0106', name: 'Pertamina Turalik 52', nameEN: "Pertamina Turalik 52", nameID: "Pertamina Turalik 52",
     short: 'TURALIK 52 is a hydraulic lubricant formulated from a base oil with a high viscosity index and containing performance additives.',
     descEN: 'TURALIK 52 is a hydraulic lubricant formulated from a base oil with a high viscosity index and containing performance additives.',
     descID: 'TURALIK 52 pelumas hidrolik yang diformulasikan dari base oil yang memiliki viscosity index yang tinggi dan mengandung performance additive.',
@@ -286,7 +286,7 @@ const PRODUCTS = [
     specs: [''],
   },
   {
-    id: 'mrn-gre-0107', name: 'Grease Chassis Force',
+    id: 'mrn-gre-0107', name: 'Grease Chassis Force', nameEN: "Chassis Grease Force", nameID: "Gemuk Sasis Force",
     short: 'A multipurpose grease (lubricant) formulated with a calcium soap thickener, designed to protect vehicle and machinery components against wear and rust.',
     descEN: 'A multipurpose grease (lubricant) formulated with a calcium soap thickener, designed to protect vehicle and machinery components against wear and rust.',
     descID: 'Minyak gemuk (pelumas) berbahan pengental sabun kalsium serbaguna yang dirancang untuk melindungi komponen kendaraan dan mesin dari gesekan serta karat.',
@@ -296,7 +296,7 @@ const PRODUCTS = [
     specs: [''],
   },
   {
-    id: 'mrn-gre-0108', name: 'Grease Lithium Force',
+    id: 'mrn-gre-0108', name: 'Grease Lithium Force', nameEN: "Lithium Grease Force", nameID: "Gemuk Lithium Force",
     short: 'Used to lubricate machine bearings, chassis, and moving components subject to heavy loads and high vibration in industrial equipment.',
     descEN: 'Used to lubricate machine bearings, chassis, and moving components subject to heavy loads and high vibration in industrial equipment.',
     descID: 'Digunakan untuk melumasi bantalan mesin, sasis, dan komponen bergerak yang menahan beban berat serta getaran tinggi pada peralatan industri.',
@@ -306,7 +306,7 @@ const PRODUCTS = [
     specs: [''],
   },
   {
-    id: 'mrn-for-0109', name: 'FORCE SUPER DUTY SAE 40W CF',
+    id: 'mrn-for-0109', name: 'FORCE SUPER DUTY SAE 40W CF', nameEN: "FORCE SUPER DUTY SAE 40W CF", nameID: "FORCE SUPER DUTY SAE 40W CF",
     short: 'FORCE SUPER DUTY Series are suitable for turbocharged, supercharged, or naturally aspirated high speed diesel engines for transportation, heavy equipment, industry or marine application.',
     descEN: 'FORCE SUPER DUTY Series are suitable for turbocharged, supercharged, or naturally aspirated high speed diesel engines for transportation, heavy equipment, industry or marine application.',
     descID: 'Seri FORCE SUPER DUTY cocok untuk mesin diesel berkecepatan tinggi. baik yang menggunakan turbocharger, supercharger, maupun yang digunakan dalam aplikasi transportasi, alat berat, industri, atau kelautan.',
@@ -316,7 +316,7 @@ const PRODUCTS = [
     specs: [''],
   },
   {
-    id: 'mrn-for-0110', name: 'FORCE TURBO DUTY 8000 SAE 15W-40 CF-4 / SH',
+    id: 'mrn-for-0110', name: 'FORCE TURBO DUTY 8000 SAE 15W-40 CF-4 / SH', nameEN: "FORCE TURBO DUTY 8000 SAE 15W-40 CF-4 / SH", nameID: "FORCE TURBO DUTY 8000 SAE 15W-40 CF-4 / SH",
     short: 'FORCE TURBO DUTY 8000 SAE 15W-40 has multi-grade viscosity for better lubrication at low and high temperatures.',
     descEN: 'FORCE TURBO DUTY 8000 SAE 15W-40 has multi-grade viscosity for better lubrication at low and high temperatures.',
     descID: 'FORCE TURBO DUTY 8000 SAE 15W-40 memiliki viskositas multigrade untuk pelumasan yang lebih baik pada suhu rendah maupun tinggi.',
@@ -326,7 +326,7 @@ const PRODUCTS = [
     specs: [''],
   },
   {
-    id: 'mrn-for-0111', name: 'FORCE TURBO 10.000 SAE 15W-40 API CI-4',
+    id: 'mrn-for-0111', name: 'FORCE TURBO 10.000 SAE 15W-40 API CI-4', nameEN: "FORCE TURBO 10.000 SAE 15W-40 API CI-4", nameID: "FORCE TURBO 10.000 SAE 15W-40 API CI-4",
     short: 'FORCE TURBO DUTY 10000 SAE 15W-40 is also using additive system which can prevent viscosity oil because formation of soot, durable of oxidant, corrosion and deposit.',
     descEN: 'FORCE TURBO DUTY 10000 SAE 15W-40 is also using additive system which can prevent viscosity oil because formation of soot, durable of oxidant, corrosion and deposit.',
     descID: 'FORCE TURBO DUTY 10000 SAE 15W-40 juga menggunakan sistem aditif yang mampu mencegah perubahan viskositas akibat pembentukan jelaga, serta memberikan ketahanan terhadap oksidasi, korosi, dan pembentukan endapan.',
@@ -336,7 +336,7 @@ const PRODUCTS = [
     specs: [''],
   },
   {
-    id: 'mrn-for-0112', name: 'OIL FORCE ASUS HYDRAULIC AW ISO VG 46',
+    id: 'mrn-for-0112', name: 'OIL FORCE ASUS HYDRAULIC AW ISO VG 46', nameEN: "OIL FORCE ASUS HYDRAULIC AW ISO VG 46", nameID: "OIL FORCE ASUS HYDRAULIC AW ISO VG 46",
     short: 'ASUS Force series consists of industrial hydraulic oils formulated from high-quality mineral base oils with a High Viscosity Index (HVI), offering foam control as well as protection against rust and corrosion.',
     descEN: 'ASUS Force series consists of industrial hydraulic oils formulated from high-quality mineral base oils with a High Viscosity Index (HVI), offering foam control as well as protection against rust and corrosion.',
     descID: 'Force ASUS Series adalah minyak hidrolik industri yang diformulasikan dari minyak dasar mineral berkualitas tinggi dengan Indeks Viskositas Tinggi (HVI), pencegahan pembentukan busa, serta perlindungan terhadap karat dan korosi.',
@@ -346,7 +346,7 @@ const PRODUCTS = [
     specs: [''],
   },
   {
-    id: 'mrn-for-0113', name: 'OIL FORCE ASUS HYDRAULIC AW ISO VG 68',
+    id: 'mrn-for-0113', name: 'OIL FORCE ASUS HYDRAULIC AW ISO VG 68', nameEN: "OIL FORCE ASUS HYDRAULIC AW ISO VG 68", nameID: "OIL FORCE ASUS HYDRAULIC AW ISO VG 68",
     short: 'ASUS Force series consists of industrial hydraulic oils formulated from high-quality mineral base oils with a High Viscosity Index (HVI), offering foam control as well as protection against rust and corrosion.',
     descEN: 'ASUS Force series consists of industrial hydraulic oils formulated from high-quality mineral base oils with a High Viscosity Index (HVI), offering foam control as well as protection against rust and corrosion.',
     descID: 'Force ASUS Series adalah minyak hidrolik industri yang diformulasikan dari minyak dasar mineral berkualitas tinggi dengan Indeks Viskositas Tinggi (HVI), pencegahan pembentukan busa, serta perlindungan terhadap karat dan korosi.',
@@ -362,7 +362,7 @@ const PRODUCTS = [
 
   /* ── MARINE ROPES & MOORING EQUIPMENT ───────────────────────────────────────── */
   {
-    id: 'rop-mor-0201', name: 'PP Rope Monofilament - Tali Polypropyline',
+    id: 'rop-mor-0201', name: 'PP Rope Monofilament - Tali Polypropyline', nameEN: "PP Rope Monofilament", nameID: "Tali Polypropyline",
     short: 'Material polypropylene yang ringan, kuat, serta tahan terhadap kelembapan menjadikannya cocok untuk aplikasi industri, kelautan, dan umum.',
     descEN: 'PP Rope is used for securing, towing, mooring, and material handling applications. Made from lightweight and durable polypropylene, it offers excellent resistance to moisture, making it suitable for industrial, marine, and general-purpose use.',
     descID: 'PP Rope digunakan untuk berbagai kebutuhan pengikatan, penarikan, tambat kapal, dan material handling. Material polypropylene yang ringan, kuat, serta tahan terhadap kelembapan menjadikannya cocok untuk aplikasi industri, kelautan, dan umum.',
@@ -372,7 +372,7 @@ const PRODUCTS = [
     specs: [''],
   },
   {
-    id: 'rop-mor-0202', name: 'Heaving Line - Tali Buangan',
+    id: 'rop-mor-0202', name: 'Heaving Line - Tali Buangan', nameEN: "Heaving Line", nameID: "Tali Buangan",
     short: 'Heaving line a rope with a weighted end used to throw and pull the main mooring line from the ship to the dock.',
     descEN: 'Heaving line a rope with a weighted end used to throw and pull the main mooring line from the ship to the dock.',
     descID: 'Tali dengan pemberat di ujung digunakan untuk melempar dan menarik tali tambat utama dari kapal kedermaga.',
@@ -386,7 +386,7 @@ const PRODUCTS = [
 
   /* ── NAVIGATION LIGHTS ───────────────────────────────────────── */
   {
-    id: 'nav-lam-0451', name: 'Lampu Navigasi BAY 15D 24V 40W - Navigation Lamp',
+    id: 'nav-lam-0451', name: 'Lampu Navigasi BAY 15D 24V 40W - Navigation Lamp', nameEN: "Navigation Lamp", nameID: "Lampu Navigasi BAY 15D 24V 40W",
     short: 'Lampu navigasi 24V 40W dengan fitting BAT/BAY15D yang dirancang untuk sistem penerangan navigasi kapal.',
     descEN: '24V 40W navigation lamp with BAT/BAY15D fitting, designed for marine navigation lighting systems. Provides stable and reliable illumination for maritime operations.',
     descID: 'Lampu navigasi 24V 40W dengan fitting BAT/BAY15D yang dirancang untuk sistem penerangan navigasi kapal. Memberikan pencahayaan yang stabil dan andal untuk kebutuhan operasional maritim.',
@@ -396,7 +396,7 @@ const PRODUCTS = [
     specs: ['BAY 15D 24V 40W'],
   },
   {
-    id: 'nav-lam-0452', name: 'Lampu Navigasi Bulb P28S 24V/40W - Navigation Bulb',
+    id: 'nav-lam-0452', name: 'Lampu Navigasi Bulb P28S 24V/40W - Navigation Bulb', nameEN: "Navigation Bulb P28S 24V/40W", nameID: "Lampu Navigasi Bulb P28S 24V/40W",
     short: 'Lampu navigasi P28S 24V/40W untuk sistem penerangan kapal.',
     descEN: 'P28S 24V/40W navigation bulb for marine lighting systems. Provides bright and stable illumination, ideal for navigation lights and maritime electrical applications.',
     descID: 'Lampu navigasi P28S 24V/40W untuk sistem penerangan kapal. Menghasilkan cahaya yang terang dan stabil, cocok digunakan pada lampu navigasi dan aplikasi kelistrikan maritim.',
@@ -406,7 +406,7 @@ const PRODUCTS = [
     specs: ['BULB P28S 24V/40W'],
   },
   {
-    id: 'nav-lam-0453', name: 'Lampu Navigasi E27 24V 40W - Navigation Lamp',
+    id: 'nav-lam-0453', name: 'Lampu Navigasi E27 24V 40W - Navigation Lamp', nameEN: "Navigation Lamp", nameID: "Lampu Navigasi E27 24V 40W",
     short: 'Lampu navigasi E27 24V 40W untuk kebutuhan penerangan kapal dan aplikasi maritim.',
     descEN: 'E27 24V 40W navigation lamp for marine lighting and maritime applications. Provides stable and reliable illumination to support vessel operations and navigation safety.',
     descID: 'Lampu navigasi E27 24V 40W untuk kebutuhan penerangan kapal dan aplikasi maritim. Menghasilkan cahaya yang stabil dan andal untuk mendukung operasional serta keselamatan pelayaran.',
@@ -416,7 +416,7 @@ const PRODUCTS = [
     specs: ['E27 24V 40W'],
   },
   {
-    id: 'nav-lam-0454', name: 'Lampu Navigasi P28S 220V 65W - Navigation Lamp',
+    id: 'nav-lam-0454', name: 'Lampu Navigasi P28S 220V 65W - Navigation Lamp', nameEN: "Navigation Lamp", nameID: "Lampu Navigasi P28S 220V 65W",
     short: 'Lampu navigasi P28S 220V 65W untuk kebutuhan penerangan kapal dan aplikasi maritim.',
     descEN: 'P28S 220V 65W navigation lamp designed for marine lighting applications. Provides stable and reliable illumination to support vessel operations and navigation safety.',
     descID: 'Lampu navigasi P28S 220V 65W untuk kebutuhan penerangan kapal dan aplikasi maritim. Menghasilkan cahaya yang stabil dan andal untuk mendukung operasional serta keselamatan pelayaran.',
@@ -426,7 +426,7 @@ const PRODUCTS = [
     specs: ['P28S 220V 65W'],
   },
   {
-    id: 'nav-lam-0455', name: 'Lampu Navigasi P28S 24V 40W - Navigation Lamp',
+    id: 'nav-lam-0455', name: 'Lampu Navigasi P28S 24V 40W - Navigation Lamp', nameEN: "Navigation Lamp", nameID: "Lampu Navigasi P28S 24V 40W",
     short: 'Lampu navigasi P28S 24V 40W untuk kebutuhan penerangan kapal.',
     descEN: 'P28S 24V 40W navigation lamp for marine lighting applications. Designed to provide stable and reliable illumination for vessel navigation systems and maritime electrical equipment.',
     descID: 'Lampu navigasi P28S 24V 40W untuk kebutuhan penerangan kapal. Dirancang untuk memberikan cahaya yang stabil dan andal pada sistem navigasi serta aplikasi kelistrikan maritim.',
@@ -436,7 +436,7 @@ const PRODUCTS = [
     specs: ['P28S 24V 40W'],
   },
   {
-    id: 'nav-lam-0456', name: 'Lampu Navigasi P28S 24V 60W - Navigation Lamp',
+    id: 'nav-lam-0456', name: 'Lampu Navigasi P28S 24V 60W - Navigation Lamp', nameEN: "Navigation Lamp", nameID: "Lampu Navigasi P28S 24V 60W",
     short: 'Lampu navigasi P28S 24V 60W untuk kebutuhan penerangan kapal dan sistem navigasi maritim.',
     descEN: 'P28S 24V 60W navigation lamp designed for marine lighting and vessel navigation systems. Provides bright, stable, and reliable illumination for maritime operations.',
     descID: 'Lampu navigasi P28S 24V 60W untuk kebutuhan penerangan kapal dan sistem navigasi maritim. Memberikan cahaya yang terang, stabil, dan andal untuk mendukung operasional pelayaran.',
@@ -448,7 +448,7 @@ const PRODUCTS = [
 
   /* ── NAVIGATION COMMUNICATION ───────────────────────────────────────── */
   {
-    id: 'nav-com-0101', name: 'GPS Navigator - Furuno',
+    id: 'nav-com-0101', name: 'GPS Navigator - Furuno', nameEN: "Furuno GPS Navigator", nameID: "Navigator GPS Furuno",
     short: 'The FURUNO GP36 GPS operates in the standard positioning system (SPS) providing an accuracy of 50-100 m.',
     descEN: 'The FURUNO GP36 GPS operates in the standard positioning system (SPS) providing an accuracy of 50-100 m.',
     descID: 'GPS FURUNO GP36 beroperasi dalam sistem penentuan posisi standar (SPS) memberikan akurasi 50-100 m.',
@@ -458,7 +458,7 @@ const PRODUCTS = [
     specs: [''],
   },
   {
-    id: 'nav-com-0102', name: 'Automatic Identification System (AIS)',
+    id: 'nav-com-0102', name: 'Automatic Identification System (AIS)', nameEN: "Automatic Identification System (AIS)", nameID: "Sistem Identifikasi Otomatis (AIS)",
     short: 'Displays symbols for vessels equipped with AIS, BTS, AIS-SART, etc.',
     descEN: 'Displays symbols for vessels equipped with AIS, BTS, AIS-SART, etc.',
     descID: 'Menampilkan simbol untuk kapal yang dilengkapi AIS, BTS, AIS-SART, dan sebagainya.',
@@ -468,7 +468,7 @@ const PRODUCTS = [
     specs: [''],
   },
   {
-    id: 'nav-com-0103', name: 'Fish Finder Navigation',
+    id: 'nav-com-0103', name: 'Fish Finder Navigation', nameEN: "Fish Finder Navigation", nameID: "Fish Finder Navigasi",
     short: 'Garmin Model 160 Blue fishfinder sonar',
     descEN: 'Garmin Model 160 Blue fishfinder sonar',
     descID: 'Garmin Model 160 Blue fishfinder sonar',
@@ -483,7 +483,7 @@ const PRODUCTS = [
 
   /* ── LIFE SAVING SURVIVAL ───────────────────────────────────────── */
   {
-    id: 'tc-lse-0401', name: 'Life Jacket Survival',
+    id: 'tc-lse-0401', name: 'Life Jacket Survival', nameEN: "Survival Life Jacket", nameID: "Jaket Pelampung Keselamatan",
     short: 'Jaket pelampung keselamatan untuk membantu menjaga daya apung dalam situasi darurat di laut.',
     descEN: 'Survival life jacket designed to provide buoyancy and enhance safety during marine emergencies. Built for comfort, visibility, and reliable performance in demanding conditions.',
     descID: 'Jaket pelampung keselamatan yang dirancang untuk memberikan daya apung dan meningkatkan keselamatan dalam keadaan darurat di laut. Dibuat untuk kenyamanan, visibilitas, dan performa yang andal dalam berbagai kondisi.',
@@ -493,7 +493,7 @@ const PRODUCTS = [
     specs: [''],
   },
   {
-    id: 'tc-lse-0402', name: 'Life Jacket Working',
+    id: 'tc-lse-0402', name: 'Life Jacket Working', nameEN: "Work Life Jacket", nameID: "Jaket Pelampung Kerja",
     short: 'Jaket pelampung kerja yang nyaman dan aman untuk aktivitas operasional di area perairan.',
     descEN: 'Working life jacket designed for daily marine and industrial operations. Provides reliable buoyancy, comfort, and freedom of movement to support workplace safety.',
     descID: 'Jaket pelampung kerja yang dirancang untuk aktivitas operasional maritim dan industri sehari-hari. Memberikan daya apung yang andal, kenyamanan, serta keleluasaan bergerak untuk mendukung keselamatan kerja.',
@@ -503,7 +503,7 @@ const PRODUCTS = [
     specs: [''],
   },
   {
-    id: 'tc-lse-0403', name: 'Life Jacket Automatic Inflatable 150N',
+    id: 'tc-lse-0403', name: 'Life Jacket Automatic Inflatable 150N', nameEN: "Automatic Inflatable Life Jacket 150N", nameID: "Jaket Pelampung Otomatis Inflatable 150N",
     short: 'Jaket pelampung otomatis 150N yang mengembang secara otomatis saat terkena air.',
     descEN: 'Automatic inflatable life jacket with 150N buoyancy, designed to inflate automatically upon water contact. Lightweight, comfortable, and suitable for marine safety applications.',
     descID: 'Jaket pelampung tiup otomatis dengan daya apung 150N yang dirancang mengembang secara otomatis saat terkena air. Ringan, nyaman digunakan, dan cocok untuk kebutuhan keselamatan maritim.',
@@ -513,7 +513,7 @@ const PRODUCTS = [
     specs: [''],
   },
   {
-    id: 'tc-lse-0404', name: 'Pelampung Life Jacket Workvest',
+    id: 'tc-lse-0404', name: 'Pelampung Life Jacket Workvest', nameEN: "Work Vest Life Jacket", nameID: "Pelampung Jaket Kerja",
     short: 'Pelampung kerja yang nyaman dan praktis untuk menunjang keselamatan saat beraktivitas di area perairan.',
     descEN: 'Work vest life jacket designed for marine and industrial operations. Provides reliable buoyancy, comfort, and ease of movement to support safety during daily activities.',
     descID: 'Pelampung kerja yang dirancang untuk kegiatan maritim dan industri. Memberikan daya apung yang andal, kenyamanan, serta keleluasaan bergerak untuk mendukung keselamatan selama bekerja.',
@@ -523,7 +523,7 @@ const PRODUCTS = [
     specs: [''],
   },
   {
-    id: 'tc-lse-0405', name: 'Jaket Pelampung - Life Jacket DFY-II',
+    id: 'tc-lse-0405', name: 'Jaket Pelampung - Life Jacket DFY-II', nameEN: "Life Jacket DFY-II", nameID: "Jaket Pelampung",
     short: 'Jaket pelampung keselamatan yang dirancang untuk memberikan daya apung dan perlindungan saat keadaan darurat di laut.',
     descEN: 'DFY-II Life Jacket is designed to provide reliable buoyancy and safety for passengers and crew in marine environments. Built for comfort, visibility, and dependable performance during emergency situations at sea.',
     descID: 'Life Jacket DFY-II dirancang untuk memberikan daya apung dan perlindungan yang andal bagi penumpang maupun awak kapal di lingkungan maritim. Mengutamakan kenyamanan, visibilitas, dan performa keselamatan yang optimal dalam situasi darurat di laut.',
@@ -537,7 +537,7 @@ const PRODUCTS = [
 
   /* ── FIRE FIGHTING ───────────────────────────────────────── */
   {
-    id: 'ff-fbl-0193', name: 'Fire Blanket',
+    id: 'ff-fbl-0193', name: 'Fire Blanket', nameEN: "Fire Blanket", nameID: "Selimut Api",
     short: 'Fire Blanket atau selimut pemadam api yang digunakan untuk memadamkan api kecil dengan cepat dan aman.',
     descEN: 'Fire blanket designed to quickly and safely suppress small fires. Suitable for use on vessels, kitchens, workshops, workplaces, and various emergency safety applications.',
     descID: 'Fire Blanket atau selimut pemadam api yang digunakan untuk memadamkan api kecil dengan cepat dan aman. Cocok untuk digunakan di kapal, dapur, bengkel, area kerja, dan berbagai kebutuhan keselamatan darurat.',
@@ -547,7 +547,7 @@ const PRODUCTS = [
     specs: [''],
   },
   {
-    id: 'ff-fbl-0194', name: 'Fire Blanket Fiberglass 1mm',
+    id: 'ff-fbl-0194', name: 'Fire Blanket Fiberglass 1mm', nameEN: "Fiberglass Fire Blanket 1 mm", nameID: "Selimut Api Fiberglass 1 mm",
     short: 'Fire blanket berbahan fiberglass tebal 1mm yang dirancang untuk membantu memadamkan api kecil dengan cepat dan aman.',
     descEN: '1mm fiberglass fire blanket designed to quickly and safely suppress small fires. Heat-resistant, durable, and suitable for vessels, kitchens, workshops, and industrial work areas.',
     descID: 'Fire blanket berbahan fiberglass tebal 1mm yang dirancang untuk membantu memadamkan api kecil dengan cepat dan aman. Tahan panas, kuat, dan cocok digunakan di kapal, dapur, bengkel, serta area kerja industri.',
@@ -557,7 +557,7 @@ const PRODUCTS = [
     specs: [''],
   },
   {
-    id: 'ff-ext-0195', name: 'Fire Exthinguisher - APAR',
+    id: 'ff-ext-0195', name: 'Fire Exthinguisher - APAR', nameEN: "Fire Extinguisher (APAR)", nameID: "Alat Pemadam Api Ringan (APAR)",
     short: 'Fire extinguisher atau alat pemadam api ringan (APAR) yang dirancang untuk membantu memadamkan kebakaran pada tahap awal.',
     descEN: 'Fire extinguisher designed to suppress fires at an early stage. Suitable for vessels, offices, warehouses, industrial facilities, and various emergency safety applications.',
     descID: 'Fire extinguisher atau alat pemadam api ringan (APAR) yang dirancang untuk membantu memadamkan kebakaran pada tahap awal. Cocok digunakan di kapal, perkantoran, gudang, area industri, dan berbagai kebutuhan keselamatan darurat.',
@@ -567,7 +567,7 @@ const PRODUCTS = [
     specs: ['Fire Exthinguisher - Foam','Fire Exthinguisher - Water','Fire Exthinguisher - Powder'],
   },
   {
-    id: 'ff-ext-0196', name: 'Fire Extinguisher CO₂ 7Kg - APAR',
+    id: 'ff-ext-0196', name: 'Fire Extinguisher CO₂ 7Kg - APAR', nameEN: "Fire Extinguisher CO₂ 7 kg", nameID: "APAR CO₂ 7 kg",
     short: 'APAR CO₂ 7Kg yang efektif untuk memadamkan kebakaran akibat peralatan listrik dan cairan mudah terbakar.',
     descEN: '7Kg CO₂ fire extinguisher designed for electrical and flammable liquid fires. Ideal for vessels, engine rooms, electrical panels, and industrial environments.',
     descID: 'APAR CO₂ 7Kg yang efektif untuk memadamkan kebakaran akibat peralatan listrik dan cairan mudah terbakar. Cocok digunakan di kapal, ruang mesin, panel listrik, dan area industri.',
@@ -577,7 +577,7 @@ const PRODUCTS = [
     specs: [''],
   },
   {
-    id: 'ff-ext-0197', name: 'Fire Extinguisher Foam Trolley 50L',
+    id: 'ff-ext-0197', name: 'Fire Extinguisher Foam Trolley 50L', nameEN: "Foam Fire Extinguisher Trolley 50 L", nameID: "Troli APAR Busa 50 L",
     short: 'APAR Trolley 50L berkapasitas besar yang dirancang untuk penanganan kebakaran kelas A dan B.',
     descEN: '50L Trolley Fire Extinguisher designed for Class A and B fire protection. Equipped with a wheeled trolley for easy mobility, making it ideal for vessels, industrial facilities, warehouses, and high-risk areas.',
     descID: 'APAR Trolley 50L berkapasitas besar yang dirancang untuk penanganan kebakaran kelas A dan B. Dilengkapi roda untuk mobilitas yang mudah, cocok digunakan di kapal, area industri, gudang, dan fasilitas berisiko tinggi.',
@@ -587,7 +587,7 @@ const PRODUCTS = [
     specs: ['Fire Extinguisher Trolley 50L - Foam','Fire Extinguisher Trolley 50L - Powder','Fire Extinguisher Trolley 50L - Water ','Fire Extinguisher Trolley 50L - CO₂'],
   },
   {
-    id: 'ff-fhs-0198', name: 'Fire Hose 10 Bar, 65mm x 30m',
+    id: 'ff-fhs-0198', name: 'Fire Hose 10 Bar, 65mm x 30m', nameEN: "Fire Hose 10 Bar, 65 mm x 30 m", nameID: "Selang Pemadam 10 Bar, 65 mm x 30 m",
     short: 'Selang pemadam kebakaran 65mm x 30m dengan tekanan kerja 10 bar.',
     descEN: '65mm x 30m fire hose with a 10 bar working pressure. Designed for efficient water delivery in firefighting systems, suitable for vessels, industrial sites, and commercial facilities.',
     descID: 'Selang pemadam kebakaran 65mm x 30m dengan tekanan kerja 10 bar. Dirancang untuk menyalurkan air secara efektif dalam sistem pemadam kebakaran, cocok digunakan di kapal, area industri, dan fasilitas komersial.',
@@ -597,7 +597,7 @@ const PRODUCTS = [
     specs: [''],
   },
   {
-    id: 'ff-fhs-0199', name: 'Fire Hose Box Single',
+    id: 'ff-fhs-0199', name: 'Fire Hose Box Single', nameEN: "Single Fire Hose Box", nameID: "Kotak Selang Pemadam Tunggal",
     short: 'Fire hose box single untuk penyimpanan selang pemadam kebakaran',
     descEN: 'Single fire hose box designed to store fire hoses and related equipment neatly and securely for quick access during emergencies. Suitable for vessels, buildings, and industrial facilities.',
     descID: 'Fire hose box single untuk penyimpanan selang pemadam kebakaran dan perlengkapannya agar tetap rapi, aman, dan mudah diakses saat keadaan darurat. Cocok digunakan di kapal, gedung, dan area industri.',
@@ -607,7 +607,7 @@ const PRODUCTS = [
     specs: [''],
   },
   {
-    id: 'ff-fhs-0200', name: 'Fire Hose Canvas 10 Bar 50mm x 20M + Hose Coupling Nakajima 50mm',
+    id: 'ff-fhs-0200', name: 'Fire Hose Canvas 10 Bar 50mm x 20M + Hose Coupling Nakajima 50mm', nameEN: "Canvas Fire Hose 10 Bar 50 mm x 20 m + Nakajima Coupling 50 mm", nameID: "Selang Pemadam Kanvas 10 Bar 50 mm x 20 m + Kopling Nakajima 50 mm",
     short: 'Selang pemadam kebakaran kanvas ukuran 50mm x 20 meter dengan tekanan kerja 10 bar',
     descEN: '50mm x 20-meter canvas fire hose with a 10 bar working pressure, equipped with a 50mm Nakajima coupling for quick and secure connections. Suitable for marine firefighting systems, industrial facilities, and commercial applications.',
     descID: 'Selang pemadam kebakaran kanvas ukuran 50mm x 20 meter dengan tekanan kerja 10 bar, dilengkapi coupling Nakajima 50mm untuk sambungan yang cepat dan aman. Cocok digunakan pada sistem fire fighting kapal, industri, dan fasilitas komersial.',
@@ -617,7 +617,7 @@ const PRODUCTS = [
     specs: [''],
   },
   {
-    id: 'ff-fhs-0201', name: 'Fire Hose Canvas White 10 Bar',
+    id: 'ff-fhs-0201', name: 'Fire Hose Canvas White 10 Bar', nameEN: "White Canvas Fire Hose 10 Bar", nameID: "Selang Pemadam Kanvas Putih 10 Bar",
     short: 'Selang pemadam kebakaran berbahan canvas putih dengan tekanan kerja 10 bar.',
     descEN: 'White canvas fire hose with a 10 bar working pressure. Designed for efficient water delivery in firefighting systems, suitable for vessels, industrial sites, buildings, and commercial facilities.',
     descID: 'Selang pemadam kebakaran berbahan canvas putih dengan tekanan kerja 10 bar. Dirancang untuk menyalurkan air secara efektif pada sistem fire fighting, cocok digunakan di kapal, area industri, gedung, dan fasilitas komersial.',
@@ -629,7 +629,7 @@ const PRODUCTS = [
 
   /* ── PPE ───────────────────────────────────────── */
   {
-    id: 'ppe-emf-0179', name: 'Ear Muff Kuning',
+    id: 'ppe-emf-0179', name: 'Ear Muff Kuning', nameEN: "Yellow Ear Muffs", nameID: "Penutup Telinga Kuning",
     short: 'Ear muff warna kuning yang dirancang untuk membantu mengurangi tingkat kebisingan di area kerja.',
     descEN: 'Yellow ear muff designed to help reduce noise exposure in the workplace. Comfortable to wear and suitable for industrial, workshop, construction, and other high-noise working environments.',
     descID: 'Ear muff warna kuning yang dirancang untuk membantu mengurangi tingkat kebisingan di area kerja. Nyaman digunakan dan cocok untuk kebutuhan keselamatan di industri, workshop, konstruksi, maupun lingkungan kerja dengan tingkat suara tinggi.',
@@ -639,7 +639,7 @@ const PRODUCTS = [
     specs: [''],
   },
   {
-    id: 'ppe-emf-0180', name: 'Earplug',
+    id: 'ppe-emf-0180', name: 'Earplug', nameEN: "Earplugs", nameID: "Penyumbat Telinga",
     short: 'Earplug pelindung pendengaran yang dirancang untuk membantu mengurangi paparan kebisingan di lingkungan kerja.',
     descEN: 'Hearing protection earplug designed to help reduce noise exposure in the workplace. Lightweight, comfortable, and suitable for industrial, construction, and workshop environments.',
     descID: 'Earplug pelindung pendengaran yang dirancang untuk membantu mengurangi paparan kebisingan di lingkungan kerja. Ringan, nyaman digunakan, dan cocok untuk kebutuhan keselamatan di area industri, konstruksi, maupun workshop.',
@@ -651,7 +651,7 @@ const PRODUCTS = [
 
   /* ── EMERGENCY EQUIPMENT ───────────────────────────────────────── */
   {
-    id: 'sft-sos-0101', name: 'Smoke Signal Man Over Board - Sinyal Asap MOB',
+    id: 'sft-sos-0101', name: 'Smoke Signal Man Over Board - Sinyal Asap MOB', nameEN: "Man Overboard Smoke Signal (MOB)", nameID: "Sinyal Asap Orang Jatuh ke Laut (MOB)",
     short:  'Man overboard (MOB) is a tool used to signal when someone falls from a ship. It is a pyrotechnic tool that functions to send a danger signal.',
     descEN: 'Man overboard (MOB) is a tool used to signal when someone falls from a ship. It is a pyrotechnic tool that functions to send a danger signal.',
     descID: 'Man overboard (MOB) alat yang digunakan untuk memberi tanda ketika orang jatuh dari kapal, merupakan alat piroteknik berfungsi untuk untuk mengirim sinyal tanda bahaya.',
@@ -661,7 +661,7 @@ const PRODUCTS = [
     specs: [''],
   },
   {
-    id: 'sft-sos-0102', name: 'EPIRB – Emergency Position Indicating Radio Beacon',
+    id: 'sft-sos-0102', name: 'EPIRB – Emergency Position Indicating Radio Beacon', nameEN: "Emergency Position-Indicating Radio Beacon (EPIRB)", nameID: "Suar Radio Penanda Posisi Darurat (EPIRB)",
     short:  'Emergency beacon that transmits a vessels location during distress situations to support search and rescue operations.',
     descEN: 'Emergency beacon that transmits a vessels location during distress situations to support search and rescue operations.',
     descID: 'Perangkat darurat yang mengirimkan sinyal lokasi kapal saat keadaan darurat untuk mendukung operasi pencarian dan penyelamatan.',
@@ -675,7 +675,7 @@ const PRODUCTS = [
 
   /* ── WIRE ROPES ───────────────────────────────────────── */
   {
-    id: 'lft-wre-0101', name: 'Wire Rope - Tali Baja',
+    id: 'lft-wre-0101', name: 'Wire Rope - Tali Baja', nameEN: "Wire Rope", nameID: "Tali Baja",
     short: 'Swivel hook berkualitas tinggi yang dirancang untuk kebutuhan pengangkatan dan rigging.',
     descEN: 'High-strength steel wire rope for lifting, towing, and load securing applications.',
     descID: 'Tali kawat baja berkekuatan tinggi untuk kebutuhan pengangkatan, penarikan, dan pengamanan beban.',
@@ -688,7 +688,7 @@ const PRODUCTS = [
 
   /* ── LIFITING ACCESSORIES ───────────────────────────────────────── */
   {
-    id: 'lft-swv-0745', name: 'Swivel Hook',
+    id: 'lft-swv-0745', name: 'Swivel Hook', nameEN: "Swivel Hook", nameID: "Kait Putar",
     short: 'Swivel hook berkualitas tinggi yang dirancang untuk kebutuhan pengangkatan dan rigging.',
     descEN: 'High-quality swivel hook designed for lifting and rigging applications. Features a rotating mechanism that helps reduce twisting of ropes, chains, or wire ropes during operation.',
     descID: 'Swivel hook berkualitas tinggi yang dirancang untuk kebutuhan pengangkatan dan rigging. Dilengkapi mekanisme putar untuk membantu mengurangi lilitan pada tali, rantai, atau wire rope selama penggunaan.',
@@ -698,7 +698,7 @@ const PRODUCTS = [
     specs: ['Swivel 16mm','Swivel 17.5mm','Swivel 19mm','Swivel 20.5mm','Swivel 22mm','Swivel 26mm','Swivel 32mm','Swivel 34mm','Swivel 36mm','Swivel 38mm','Swivel 40mm'],
   },
   {
-    id: 'lft-clk-0150', name: 'Connecting Link CLK-26 (21.2T)',
+    id: 'lft-clk-0150', name: 'Connecting Link CLK-26 (21.2T)', nameEN: "Connecting Link CLK-26 (21.2T)", nameID: "Mata Sambung CLK-26 (21,2T)",
     short: 'Connecting Link CLK-26 dengan kapasitas angkat 21,2 ton yang dirancang untuk menghubungkan rantai, master link, hook, dan komponen lifting lainnya.',
     descEN: 'CLK-26 connecting link with a 21.2-ton working load limit, designed to connect chains, master links, hooks, and other lifting components. Strong, secure, and suitable for lifting, rigging, and marine applications.',
     descID: 'Connecting Link CLK-26 dengan kapasitas angkat 21,2 ton yang dirancang untuk menghubungkan rantai, master link, hook, dan komponen lifting lainnya. Kuat, aman, dan cocok untuk aplikasi lifting, rigging, serta industri maritim.',
@@ -708,7 +708,7 @@ const PRODUCTS = [
     specs: [''],
   },
   {
-    id: 'lft-chb-0124', name: 'Chain Block',
+    id: 'lft-chb-0124', name: 'Chain Block', nameEN: "Chain Block", nameID: "Takel Rantai",
     short: 'Chain block berkualitas tinggi untuk kebutuhan pengangkatan material secara manual.',
     descEN: 'High-quality chain block designed for manual lifting applications. Strong, safe, and easy to operate, making it suitable for vessels, warehouses, workshops, construction sites, and industrial environments.',
     descID: 'Chain block berkualitas tinggi untuk kebutuhan pengangkatan material secara manual. Dirancang kuat, aman, dan mudah digunakan untuk aplikasi lifting di kapal, gudang, bengkel, konstruksi, dan area industri.',
@@ -723,7 +723,7 @@ const PRODUCTS = [
 
   /* ── WELDING MACHINES ───────────────────────────────────────── */
   {
-    id: 'tc-welding-0415', name: 'Welding Machine - Mesin las',
+    id: 'tc-welding-0415', name: 'Welding Machine - Mesin las', nameEN: "Welding Machine", nameID: "Mesin Las",
     short: 'Mesin las berkualitas untuk mendukung pekerjaan pengelasan yang presisi dan efisien.',
     descEN: 'Welding machine designed for reliable and efficient welding applications. Suitable for various industrial, fabrication, and maintenance tasks, delivering stable performance and consistent results.',
     descID: 'Mesin las yang dirancang untuk mendukung berbagai kebutuhan pengelasan secara andal dan efisien. Cocok digunakan untuk pekerjaan industri, fabrikasi, dan perawatan dengan hasil las yang stabil dan konsisten.',
@@ -733,7 +733,7 @@ const PRODUCTS = [
     specs: [''],
   },
   {
-    id: 'tc-welding-0418', name: 'Welding Cable - Kabel Las',
+    id: 'tc-welding-0418', name: 'Welding Cable - Kabel Las', nameEN: "Welding Cable", nameID: "Kabel Las",
     short: 'Kabel las fleksibel dan tahan lama untuk mendukung proses pengelasan yang aman dan efisien.',
     descEN: 'Welding cable designed to deliver stable electrical conductivity for welding applications. Built with flexible and durable materials to ensure reliable performance in industrial and maintenance environments.',
     descID: 'Kabel las yang dirancang untuk menyalurkan arus listrik secara stabil dalam proses pengelasan. Terbuat dari material yang fleksibel dan tahan lama untuk mendukung kinerja yang andal pada pekerjaan industri dan perawatan.',
@@ -745,7 +745,7 @@ const PRODUCTS = [
 
   /* ── WELDING GAS WELDING CUTTING ───────────────────────────────────────── */
   {
-    id: 'tc-welding-0416', name: 'Cutting Torch',
+    id: 'tc-welding-0416', name: 'Cutting Torch', nameEN: "Cutting Torch", nameID: "Brander Potong",
     short: 'Peralatan pemotong yang dirancang untuk proses pemotongan logam secara cepat dan presisi.',
     descEN: 'Cutting torch designed for efficient metal cutting applications. Provides precise cutting performance and is suitable for industrial, fabrication, and maintenance work.',
     descID: 'Cutting torch yang dirancang untuk kebutuhan pemotongan logam secara efisien dan akurat. Cocok digunakan untuk pekerjaan industri, fabrikasi, konstruksi, dan perawatan.',
@@ -755,7 +755,7 @@ const PRODUCTS = [
     specs: [''],
   },
   {
-    id: 'tc-welding-0420', name: 'Chipping Hammer - Palu las',
+    id: 'tc-welding-0420', name: 'Chipping Hammer - Palu las', nameEN: "Chipping Hammer", nameID: "Palu Ketok Las",
     short: 'Palu las untuk membersihkan terak dan sisa pengelasan dengan mudah dan efisien.',
     descEN: 'Chipping hammer designed for removing slag and welding residue after welding operations. Durable and easy to handle, making it suitable for fabrication, maintenance, and industrial applications.',
     descID: 'Palu las yang dirancang untuk membersihkan terak dan sisa hasil pengelasan setelah proses las selesai. Kuat, mudah digunakan, dan cocok untuk pekerjaan fabrikasi, perawatan, serta industri.',
@@ -765,7 +765,7 @@ const PRODUCTS = [
     specs: [''],
   },
   {
-    id: 'tc-welding-0421', name: 'Wire Brush - Sikat Kawat',
+    id: 'tc-welding-0421', name: 'Wire Brush - Sikat Kawat', nameEN: "Wire Brush", nameID: "Sikat Kawat",
     short: 'Sikat kawat untuk membersihkan karat, kotoran, dan sisa pengelasan pada permukaan logam.',
     descEN: 'Wire brush designed for surface cleaning and preparation. Ideal for removing rust, paint, slag, and debris from metal surfaces in welding, maintenance, and fabrication applications.',
     descID: 'Sikat kawat yang dirancang untuk membersihkan dan mempersiapkan permukaan logam. Cocok digunakan untuk menghilangkan karat, cat, terak las, dan kotoran pada pekerjaan pengelasan, perawatan, serta fabrikasi.',
@@ -777,7 +777,7 @@ const PRODUCTS = [
 
   /* ── WELDING ELECTRODES ───────────────────────────────────────── */
   {
-    id: 'tc-welding-0417', name: 'Welding Electrode - Elektroda las',
+    id: 'tc-welding-0417', name: 'Welding Electrode - Elektroda las', nameEN: "Welding Electrode", nameID: "Elektroda Las",
     short: 'Elektroda las berkualitas untuk menghasilkan sambungan las yang kuat dan konsisten.',
     descEN: 'Welding electrode designed to provide stable arc performance and strong weld joints. Suitable for various welding applications in industrial, fabrication, and maintenance work.',
     descID: 'Elektroda las yang dirancang untuk menghasilkan busur las yang stabil dan sambungan yang kuat. Cocok digunakan untuk berbagai kebutuhan pengelasan pada pekerjaan industri, fabrikasi, dan perawatan.',
@@ -789,7 +789,7 @@ const PRODUCTS = [
 
   /* ── WELDING SAFETY EQUIPMENT ───────────────────────────────────────── */
   {
-    id: 'tc-welding-0419', name: 'Welding Helmet - Helm Las',
+    id: 'tc-welding-0419', name: 'Welding Helmet - Helm Las', nameEN: "Welding Helmet", nameID: "Helm Las",
     short: 'Helm las yang memberikan perlindungan optimal bagi wajah dan mata saat proses pengelasan.',
     descEN: 'Welding helmet designed to protect the welders face and eyes from sparks, heat, and harmful light during welding operations. Durable, comfortable, and suitable for various industrial applications.',
     descID: 'Helm las yang dirancang untuk melindungi wajah dan mata dari percikan api, panas, serta cahaya berintensitas tinggi selama proses pengelasan. Nyaman digunakan dan cocok untuk berbagai kebutuhan industri.',
@@ -799,7 +799,7 @@ const PRODUCTS = [
     specs: [''],
   },
   {
-    id: 'tc-welding-0422', name: 'Welding Gloves - Sarung Tangan Las',
+    id: 'tc-welding-0422', name: 'Welding Gloves - Sarung Tangan Las', nameEN: "Welding Gloves", nameID: "Sarung Tangan Las",
     short: 'Sarung tangan las yang memberikan perlindungan dan kenyamanan saat proses pengelasan.',
     descEN: 'Welding gloves designed to protect hands from heat, sparks, and abrasion during welding operations. Made from durable materials to ensure safety, comfort, and long-lasting performance.',
     descID: 'Sarung tangan las yang dirancang untuk melindungi tangan dari panas, percikan api, dan gesekan selama proses pengelasan. Terbuat dari material yang tahan lama untuk memberikan keamanan dan kenyamanan kerja.',
@@ -809,7 +809,7 @@ const PRODUCTS = [
     specs: [''],
   },
   {
-    id: 'tc-welding-0423', name: 'Welding Sleeve - Pelindung Lengan',
+    id: 'tc-welding-0423', name: 'Welding Sleeve - Pelindung Lengan', nameEN: "Welding Sleeve", nameID: "Pelindung Lengan Las",
     short: 'Pelindung lengan untuk melindungi dari panas, percikan api, dan percikan las saat bekerja.',
     descEN: 'Welding sleeve designed to protect arms from heat, sparks, and welding spatter during welding operations. Made from durable materials for enhanced safety and comfort in industrial environments.',
     descID: 'Pelindung lengan las yang dirancang untuk melindungi lengan dari panas, percikan api, dan percikan las selama proses pengelasan. Terbuat dari material yang kuat dan nyaman untuk mendukung keselamatan kerja.',
@@ -822,7 +822,7 @@ const PRODUCTS = [
 
   /* ── SANDBLASTING MACHINE ───────────────────────────────────────── */
   {
-    id: 'ind-bls-2101', name: 'Pot Blasting',
+    id: 'ind-bls-2101', name: 'Pot Blasting', nameEN: "Pot Blasting", nameID: "Pot Sandblasting",
     short: 'Used to store large quantities of blasting materials, such as sand or grit, for cleaning purposes.',
     descEN: 'Used to store large quantities of blasting materials, such as sand or grit, for cleaning purposes.',
     descID: 'Untuk menyimpan bahan tembak seperti pasir atau grit dalam jumlah besar untuk kebutuhan pembersihan.',
@@ -835,7 +835,7 @@ const PRODUCTS = [
 
   /* ── SANDBLASTING EQUIPMENT & MATERIAL ───────────────────────────────────────── */
   {
-    id: 'ind-pai-2201', name: 'Blasting Paint Hose',
+    id: 'ind-pai-2201', name: 'Blasting Paint Hose', nameEN: "Blasting Paint Hose", nameID: "Selang Sandblasting",
     short: 'Blasting paint hose designed to deliver pressurized air or materials during blasting and coating work. Suitable for vessels, shipyards, workshops, and industrial applications.',
     descEN: 'Blasting paint hose designed to deliver pressurized air or materials during blasting and coating work. Suitable for vessels, shipyards, workshops, and industrial applications.',
     descID: 'Paint hose blasting digunakan untuk menyalurkan material atau udara bertekanan pada pekerjaan blasting dan coating. Cocok untuk kebutuhan kapal, galangan, workshop, dan area industri.',
@@ -845,7 +845,7 @@ const PRODUCTS = [
     specs: [''],
   },
   {
-    id: 'ind-pai-2202', name: 'Steel Grit Abrasive - Pasir Sandblasting',
+    id: 'ind-pai-2202', name: 'Steel Grit Abrasive - Pasir Sandblasting', nameEN: "Steel Grit Abrasive", nameID: "Media Abrasif Baja",
     short: 'Grit abrasive blasting is used to clean, strip, and roughen the surfaces of hard materials, particularly metal or steel.',
     descEN: 'Grit abrasive blasting is used to clean, strip, and roughen the surfaces of hard materials, particularly metal or steel.',
     descID: 'Grit abrasive blasting digunakan untuk membersihkan, mengupas, dan mengkasarkan permukaan material keras terutama logam atau baja.',
@@ -860,7 +860,7 @@ const PRODUCTS = [
 
   /* ── MARINE VALVES PIPES & FITTINGS ───────────────────────────────────────── */
   {
-    id: 'tc-valve-85001', name: 'Gate Valve Bronze',
+    id: 'tc-valve-85001', name: 'Gate Valve Bronze', nameEN: "Bronze Gate Valve", nameID: "Katup Gerbang Perunggu",
     short: 'Katup bronze berkualitas untuk mengontrol aliran fluida secara aman dan efisien.',
     descEN: 'Bronze gate valve designed for reliable flow control in marine, industrial, and piping systems. Made from durable bronze material, offering excellent corrosion resistance and long service life.',
     descID: 'Gate valve bronze yang dirancang untuk mengatur aliran fluida pada sistem perpipaan, maritim, dan industri. Terbuat dari material bronze berkualitas yang tahan korosi serta memiliki umur pakai yang panjang.',
@@ -870,7 +870,7 @@ const PRODUCTS = [
     specs: ['1/2" X 5K','3/4" X 5K','1" X 5K','1 1/2" X 5K','1 1/4" X 5K','2" X 5K','2" 10K'],
   },
   {
-    id: 'tc-valve-85002', name: 'SDNR Valve Bronze',
+    id: 'tc-valve-85002', name: 'SDNR Valve Bronze', nameEN: "Bronze SDNR Valve", nameID: "Katup SDNR Perunggu",
     short: 'Katup SDNR bronze yang menggabungkan fungsi pengaturan aliran dan pencegahan aliran balik.',
     descEN: 'Bronze SDNR (Screw Down Non-Return) valve designed for efficient flow regulation and backflow prevention in marine and industrial piping systems. Corrosion-resistant and built for reliable long-term operation.',
     descID: 'SDNR Valve bronze (Screw Down Non-Return) yang dirancang untuk mengatur aliran fluida sekaligus mencegah aliran balik pada sistem perpipaan. Tahan korosi dan cocok untuk aplikasi maritim maupun industri.',
@@ -880,7 +880,7 @@ const PRODUCTS = [
     specs: ['1/2" X 5K','3/4" X 5K','1" X 5K','1 1/4" X 5K','1 1/2" X 5K','2" X 5 K'],
   },
   {
-    id: 'tc-valve-85003', name: 'Gate Valve Cast Iron',
+    id: 'tc-valve-85003', name: 'Gate Valve Cast Iron', nameEN: "Cast Iron Gate Valve", nameID: "Katup Gerbang Besi Cor",
     short: 'Katup cast iron yang andal untuk mengontrol aliran fluida pada sistem perpipaan.',
     descEN: 'Cast iron gate valve designed for reliable flow control in industrial, marine, and utility piping systems. Built with a durable cast iron body to ensure strength, stability, and long service life.',
     descID: 'Gate valve cast iron yang dirancang untuk mengatur aliran fluida pada sistem perpipaan industri, maritim, dan utilitas. Memiliki bodi besi cor yang kuat untuk memberikan ketahanan dan kinerja yang andal dalam penggunaan jangka panjang.',
@@ -890,7 +890,7 @@ const PRODUCTS = [
     specs: ['1/2" 10K','1 1/2" 10K','4"','6" 10K','ONDA 2" X 5K','ONDA 2 1/2" 5K','ONDA 3" X 5K','ONDA 3" 10K'],
   },
   {
-    id: 'tc-valve-85004', name: 'Quick Closing Valve Bronze',
+    id: 'tc-valve-85004', name: 'Quick Closing Valve Bronze', nameEN: "Bronze Quick Closing Valve", nameID: "Katup Penutup Cepat Perunggu",
     short: 'Katup penutup cepat untuk menghentikan aliran fluida dengan aman dalam situasi darurat.',
     descEN: 'Quick closing valve designed for rapid shut-off of fluid flow in emergency situations. Commonly used in marine and industrial systems to enhance operational safety and prevent potential hazards.',
     descID: 'Quick closing valve yang dirancang untuk menutup aliran fluida secara cepat dalam kondisi darurat. Banyak digunakan pada sistem maritim dan industri untuk meningkatkan keselamatan operasional serta mengurangi risiko kecelakaan.',
@@ -900,7 +900,7 @@ const PRODUCTS = [
     specs: ['F7399 5K 1 1/2" (40A) L160MM','F799 5K 2" (50A) L210MM'],
   },
   {
-    id: 'tc-valve-85005', name: 'Check Valve',
+    id: 'tc-valve-85005', name: 'Check Valve', nameEN: "Check Valve", nameID: "Katup Satu Arah",
     short: 'Katup satu arah yang mencegah aliran balik dan menjaga kelancaran sistem perpipaan.',
     descEN: 'Check valve designed to allow fluid flow in one direction while preventing backflow. Suitable for marine, industrial, and utility piping systems, ensuring safe and efficient operation.',
     descID: 'Check valve yang dirancang untuk memungkinkan aliran fluida ke satu arah dan mencegah aliran balik. Cocok digunakan pada sistem perpipaan maritim, industri, dan utilitas untuk menjaga kinerja yang aman dan efisien.',
@@ -910,7 +910,7 @@ const PRODUCTS = [
     specs: ['1/2"','1 1/2"'],
   },
   {
-    id: 'tc-valve-85006', name: 'Gate Valve Cast Steel',
+    id: 'tc-valve-85006', name: 'Gate Valve Cast Steel', nameEN: "Cast Steel Gate Valve", nameID: "Katup Gerbang Baja Cor",
     short: 'Katup cast steel berkekuatan tinggi untuk mengontrol aliran fluida pada sistem perpipaan.',
     descEN: 'Cast steel gate valve designed for reliable flow control in high-pressure and industrial piping systems. Manufactured from durable cast steel material to provide strength, durability, and long-lasting performance.',
     descID: 'Gate valve cast steel yang dirancang untuk mengatur aliran fluida pada sistem perpipaan bertekanan tinggi dan aplikasi industri. Terbuat dari material baja cor berkualitas yang menawarkan kekuatan, ketahanan, dan performa yang andal.',
@@ -920,7 +920,7 @@ const PRODUCTS = [
     specs: ['2"','2.5"','3"'],
   },
   {
-    id: 'tc-valve-85007', name: 'Butterfly Type Lever Handle',
+    id: 'tc-valve-85007', name: 'Butterfly Type Lever Handle', nameEN: "Lever-Handle Butterfly Valve", nameID: "Katup Kupu-Kupu Tuas",
     short: 'Butterfly valve dengan handle tuas untuk pengoperasian aliran yang cepat dan mudah.',
     descEN: 'Butterfly valve with lever handle designed for efficient flow control in marine, industrial, and utility piping systems. Features simple operation, reliable sealing, and durable construction for long-term performance.',
     descID: 'Butterfly valve dengan handle tuas yang dirancang untuk mengatur aliran fluida secara cepat dan mudah pada sistem perpipaan maritim, industri, dan utilitas. Memiliki pengoperasian yang praktis, sealing yang andal, dan konstruksi yang tahan lama.',
@@ -930,7 +930,7 @@ const PRODUCTS = [
     specs: [],
   },
   {
-    id: 'tc-valve-85008', name: 'Butterfly Type Wafer Gear',
+    id: 'tc-valve-85008', name: 'Butterfly Type Wafer Gear', nameEN: "Gear-Operated Wafer Butterfly Valve", nameID: "Katup Kupu-Kupu Wafer Gear",
     short: 'Butterfly valve tipe wafer dengan gearbox untuk pengaturan aliran yang presisi dan mudah.',
     descEN: 'Wafer type butterfly valve with gear operator designed for smooth and precise flow control in marine, industrial, and utility piping systems. Built with durable construction and reliable sealing performance for long-term operation.',
     descID: 'Butterfly valve tipe wafer dengan gearbox yang dirancang untuk pengaturan aliran fluida secara halus dan presisi pada sistem perpipaan maritim, industri, dan utilitas. Memiliki konstruksi yang kuat serta kemampuan sealing yang andal untuk penggunaan jangka panjang.',
@@ -940,7 +940,7 @@ const PRODUCTS = [
     specs: [],
   },
   {
-    id: 'tc-valve-85009', name: 'Air Vent Head Flame',
+    id: 'tc-valve-85009', name: 'Air Vent Head Flame', nameEN: "Air Vent Head Flame", nameID: "Air Vent Head Flame",
     short: 'Perangkat ventilasi tangki untuk mengatur sirkulasi udara dan mencegah masuknya air ke dalam sistem.',
     descEN: 'Air vent head designed to provide proper tank ventilation while preventing the ingress of water, debris, and foreign particles. Commonly used in marine and industrial applications to maintain safe and efficient operation.',
     descID: 'Air vent head yang dirancang untuk menjaga sirkulasi udara pada tangki sekaligus mencegah masuknya air, kotoran, dan partikel asing ke dalam sistem. Banyak digunakan pada aplikasi maritim dan industri untuk mendukung operasional yang aman dan efisien.',
@@ -955,7 +955,7 @@ const PRODUCTS = [
             'Cast Iron 3"'],
   },
   {
-    id: 'tc-valve-85010', name: 'Sounding Plug Flush',
+    id: 'tc-valve-85010', name: 'Sounding Plug Flush', nameEN: "Flush Sounding Plug", nameID: "Sumbat Sounding Flush",
     short: 'Sounding plug tipe flush untuk akses pengukuran level cairan pada tangki secara praktis dan aman.',
     descEN: 'Flush type sounding plug designed to provide convenient access for measuring liquid levels in tanks. Features a low-profile design and durable construction, making it suitable for marine and industrial applications.',
     descID: 'Sounding plug tipe flush yang dirancang untuk memudahkan pengukuran level cairan di dalam tangki. Memiliki desain rata dengan permukaan serta konstruksi yang kuat, sehingga cocok digunakan pada aplikasi maritim dan industri.',
@@ -965,7 +965,7 @@ const PRODUCTS = [
     specs: [],
   },
   {
-    id: 'tc-valve-85011', name: 'Aluminium Fuel Tank Filler Cap',
+    id: 'tc-valve-85011', name: 'Aluminium Fuel Tank Filler Cap', nameEN: "Aluminium Fuel Tank Filler Cap", nameID: "Tutup Pengisian Tangki Bahan Bakar Aluminium",
     short: 'Tutup pengisian tangki bahan bakar berbahan aluminium yang kuat dan tahan korosi.',
     descEN: 'Aluminium fuel tank filler cap designed to provide a secure seal for fuel tank openings. Made from durable, corrosion-resistant aluminium for reliable performance in marine and industrial applications.',
     descID: 'Tutup pengisian tangki bahan bakar berbahan aluminium yang dirancang untuk memberikan penutupan yang aman pada tangki. Terbuat dari aluminium yang kuat dan tahan korosi, cocok untuk aplikasi maritim maupun industri.',
@@ -975,7 +975,7 @@ const PRODUCTS = [
     specs: [],
   },
   {
-    id: 'tc-valve-85012', name: 'Rotary Hand Pump',
+    id: 'tc-valve-85012', name: 'Rotary Hand Pump', nameEN: "Rotary Hand Pump", nameID: "Pompa Tangan Putar",
     short: 'Pompa tangan putar yang efisien untuk memindahkan cairan dari drum dan tangki.',
     descEN: 'Rotary hand pump designed for manual transfer of liquids from drums, tanks, and containers. Easy to operate, durable, and suitable for industrial, marine, and general-purpose applications.',
     descID: 'Pompa tangan putar yang dirancang untuk memindahkan cairan dari drum, tangki, dan wadah lainnya secara manual. Mudah digunakan, tahan lama, dan cocok untuk kebutuhan industri, maritim, maupun penggunaan umum.',
@@ -987,7 +987,7 @@ const PRODUCTS = [
 
   /* ── WELDING ELECTRICAL HARDWARE ───────────────────────────────────────── */
   {
-    id: 'tc-electrical-15001', name: 'Pendant Light CCD6 - Lampu Gantung',
+    id: 'tc-electrical-15001', name: 'Pendant Light CCD6 - Lampu Gantung', nameEN: "Pendant Light CCD6", nameID: "Lampu Gantung CCD6",
     short: 'Lampu gantung kapal yang dirancang untuk memberikan pencahayaan andal di area maritim dan industri.',
     descEN: 'CCD-6 Pendant Light is designed for illumination in marine and industrial environments. Featuring a durable construction and reliable performance, it is suitable for cabins, walkways, engine rooms, and other onboard applications. Built to withstand demanding operating conditions and humid environments.',
     descID: 'Pendant Light CCD-6 merupakan lampu gantung yang dirancang untuk kebutuhan pencahayaan di lingkungan maritim dan industri. Memiliki konstruksi yang kuat dan performa yang andal, cocok digunakan pada kabin, lorong, ruang mesin, dan area operasional kapal lainnya. Dirancang untuk bekerja dengan baik pada kondisi lingkungan yang lembap dan menantang.',
@@ -997,7 +997,7 @@ const PRODUCTS = [
     specs: ['CCD6 GREEN','CCD6 RED','CCD6 - 2','CCD6 - 2B'],
   },
   {
-    id: 'tc-electrical-15002', name: 'Pendant Light DS7 - Lampu Gantung',
+    id: 'tc-electrical-15002', name: 'Pendant Light DS7 - Lampu Gantung', nameEN: "Pendant Light DS7", nameID: "Lampu Gantung DS7",
     short: 'Lampu gantung kapal yang dirancang untuk memberikan pencahayaan andal di area maritim dan industri.',
     descEN: 'DS7 Pendant Light is designed for illumination in marine and industrial environments. Featuring a durable construction and reliable performance, it is suitable for cabins, walkways, engine rooms, and other onboard applications. Built to withstand demanding operating conditions and humid environments.',
     descID: 'Pendant Light DS7 merupakan lampu gantung yang dirancang untuk kebutuhan pencahayaan di lingkungan maritim dan industri. Memiliki konstruksi yang kuat dan performa yang andal, cocok digunakan pada kabin, lorong, ruang mesin, dan area operasional kapal lainnya. Dirancang untuk bekerja dengan baik pada kondisi lingkungan yang lembap dan menantang.',
@@ -1007,7 +1007,7 @@ const PRODUCTS = [
     specs: ['DS7 - 2M','DS7 - 1 M','DS7 - 2M CLEAR','DS7 - 2M GREEN','DS7 - 2M RED'],
   },
   {
-    id: 'tc-electrical-15003', name: 'Pendant Light WB - Lampu Gantung',
+    id: 'tc-electrical-15003', name: 'Pendant Light WB - Lampu Gantung', nameEN: "Pendant Light WB", nameID: "Lampu Gantung WB",
     short: 'Lampu gantung kapal yang dirancang untuk memberikan pencahayaan andal di area maritim dan industri.',
     descEN: 'WB Pendant Light is designed for illumination in marine and industrial environments. Featuring a durable construction and reliable performance, it is suitable for cabins, walkways, engine rooms, and other onboard applications. Built to withstand demanding operating conditions and humid environments.',
     descID: 'Pendant Light WB merupakan lampu gantung yang dirancang untuk kebutuhan pencahayaan di lingkungan maritim dan industri. Memiliki konstruksi yang kuat dan performa yang andal, cocok digunakan pada kabin, lorong, ruang mesin, dan area operasional kapal lainnya. Dirancang untuk bekerja dengan baik pada kondisi lingkungan yang lembap dan menantang.',
@@ -1018,7 +1018,7 @@ const PRODUCTS = [
   },
 
   {
-    id: 'elc-kbl-0396', name: 'Kabel Marine 2 x 1.5mm - Marine Cable',
+    id: 'elc-kbl-0396', name: 'Kabel Marine 2 x 1.5mm - Marine Cable', nameEN: "Marine Cable", nameID: "Kabel Marine 2 x 1.5mm",
     short: 'Kabel marine 2 x 1.5mm & 2 x 2.5mm berkualitas untuk kebutuhan instalasi listrik kapal.',
     descEN: 'Quality 2 x 1.5mm & 2 x 2.5mm marine cable for ship electrical installations. Designed with flexible and reliable conductors, suitable for various electrical systems in marine environments.',
     descID: 'Kabel marine 2 x 1.5mm & 2 x 2.5mm berkualitas untuk kebutuhan instalasi listrik kapal. Dirancang dengan konduktor yang fleksibel dan andal, cocok digunakan pada berbagai sistem kelistrikan di lingkungan maritim.',
@@ -1028,7 +1028,7 @@ const PRODUCTS = [
     specs: ['2 x 1.5mm','2 x 2.5mm'],
   },
   {
-    id: 'elc-kbl-0398', name: 'Kabel Marine 4 x 1.5mm - Marine Cable',
+    id: 'elc-kbl-0398', name: 'Kabel Marine 4 x 1.5mm - Marine Cable', nameEN: "Marine Cable", nameID: "Kabel Marine 4 x 1.5mm",
     short: 'Lampu gantung kapal yang dirancang untuk memberikan pencahayaan andal di area maritim dan industri.',
     descEN: 'Kabel marine 4 x 1.5mm berkualitas untuk kebutuhan instalasi listrik kapal. Dirancang dengan konduktor yang fleksibel dan andal, cocok digunakan pada berbagai sistem kelistrikan di lingkungan maritim.',
     descID: 'Kabel marine 4 x 1.5mm, 4 x 2.5mm & 4 x 4mm berkualitas untuk kebutuhan instalasi listrik kapal. Dirancang dengan konduktor yang fleksibel dan andal, cocok digunakan pada berbagai sistem kelistrikan di lingkungan maritim.',
