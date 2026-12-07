@@ -168,6 +168,12 @@
         <div class="category-count" data-i18n="cat.count_95">95+ products</div>
       </a>
 
+      <a href="shop.html?cat=zinc-anodes" class="category-card reveal category-card--dedicated"><div class="category-icon">🛡️</div><div class="category-name" data-i18n="cat.zinc_anodes">Zinc Anodes</div><div class="category-count" data-i18n="cat.explore">Explore products</div></a>
+      <a href="shop.html?cat=safety-coveralls-wearpacks" class="category-card reveal category-card--dedicated"><div class="category-icon">🦺</div><div class="category-name" data-i18n="cat.wearpacks">Safety Wearpacks</div><div class="category-count" data-i18n="cat.explore">Explore products</div></a>
+      <a href="shop.html?cat=marine-vhf-radios" class="category-card reveal category-card--dedicated"><div class="category-icon">📻</div><div class="category-name" data-i18n="cat.vhf">Marine VHF / HT</div><div class="category-count" data-i18n="cat.explore">Explore products</div></a>
+      <a href="shop.html?cat=ship-logbooks" class="category-card reveal category-card--dedicated"><div class="category-icon">📘</div><div class="category-name" data-i18n="cat.logbooks">Ship Logbooks</div><div class="category-count" data-i18n="cat.explore">Explore products</div></a>
+      <a href="shop.html?cat=nautical-charts" class="category-card reveal category-card--dedicated"><div class="category-icon">🗺️</div><div class="category-name" data-i18n="cat.charts">Nautical Charts / Peta Laut</div><div class="category-count" data-i18n="cat.explore">Explore products</div></a>
+      <a href="shop.html?cat=marine-ropes-mooring" class="category-card reveal category-card--dedicated"><div class="category-icon">🪢</div><div class="category-name" data-i18n="cat.ropes">Marine Ropes / Tali Kapal</div><div class="category-count" data-i18n="cat.explore">Explore products</div></a>
     </div>
   </div>
 </section>
@@ -350,7 +356,7 @@
             style="display:inline-flex;align-items:center;justify-content:center;gap:9px;margin-top:16px;padding:11px 16px;background:var(--color-accent);color:#fff;text-decoration:none;border-radius:7px;font-size:.78rem;font-weight:700;transition:opacity .2s;">
 
             <i class="fas fa-directions"></i>
-            <span>Get Directions on Google Maps</span>
+            <span data-i18n="loc.directions">Get Directions on Google Maps</span>
             <i class="fas fa-external-link-alt" style="font-size:.65rem;"></i>
 
           </a>
@@ -607,6 +613,63 @@
 <div id="cartMount"></div>
 
 <!-- SCRIPTS -->
+<div id="featuredQuickView" class="featured-qv-modal" hidden aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="featuredQvName">
+  <button class="featured-qv-backdrop" type="button" onclick="closeFeaturedQuickView()" aria-label="Close product preview"></button>
+  <section class="featured-qv-panel" role="document">
+    <button class="featured-qv-close" type="button" onclick="closeFeaturedQuickView()" aria-label="Close quick view">&times;</button>
+    <div class="featured-qv-visual">
+      <span class="featured-qv-image-kicker">SPC MARINE EQUIPMENT</span>
+      <div class="featured-qv-image" data-qv-image></div>
+      <span class="featured-qv-image-caption">QUALITY • RELIABILITY • SERVICE</span>
+    </div>
+    <div class="featured-qv-content">
+      <p class="featured-qv-eyebrow" data-qv-category></p>
+      <p class="featured-qv-overline">PRODUCT OVERVIEW</p>
+      <h2 id="featuredQvName" data-qv-name></h2>
+      <p class="featured-qv-desc" data-qv-desc></p>
+      <div class="featured-qv-meta"><span class="featured-qv-meta-dot"></span><span data-qv-price-label>Price upon request</span></div>
+      <div class="featured-qv-actions">
+        <button type="button" class="featured-qv-primary" data-qv-add data-i18n="shop.add_inquiry">Add to Inquiry</button>
+        <a class="featured-qv-secondary" data-qv-details href="#" data-i18n="qv.details">View Details <span aria-hidden="true">→</span></a>
+      </div>
+      <p class="featured-qv-note">Need product information or availability? Contact our team for assistance.</p>
+    </div>
+  </section>
+</div>
+<style>
+/* SPC Premium Quick View */
+.featured-qv-modal[hidden]{display:none!important}
+.featured-qv-modal{position:fixed;inset:0;z-index:10050;display:grid;place-items:center;padding:clamp(12px,3vw,32px);isolation:isolate}
+.featured-qv-backdrop{position:absolute;inset:0;width:100%;height:100%;border:0;background:rgba(4,16,34,.76);backdrop-filter:blur(9px);-webkit-backdrop-filter:blur(9px);cursor:default;animation:qvFade .22s ease both}
+.featured-qv-panel{position:relative;z-index:1;width:min(100%,900px);max-height:min(88vh,720px);overflow:auto;display:grid;grid-template-columns:minmax(0,1.02fr) minmax(0,1fr);gap:clamp(24px,4vw,48px);align-items:center;padding:clamp(22px,4vw,42px);border:1px solid rgba(255,255,255,.78);border-radius:26px;background:linear-gradient(145deg,#fff 0%,#f8fbff 100%);box-shadow:0 30px 100px rgba(0,12,35,.32);animation:qvRise .3s cubic-bezier(.2,.75,.25,1) both}
+.featured-qv-close{position:absolute;right:15px;top:15px;width:38px;height:38px;display:grid;place-items:center;border:1px solid #e5ebf2;border-radius:50%;background:rgba(255,255,255,.92);color:#17365e;font-size:25px;line-height:1;cursor:pointer;transition:.2s;z-index:2}
+.featured-qv-close:hover{background:#0b2b55;color:#fff;transform:rotate(90deg)}
+.featured-qv-visual{position:relative;min-width:0;padding:15px;border-radius:20px;background:linear-gradient(145deg,#f4f8fc,#eaf1f8);border:1px solid #e5edf5;overflow:hidden}
+.featured-qv-visual:before{content:"";position:absolute;width:230px;height:230px;right:-95px;top:-110px;border-radius:50%;background:rgba(42,111,177,.08)}
+.featured-qv-image-kicker,.featured-qv-image-caption{position:relative;z-index:1;display:block;color:#7890a9;font-size:9px;font-weight:800;letter-spacing:2px;text-align:center}
+.featured-qv-image{height:clamp(230px,34vw,360px);display:grid;place-items:center;position:relative;z-index:1}
+.featured-qv-image img{display:block;width:100%;height:100%;max-width:100%;max-height:100%;object-fit:contain;mix-blend-mode:multiply}
+.featured-qv-image-caption{padding:8px 0 2px;font-size:8px;letter-spacing:2.2px}
+.featured-qv-content{min-width:0;padding:10px 4px}
+.featured-qv-eyebrow{margin:0 0 19px;color:#2c75b9;font-size:10px;font-weight:800;letter-spacing:1.5px;text-transform:uppercase}
+.featured-qv-overline{margin:0 0 9px;color:#91a0b1;font-size:9px;font-weight:800;letter-spacing:2px}
+.featured-qv-content h2{margin:0 0 16px;color:#102d52;font-family:inherit;font-size:clamp(25px,3.2vw,36px);font-weight:800;line-height:1.16;letter-spacing:-.8px}
+.featured-qv-desc{margin:0;color:#63748a;font-size:14px;line-height:1.85}
+.featured-qv-meta{display:flex;align-items:center;gap:9px;margin-top:22px;padding:13px 15px;border:1px solid #e4edf6;border-radius:12px;background:#f7faff;color:#29496d;font-size:12px;font-weight:700}
+.featured-qv-meta-dot{width:7px;height:7px;border-radius:50%;background:#2b83c9;box-shadow:0 0 0 4px rgba(43,131,201,.12)}
+.featured-qv-actions{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin-top:22px}
+.featured-qv-primary,.featured-qv-secondary{min-height:48px;padding:0 19px;display:inline-flex;align-items:center;justify-content:center;gap:12px;border-radius:10px;font-size:12px;font-weight:700;font-family:inherit;text-decoration:none;cursor:pointer;transition:transform .2s,box-shadow .2s,background .2s}
+.featured-qv-primary{border:1px solid #123b68;background:linear-gradient(135deg,#174d80,#0c2b50);color:#fff;box-shadow:0 8px 18px rgba(13,54,94,.18)}
+.featured-qv-primary:hover{transform:translateY(-2px);box-shadow:0 12px 24px rgba(13,54,94,.25)}
+.featured-qv-secondary{border:1px solid #d9e3ee;background:#fff;color:#183b62}
+.featured-qv-secondary:hover{background:#edf5fc;transform:translateY(-2px)}
+.featured-qv-note{margin:18px 0 0;color:#91a0b1;font-size:10px;line-height:1.6}
+body.quick-view-open{overflow:hidden}
+@keyframes qvFade{from{opacity:0}to{opacity:1}}@keyframes qvRise{from{opacity:0;transform:translateY(14px) scale(.985)}to{opacity:1;transform:translateY(0) scale(1)}}
+@media(max-width:680px){.featured-qv-modal{padding:12px;align-items:center}.featured-qv-panel{width:min(100%,480px);max-height:92vh;grid-template-columns:1fr;gap:17px;padding:17px;border-radius:20px}.featured-qv-close{right:11px;top:11px}.featured-qv-visual{padding:10px}.featured-qv-image{height:clamp(175px,48vw,245px)}.featured-qv-content{padding:3px 5px 7px}.featured-qv-eyebrow{margin-bottom:12px}.featured-qv-content h2{font-size:25px;margin-bottom:10px}.featured-qv-desc{font-size:13px;line-height:1.7}.featured-qv-meta{margin-top:15px}.featured-qv-actions{margin-top:16px}.featured-qv-primary,.featured-qv-secondary{flex:1;min-height:45px;padding:0 12px;font-size:11px}.featured-qv-note{margin-top:12px}}
+@media(prefers-reduced-motion:reduce){.featured-qv-modal *{animation:none!important;transition:none!important}}
+</style>
+
 <script src="js/lang/en.js?v=1.3.1"></script>
 <script src="js/lang/id.js?v=1.3.1"></script>
 <script src="js/lang/i18n.js?v=1.3.1"></script>
@@ -630,10 +693,10 @@
       `<a href="shop.html" class="btn btn-primary"><i class="fas fa-boxes"></i> ${t('hero.btn_products')}</a>` +
       `<a href="contact.html" class="btn btn-outline"><i class="fas fa-headset"></i> ${t('hero.btn_quote')}</a>`,
 
-      `<a href="shop.html?cat=safety" class="btn btn-primary"><i class="fas fa-life-ring"></i> ${t('hero.btn_safety')}</a>` +
+      `<a href="shop.html?cat=safety-ppe" class="btn btn-primary"><i class="fas fa-life-ring"></i> ${t('hero.btn_safety')}</a>` +
       `<a href="contact.html" class="btn btn-outline"><i class="fas fa-phone-alt"></i> ${t('hero.btn_contact')}</a>`,
 
-      `<a href="shop.html?cat=welding" class="btn btn-primary"><i class="fas fa-tools"></i> ${t('hero.btn_welding')}</a>` +
+      `<a href="shop.html?cat=welding-products" class="btn btn-primary"><i class="fas fa-tools"></i> ${t('hero.btn_welding')}</a>` +
       `<a href="contact.html" class="btn btn-outline"><i class="fab fa-whatsapp"></i> ${t('hero.btn_wa')}</a>`
 
     ][index];

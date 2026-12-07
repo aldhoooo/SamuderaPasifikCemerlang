@@ -9,7 +9,7 @@ from urllib.parse import quote
 
 ROOT = Path(__file__).resolve().parents[1]
 DOMAIN = "https://samuderapasifikcemerlang.com"
-TODAY = "2026-12-02"
+TODAY = "2026-12-03"
 SITES = {
     "batam": {"city": "Batam", "phone": "6281268577849"},
     "kendari": {"city": "Kendari", "phone": "6282186846488"},

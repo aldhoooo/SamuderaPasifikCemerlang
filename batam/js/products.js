@@ -220,7 +220,7 @@ const PRODUCTS = [
     short: 'A metal plate used to prevent corrosion, installed on ship hulls or structures submerged in seawater.',
     descEN: 'A metal plate used to prevent corrosion, installed on ship hulls or structures submerged in seawater.',
     descID: 'Lempengan logam yang digunakan untuk mencegah karat dipasang pada lambung kapal atau struktur yang terendak air laut.',
-    price: 'POA', cat: 'marine-equipment', tags: ['marine'],
+    price: 'POA', cat: 'zinc-anodes', tags: ['marine'],
     badge: '', badgeLabel: '', image: 'assets/images/products/marine-equipment/mrn-equ-0103-terpal.jpg',
     emoji: "<img src='assets/images/products/marine-equipment/mrn-equ-0103-terpal.jpg' alt='Zinc Anode' style='max-width:100%;max-height:100%;object-fit:contain;'>",
     specs: [''],
@@ -996,6 +996,53 @@ const PRODUCTS = [
     emoji: "<img src='assets/images/products/electrical/cables/elc-kbl-0398-cable.jpg' alt='Life Jacket Survival' style='max-width:100%;max-height:100%;object-fit:contain;'>",
     specs: ['4 x 1.5mm','4 x 2.5mm','4 x 4mm'],
   },
+
+  /* ── NEW MARINE & SAFETY PRODUCTS ───────────────────────────── */
+  {
+    id: 'spc-wearpack-reflective', name: 'Safety Coverall / Wearpack Reflective',
+    nameEN: 'Reflective Safety Coverall', nameID: 'Wearpack Safety Reflective',
+    short: 'Wearpack keselamatan dengan strip reflektif untuk membantu visibilitas pekerja di area kapal, galangan, offshore, dan industri. Tersedia dalam tiga pilihan warna: oranye, putih, dan navy.',
+    descEN: 'Reflective safety coverall designed for marine, shipyard, offshore, and industrial work environments. Reflective bands help improve worker visibility. Available in three colour options: orange, white, and navy.',
+    descID: 'Wearpack keselamatan dengan strip reflektif yang dirancang untuk lingkungan kerja marine, galangan kapal, offshore, dan industri. Strip reflektif membantu meningkatkan visibilitas pekerja. Tersedia dalam tiga pilihan warna: oranye, putih, dan navy.',
+    price: 'POA', cat: 'safety-coveralls-wearpacks', tags: ['wearpack','coverall','safety coverall','reflective','baju kerja','pakaian kerja','ppe','orange','white','navy'],
+    badge: '', badgeLabel: '', image: 'assets/images/products/new-arrivals/wearpack-reflective.png',
+    emoji: "<img src='assets/images/products/new-arrivals/wearpack-reflective.png' alt='Reflective Safety Coverall in orange, white and navy' style='max-width:100%;max-height:100%;object-fit:contain;'>",
+    specs: ['Three colour options: Orange, White, Navy', 'Reflective safety strips', 'Marine, shipyard, offshore and industrial use'],
+  },
+  {
+    id: 'spc-icom-ic-m36-vhf-radio', name: 'Icom IC-M36 Marine VHF Radio - HT Kapal',
+    nameEN: 'Icom IC-M36 Marine VHF Radio', nameID: 'Radio VHF Marine Icom IC-M36 - HT Kapal',
+    short: 'Radio genggam VHF marine untuk komunikasi operasional kapal dan aktivitas maritim.',
+    descEN: 'Handheld marine VHF radio for vessel-to-vessel and vessel-to-shore communications. Suitable for onboard operations and marine communication requirements. Please contact our team to confirm model configuration and availability.',
+    descID: 'Radio genggam VHF marine untuk komunikasi antar kapal maupun kapal ke darat. Cocok untuk mendukung komunikasi operasional di atas kapal dan kebutuhan maritim. Hubungi tim kami untuk konfirmasi konfigurasi model dan ketersediaan.',
+    price: 'POA', cat: 'marine-vhf-radios', tags: ['icom','ic-m36','marine vhf','vhf radio','radio kapal','ht kapal','handy talky','handheld radio','komunikasi kapal'],
+    badge: '', badgeLabel: '', image: 'assets/images/products/new-arrivals/icom-ic-m36-marine-vhf-radio.png',
+    emoji: "<img src='assets/images/products/new-arrivals/icom-ic-m36-marine-vhf-radio.png' alt='Marine VHF handheld radio' style='max-width:100%;max-height:100%;object-fit:contain;'>",
+    specs: ['Product: Icom IC-M36 Marine VHF Radio', 'Type: Handheld marine VHF radio', 'Application: Vessel and marine communications'],
+  },
+  {
+    id: 'spc-nautical-chart', name: 'Nautical Chart - Peta Laut',
+    nameEN: 'Nautical Chart', nameID: 'Peta Laut',
+    short: 'Peta navigasi laut sebagai referensi informasi perairan dan perencanaan pelayaran.',
+    descEN: 'Nautical chart used as a navigational reference for marine waters and voyage planning. Chart coverage, edition, scale, and format depend on the requested area and availability.',
+    descID: 'Peta navigasi laut yang digunakan sebagai referensi informasi perairan dan perencanaan pelayaran. Cakupan wilayah, edisi, skala, dan format peta menyesuaikan area yang dibutuhkan serta ketersediaan.',
+    price: 'POA', cat: 'nautical-charts', tags: ['nautical chart','marine chart','sea chart','peta laut','peta navigasi','navigation map','pelayaran'],
+    badge: '', badgeLabel: '', image: 'assets/images/products/new-arrivals/nautical-chart-peta-laut.png',
+    emoji: "<img src='assets/images/products/new-arrivals/nautical-chart-peta-laut.png' alt='Nautical chart marine navigation map' style='max-width:100%;max-height:100%;object-fit:contain;'>",
+    specs: ['Type: Nautical / marine navigation chart', 'Coverage area: Based on customer requirement', 'Edition, scale and format: Confirm upon inquiry'],
+  },
+  {
+    id: 'spc-ship-logbook', name: 'Logbook / Buku Harian Kapal - Deck & Engine',
+    nameEN: 'Ship Logbook - Deck & Engine Log Book', nameID: 'Buku Harian Kapal - Buku Harian Dek & Mesin',
+    short: 'Buku pencatatan harian kapal yang tersedia untuk bagian dek (Deck Log Book) dan mesin (Engine Log Book).',
+    descEN: 'Ship logbooks for recording daily vessel operations. Available in two types: Deck Log Book for deck activities and Engine Log Book for machinery and engine-room records.',
+    descID: 'Buku harian kapal untuk mencatat aktivitas operasional kapal setiap hari. Tersedia dalam dua jenis: Deck Log Book untuk kegiatan dek dan Engine Log Book untuk pencatatan mesin serta ruang mesin.',
+    price: 'POA', cat: 'ship-logbooks', tags: ['logbook','ship logbook','deck log book','engine log book','buku harian kapal','buku dek','buku mesin','deck','engine'],
+    badge: '', badgeLabel: '', image: 'assets/images/products/new-arrivals/ship-logbook-deck-engine.webp',
+    emoji: "<img src='assets/images/products/new-arrivals/ship-logbook-deck-engine.webp' alt='Deck Log Book yellow and Engine Log Book red' style='max-width:100%;max-height:100%;object-fit:contain;'>",
+    specs: ['Deck Log Book - Yellow cover', 'Engine Log Book - Red cover', 'Application: Daily vessel operational records'],
+  },
+
 ];
 
 /* ── Helpers ──────────────────────────────────────────────── */
@@ -1025,14 +1072,10 @@ function getProductsByCategory(cat) {
 }
 
 function searchProducts(query) {
-  const q = query.toLowerCase().trim();
+  const q = String(query || '').toLocaleLowerCase().trim();
   if (!q) return PRODUCTS;
-  return PRODUCTS.filter(p =>
-    p.name.toLowerCase().includes(q) ||
-    p.short.toLowerCase().includes(q) ||
-    p.cat.includes(q) ||
-    p.tags.some(t => t.includes(q))
-  );
+  return PRODUCTS.filter(p => [p.id,p.name,p.nameEN,p.nameID,p.short,p.descEN,p.descID,p.cat,...(p.tags||[]),...(p.specs||[])]
+    .filter(Boolean).join(' ').toLocaleLowerCase().includes(q));
 }
 
 /* Category metadata — hierarchical */
@@ -1091,8 +1134,15 @@ const CATEGORIES = [
   { id: 'bolts-nuts-studs',                     label: 'Bolts, Nuts & Studs',                   icon: null, parent: 'electrical-hardware' },
   { id: 'hardware-fasteners',                   label: 'Hardware & Fasteners',                  icon: null, parent: 'electrical-hardware' },
   { id: 'switches-panels-connectors',           label: 'Switches, Panels & Connectors',         icon: null, parent: 'electrical-hardware' },
+
+  /* 8 ── Dedicated product groups */
+  { id: 'zinc-anodes', label: 'Zinc Anodes & Marine Corrosion Protection', icon: null, parent: 'marine-products' },
+  { id: 'nautical-charts', label: 'Nautical Charts & Marine Maps', icon: null, parent: 'marine-products' },
+  { id: 'marine-vhf-radios', label: 'Marine VHF Radios & Handheld Communication', icon: null, parent: 'marine-products' },
+  { id: 'ship-logbooks', label: 'Ship Logbooks & Vessel Records', icon: null, parent: 'marine-products' },
+  { id: 'safety-coveralls-wearpacks', label: 'Safety Coveralls & Wearpacks', icon: null, parent: 'safety-ppe' },
 ];
 // Generated SEO slug map. Product records remain the source of truth.
-const PRODUCT_SLUGS = {"tc-anchor-0408": "chain-galvanis-rantai-galvanis", "tc-anchor-0409": "anchor-jangkar", "tc-anchor-0410": "anchor-swivel-swivel-jangkar", "tc-anchor-0411": "anchor-chains-rantai-jangkar", "tc-anchor-0412": "windlass-anchor-mesin-derek-jangkar", "tc-anchor-0413": "pneumatic-quick-release-kait-penarik-lepas-cepat", "tc-anchor-0414": "anchor-shackle-segel-jangkar-kapal", "tc-anchor-0415": "kenter-shackle-alat-sambung-rantai", "tc-anchor-0416": "segel-dapra-kapal", "tc-spareparts-0424": "submersible-pump-pompa-celup", "tc-spareparts-0425": "o-ring-kit", "tc-spareparts-0426": "munual-pump-pompa-manual", "tc-spareparts-0427": "aki-accu-genset-kapal-marine-battery", "tc-spareparts-0428": "filter-donaldson", "tc-spareparts-0429": "filter-sakura", "tc-spareparts-0430": "filter-weichai", "tc-spareparts-0431": "filter-jimco", "tc-spareparts-0432": "filter-fleetguard", "mrn-equ-0101": "barge-tarpaulin-a3-terpal-kapal", "mrn-equ-0102": "barge-tarpaulin-a5-terpal-kapal", "mrn-equ-0103": "zinc-anode", "mrn-oil-0101": "pertamina-oil-sae-40", "mrn-oil-0102": "pertamina-oil-turalik-v48", "mrn-oil-0103": "pertamina-oil-turalik-43", "mrn-oil-0104": "pertamina-meditran-oil-sae-10w", "mrn-oil-0105": "pertamina-meditran-oil-sae-30", "mrn-oil-0106": "pertamina-turalik-52", "rop-mor-0201": "pp-rope-monofilament-tali-polypropylene", "rop-mor-0202": "heaving-line-tali-buangan", "nav-lam-0451": "lampu-navigasi-bay-15d-24v-40w-navigation-lamp", "nav-lam-0452": "lampu-navigasi-bulb-p28s-24v-40w-navigation-bulb", "nav-lam-0453": "lampu-navigasi-e27-24v-40w-navigation-lamp", "nav-lam-0454": "lampu-navigasi-p28s-220v-65w-navigation-lamp", "nav-lam-0455": "lampu-navigasi-p28s-24v-40w-navigation-lamp", "nav-lam-0456": "lampu-navigasi-p28s-24v-60w-navigation-lamp", "nav-com-0101": "gps-navigator-furuno", "nav-com-0102": "automatic-identification-system-ais", "nav-com-0103": "fish-finder-navigation", "tc-lse-0401": "life-jacket-survival", "tc-lse-0402": "life-jacket-working", "tc-lse-0403": "life-jacket-automatic-inflatable-150n", "tc-lse-0404": "pelampung-life-jacket-workvest", "tc-lse-0405": "jaket-pelampung-life-jacket-dfy-ii", "ff-fbl-0193": "fire-blanket", "ff-fbl-0194": "fire-blanket-fiberglass-1mm", "ff-ext-0195": "fire-exthinguisher-apar", "ff-ext-0196": "fire-extinguisher-co2-7kg-apar", "ff-ext-0197": "fire-extinguisher-foam-trolley-50l", "ff-fhs-0198": "fire-hose-10-bar-65mm-x-30m", "ff-fhs-0199": "fire-hose-box-single", "ff-fhs-0200": "fire-hose-canvas-10-bar-50mm-x-20m-hose-coupling-nakajima-50mm", "ff-fhs-0201": "fire-hose-canvas-white-10-bar", "ff-smk-0202": "smoke-detector", "ppe-emf-0179": "ear-muff-kuning", "ppe-emf-0180": "earplug", "sft-sos-0101": "smoke-signal-man-over-board-sinyal-asap-mob", "sft-sos-0102": "epirb-emergency-position-indicating-radio-beacon", "gas-dtc-0101": "gas-detector", "lft-wre-0101": "wire-rope-tali-baja", "lft-swv-0745": "swivel-hook", "lft-clk-0150": "connecting-link-clk-26-21-2t", "lft-chb-0124": "chain-block", "tc-welding-0415": "welding-machine-mesin-las", "tc-welding-0418": "welding-cable-kabel-las", "tc-welding-0416": "cutting-torch", "tc-welding-0420": "chipping-hammer-palu-las", "tc-welding-0421": "wire-brush-sikat-kawat", "tc-welding-0417": "welding-electrode-elektroda-las", "tc-welding-0419": "welding-helmet-helm-las", "tc-welding-0422": "welding-gloves-sarung-tangan-las", "tc-welding-0423": "welding-sleeve-pelindung-lengan", "ind-bls-2101": "pot-blasting", "ind-pai-2201": "blasting-paint-hose", "ind-pai-2202": "steel-grit-abrasive-pasir-sandblasting", "tc-valve-85001": "gate-valve-bronze", "tc-valve-85002": "sdnr-valve-bronze", "tc-valve-85003": "gate-valve-cast-iron", "tc-valve-85004": "quick-closing-valve-bronze", "tc-valve-85005": "check-valve", "tc-valve-85006": "gate-valve-cast-steel", "tc-valve-85007": "butterfly-type-lever-handle", "tc-valve-85008": "butterfly-type-wafer-gear", "tc-valve-85009": "air-vent-head-flame", "tc-valve-85010": "sounding-plug-flush", "tc-valve-85011": "aluminium-fuel-tank-filler-cap", "tc-valve-85012": "rotary-hand-pump", "tc-electrical-15001": "pendant-light-ccd6-lampu-gantung", "tc-electrical-15002": "pendant-light-ds7-lampu-gantung", "tc-electrical-15003": "pendant-light-wb-lampu-gantung", "elc-kbl-0396": "kabel-marine-2-x-1-5mm-marine-cable", "elc-kbl-0398": "kabel-marine-4-x-1-5mm-marine-cable"};
+const PRODUCT_SLUGS = {"tc-anchor-0408": "chain-galvanis-rantai-galvanis", "tc-anchor-0409": "anchor-jangkar", "tc-anchor-0410": "anchor-swivel-swivel-jangkar", "tc-anchor-0411": "anchor-chains-rantai-jangkar", "tc-anchor-0412": "windlass-anchor-mesin-derek-jangkar", "tc-anchor-0413": "pneumatic-quick-release-kait-penarik-lepas-cepat", "tc-anchor-0414": "anchor-shackle-segel-jangkar-kapal", "tc-anchor-0415": "kenter-shackle-alat-sambung-rantai", "tc-anchor-0416": "segel-dapra-kapal", "tc-spareparts-0424": "submersible-pump-pompa-celup", "tc-spareparts-0425": "o-ring-kit", "tc-spareparts-0426": "munual-pump-pompa-manual", "tc-spareparts-0427": "aki-accu-genset-kapal-marine-battery", "tc-spareparts-0428": "filter-donaldson", "tc-spareparts-0429": "filter-sakura", "tc-spareparts-0430": "filter-weichai", "tc-spareparts-0431": "filter-jimco", "tc-spareparts-0432": "filter-fleetguard", "mrn-equ-0101": "barge-tarpaulin-a3-terpal-kapal", "mrn-equ-0102": "barge-tarpaulin-a5-terpal-kapal", "mrn-equ-0103": "zinc-anode", "mrn-oil-0101": "pertamina-oil-sae-40", "mrn-oil-0102": "pertamina-oil-turalik-v48", "mrn-oil-0103": "pertamina-oil-turalik-43", "mrn-oil-0104": "pertamina-meditran-oil-sae-10w", "mrn-oil-0105": "pertamina-meditran-oil-sae-30", "mrn-oil-0106": "pertamina-turalik-52", "rop-mor-0201": "pp-rope-monofilament-tali-polypropylene", "rop-mor-0202": "heaving-line-tali-buangan", "nav-lam-0451": "lampu-navigasi-bay-15d-24v-40w-navigation-lamp", "nav-lam-0452": "lampu-navigasi-bulb-p28s-24v-40w-navigation-bulb", "nav-lam-0453": "lampu-navigasi-e27-24v-40w-navigation-lamp", "nav-lam-0454": "lampu-navigasi-p28s-220v-65w-navigation-lamp", "nav-lam-0455": "lampu-navigasi-p28s-24v-40w-navigation-lamp", "nav-lam-0456": "lampu-navigasi-p28s-24v-60w-navigation-lamp", "nav-com-0101": "gps-navigator-furuno", "nav-com-0102": "automatic-identification-system-ais", "nav-com-0103": "fish-finder-navigation", "tc-lse-0401": "life-jacket-survival", "tc-lse-0402": "life-jacket-working", "tc-lse-0403": "life-jacket-automatic-inflatable-150n", "tc-lse-0404": "pelampung-life-jacket-workvest", "tc-lse-0405": "jaket-pelampung-life-jacket-dfy-ii", "ff-fbl-0193": "fire-blanket", "ff-fbl-0194": "fire-blanket-fiberglass-1mm", "ff-ext-0195": "fire-exthinguisher-apar", "ff-ext-0196": "fire-extinguisher-co2-7kg-apar", "ff-ext-0197": "fire-extinguisher-foam-trolley-50l", "ff-fhs-0198": "fire-hose-10-bar-65mm-x-30m", "ff-fhs-0199": "fire-hose-box-single", "ff-fhs-0200": "fire-hose-canvas-10-bar-50mm-x-20m-hose-coupling-nakajima-50mm", "ff-fhs-0201": "fire-hose-canvas-white-10-bar", "ff-smk-0202": "smoke-detector", "ppe-emf-0179": "ear-muff-kuning", "ppe-emf-0180": "earplug", "sft-sos-0101": "smoke-signal-man-over-board-sinyal-asap-mob", "sft-sos-0102": "epirb-emergency-position-indicating-radio-beacon", "gas-dtc-0101": "gas-detector", "lft-wre-0101": "wire-rope-tali-baja", "lft-swv-0745": "swivel-hook", "lft-clk-0150": "connecting-link-clk-26-21-2t", "lft-chb-0124": "chain-block", "tc-welding-0415": "welding-machine-mesin-las", "tc-welding-0418": "welding-cable-kabel-las", "tc-welding-0416": "cutting-torch", "tc-welding-0420": "chipping-hammer-palu-las", "tc-welding-0421": "wire-brush-sikat-kawat", "tc-welding-0417": "welding-electrode-elektroda-las", "tc-welding-0419": "welding-helmet-helm-las", "tc-welding-0422": "welding-gloves-sarung-tangan-las", "tc-welding-0423": "welding-sleeve-pelindung-lengan", "ind-bls-2101": "pot-blasting", "ind-pai-2201": "blasting-paint-hose", "ind-pai-2202": "steel-grit-abrasive-pasir-sandblasting", "tc-valve-85001": "gate-valve-bronze", "tc-valve-85002": "sdnr-valve-bronze", "tc-valve-85003": "gate-valve-cast-iron", "tc-valve-85004": "quick-closing-valve-bronze", "tc-valve-85005": "check-valve", "tc-valve-85006": "gate-valve-cast-steel", "tc-valve-85007": "butterfly-type-lever-handle", "tc-valve-85008": "butterfly-type-wafer-gear", "tc-valve-85009": "air-vent-head-flame", "tc-valve-85010": "sounding-plug-flush", "tc-valve-85011": "aluminium-fuel-tank-filler-cap", "tc-valve-85012": "rotary-hand-pump", "tc-electrical-15001": "pendant-light-ccd6-lampu-gantung", "tc-electrical-15002": "pendant-light-ds7-lampu-gantung", "tc-electrical-15003": "pendant-light-wb-lampu-gantung", "elc-kbl-0396": "kabel-marine-2-x-1-5mm-marine-cable", "elc-kbl-0398": "kabel-marine-4-x-1-5mm-marine-cable", "spc-wearpack-reflective": "safety-coverall-wearpack-reflective", "spc-icom-ic-m36-vhf-radio": "icom-ic-m36-marine-vhf-radio-ht-kapal", "spc-nautical-chart": "nautical-chart-peta-laut", "spc-ship-logbook": "logbook-buku-harian-kapal-deck-engine"};
 function getProductSlug(product) { const id = typeof product === 'string' ? product : product && product.id; return PRODUCT_SLUGS[id] || id || ''; }
 function getProductBySlug(slug) { return PRODUCTS.find(p => getProductSlug(p) === slug) || null; }

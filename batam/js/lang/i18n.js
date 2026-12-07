@@ -105,6 +105,47 @@
       if (view) { const label = T('product.view_product') + ' '; if (view.firstChild && view.firstChild.textContent !== label) view.firstChild.textContent = label; const aria = T('product.view_product') + ' ' + (name || ''); if (view.getAttribute('aria-label') !== aria) view.setAttribute('aria-label', aria); }
     });
 
+    /* Product detail pages: use the bilingual product catalog as the source of truth. */
+    const productId = document.body && document.body.dataset.productId;
+    const detailProduct = productId && Array.isArray(window.PRODUCTS)
+      ? window.PRODUCTS.find(item => item.id === productId) : null;
+    if (detailProduct) {
+      const productName = lang === 'id'
+        ? (detailProduct.nameID || detailProduct.name) : (detailProduct.nameEN || detailProduct.name);
+      const title = document.querySelector('.detail-title');
+      const crumb = document.getElementById('breadcrumbName');
+      if (title && productName) title.textContent = productName;
+      if (crumb && productName) crumb.textContent = productName;
+      const category = document.querySelector('.detail-cat-tag');
+      if (category) {
+        const categoryLabels = {
+          'personal-protective-equipment': ['PERSONAL PROTECTIVE EQUIPMENT', 'PERLENGKAPAN KESELAMATAN DIRI'],
+          'safety-coveralls-wearpacks': ['SAFETY COVERALLS & WEARPACKS', 'WEARPACK & PAKAIAN KESELAMATAN'],
+          'safety-ppe': ['SAFETY & PPE', 'KESELAMATAN & APD'],
+          'marine-products': ['MARINE PRODUCTS', 'PRODUK KELAUTAN'],
+          'marine-equipment': ['MARINE EQUIPMENT', 'PERALATAN KAPAL'],
+          'zinc-anodes': ['ZINC ANODES', 'ANODA SENG'],
+          'nautical-charts': ['NAUTICAL CHARTS', 'PETA LAUT'],
+          'marine-vhf-radios': ['MARINE VHF RADIOS', 'RADIO VHF MARINE / HT KAPAL'],
+          'ship-logbooks': ['SHIP LOGBOOKS', 'BUKU HARIAN KAPAL'],
+          'marine-ropes-mooring': ['MARINE ROPES & MOORING', 'TALI KAPAL & PERALATAN TAMBAT'],
+          'navigation-communication': ['NAVIGATION & COMMUNICATION', 'NAVIGASI & KOMUNIKASI'],
+          'navigation-lights': ['NAVIGATION LIGHTS', 'LAMPU NAVIGASI'],
+          'anchor-chains-shackles': ['ANCHOR, CHAINS & SHACKLES', 'JANGKAR, RANTAI & SEGEL'],
+          'ship-spareparts': ['SHIP SPAREPARTS', 'SUKU CADANG KAPAL'],
+          'lifting-rigging': ['LIFTING & RIGGING', 'PERALATAN ANGKAT & RIGGING'],
+          'welding-products': ['WELDING PRODUCTS', 'PRODUK PENGELASAN'],
+          'electrical-hardware': ['ELECTRICAL & HARDWARE', 'PERLENGKAPAN LISTRIK & PERANGKAT KERAS']
+        };
+        const labels = categoryLabels[detailProduct.cat];
+        if (labels) category.textContent = labels[lang === 'id' ? 1 : 0];
+      }
+    }
+    document.querySelectorAll('[data-desc-en][data-desc-id]').forEach(el => {
+      const value = lang === 'id' ? el.dataset.descId : el.dataset.descEn;
+      if (value && el.textContent !== value) el.textContent = value;
+    });
+
     /* Notify page-level scripts (e.g. hero slide actions) */
     document.dispatchEvent(new CustomEvent('langchange', { detail: { lang } }));
   }

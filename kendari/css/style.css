@@ -4989,3 +4989,13 @@ body[data-product-id] .related-product-footer a {
 @media (max-width: 360px) {
   body[data-product-id] .related-products-grid { grid-template-columns: 1fr; }
 }
+
+/* Product search clear control */
+.shop-search-bar{position:relative;display:block;width:100%;}
+.shop-search-bar input{display:block;width:100%;min-width:0;padding-right:96px;}
+.shop-search-bar .search-btn{position:absolute;right:0;top:0;height:100%;min-width:48px;z-index:2;cursor:pointer;}
+.shop-search-bar .search-clear-btn{position:absolute;right:48px;top:0;height:100%;min-width:40px;padding:0 10px;background:transparent;color:#536174;border:0;z-index:2;cursor:pointer;}
+.shop-search-bar .search-clear-btn:hover{color:var(--color-primary);background:transparent;}
+.shop-search-bar .search-clear-btn[hidden]{display:none!important;}
+.shop-search-bar input::-webkit-search-cancel-button{-webkit-appearance:none;appearance:none;}
+@media(max-width:560px){.shop-search-bar .search-btn{min-width:44px;}.shop-search-bar .search-clear-btn{right:44px;min-width:36px;}.shop-search-bar input{padding-right:86px;}}

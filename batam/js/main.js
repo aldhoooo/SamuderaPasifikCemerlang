@@ -69,13 +69,13 @@ const CartUI = {
   render() {
     const el = this.bodyEl; if (!el) return;
     if (!cart.items.length) {
-      el.innerHTML = `<div class="cart-empty"><i class="fas fa-shopping-cart"></i><p>Your inquiry list is empty.<br>Add products to send a WhatsApp inquiry.</p></div>`;
+      el.innerHTML = `<div class="cart-empty"><i class="fas fa-shopping-cart"></i><p>${window.T ? T('product.cart_empty') : 'Your inquiry list is empty.<br>Add products to send a WhatsApp inquiry.'}</p></div>`;
       return;
     }
     let html = '<div class="cart-items">';
     cart.items.forEach(item => {
       const pDisplay = item.price === 'POA'
-        ? `<span class="cart-item-price poa">Price on Application</span>`
+        ? `<span class="cart-item-price poa">${window.T ? T('product.cart_poa') : 'Price on Application'}</span>`
         : `<span class="cart-item-price">IDR ${(parseFloat(item.price)*item.qty).toFixed(2)}</span>`;
       html += `<div class="cart-item" data-id="${item.id}">
         <div class="cart-item-img">${item.emoji||'📦'}</div>
@@ -252,15 +252,23 @@ function initSticky() {
 /* ── Search (homepage) ────────────────────────────────────── */
 function initSearch() {
   const run = (val) => {
-    const q = val.trim().toLowerCase(); if (!q) return;
-    const sec = document.getElementById('productsSection');
-    if (sec) { sec.scrollIntoView({ behavior: 'smooth', block: 'start' }); setTimeout(() => filterProducts('', q), 500); }
-    else window.location.href = `shop.html?q=${encodeURIComponent(q)}`;
+    const q = String(val || '').trim();
+    if (!q) return;
+    // Always search the full catalogue so every product, not only homepage featured cards, is discoverable.
+    const target = new URL('shop.html', document.baseURI);
+    target.searchParams.set('q', q);
+    window.location.href = target.href;
   };
-  document.getElementById('searchBtn')?.addEventListener('click', () => run(document.getElementById('searchInput')?.value||''));
-  document.getElementById('searchInput')?.addEventListener('keydown', e => e.key==='Enter' && run(e.target.value));
-  document.getElementById('mobileSearchBtn')?.addEventListener('click', () => run(document.getElementById('mobileSearchInput')?.value||''));
-  document.getElementById('mobileSearchInput')?.addEventListener('keydown', e => e.key==='Enter' && run(e.target.value));
+  const bind = (inputId, buttonId) => {
+    const input = document.getElementById(inputId);
+    const button = document.getElementById(buttonId);
+    if (!input || input.dataset.searchBound === 'true') return;
+    input.dataset.searchBound = 'true';
+    button?.addEventListener('click', () => run(input.value));
+    input.addEventListener('keydown', e => { if (e.key === 'Enter') { e.preventDefault(); run(input.value); } });
+  };
+  bind('searchInput', 'searchBtn');
+  bind('mobileSearchInput', 'mobileSearchBtn');
 }
 
 /* ── Product Filter (homepage tabs) ───────────────────────── */
@@ -577,17 +585,22 @@ function initFeaturedCarousel(trackId, intervalMs) {
 }
 
 function featuredCardHtml(p) {
+  const lang = window.getCurrentLang ? window.getCurrentLang() : 'en';
+  const productName = lang === 'id' ? (p.nameID || p.name) : (p.nameEN || p.name);
+  const quickLabel = window.T ? T('shop.quick_view') : 'Quick View';
+  const addLabel = window.T ? T('shop.add') : 'Add';
+  const inquiryLabel = window.T ? T('shop.add_inquiry') : 'Add to Inquiry';
   const badgeHtml = p.badge
     ? `<div class="product-badges"><span class="badge badge-${p.badge}">${p.badgeLabel}</span></div>`
     : '';
   const priceHtml = p.price === 'POA'
-    ? `<span class="price-poa">Price on Application</span>`
+    ? `<span class="price-poa">${window.T ? T('product.cart_poa') : 'Price on Application'}</span>`
     : `<span class="price-current">AED ${parseFloat(p.price).toFixed(2)}</span>${p.oldPrice ? `<span class="price-old">AED ${parseFloat(p.oldPrice).toFixed(2)}</span>` : ''}`;
 
   return `
     <div class="product-card reveal"
          data-id="${p.id}"
-         data-name="${p.name}"
+         data-name="${productName.replace(/"/g, '&quot;')}"
          data-price="${p.price}"
          data-category="${p.cat}"
          data-emoji="${String(p.emoji || '').replace(/"/g, '&quot;')}">
@@ -595,16 +608,16 @@ function featuredCardHtml(p) {
       <div class="product-img-wrap">
         <div class="product-img-placeholder">${p.emoji || ''}</div>
         <div class="product-actions-overlay">
-          <button class="overlay-btn btn-primary" onclick="addToCart(this.closest('.product-card'))">+ Add to Inquiry</button>
+          <button class="overlay-btn btn-primary" onclick="openFeaturedQuickView('${p.id}')">${quickLabel}</button>
         </div>
       </div>
       <div class="product-body">
-        <div class="product-category-tag">${String(p.cat || '').toUpperCase()}</div>
-        <a href="produk/${getProductSlug(p)}/"><h3 class="product-name">${p.name}</h3></a>
+        <div class="product-category-tag">${((window.T && T('category.' + p.cat) !== 'category.' + p.cat) ? T('category.' + p.cat) : String(p.cat || '')).toUpperCase()}</div>
+        <a href="produk/${getProductSlug(p)}/"><h3 class="product-name">${productName}</h3></a>
         <p class="product-desc">${getLocalizedDesc(p)}</p>
         <div class="product-footer">
           <div class="price-wrap">${priceHtml}</div>
-          <button class="add-to-cart-btn" onclick="addToCart(this.closest('.product-card'))"><i class="fas fa-plus"></i> Add</button>
+          <button class="add-to-cart-btn" onclick="addToCart(this.closest('.product-card'))"><i class="fas fa-plus"></i> ${addLabel}</button>
         </div>
       </div>
     </div>`;
@@ -637,6 +650,55 @@ function findFeaturedProduct(id) {
     || null;
 }
 
+
+/* ── Homepage product quick view ───────────────────────── */
+function openFeaturedQuickView(productId) {
+  const p = findFeaturedProduct(productId);
+  if (!p) return;
+  const lang = window.getCurrentLang ? window.getCurrentLang() : 'en';
+  const name = lang === 'id' ? (p.nameID || p.name) : (p.nameEN || p.name);
+  const desc = lang === 'id' ? (p.descID || p.short || '') : (p.descEN || p.short || p.descID || '');
+  const modal = document.getElementById('featuredQuickView');
+  if (!modal) return;
+  const imageWrap = modal.querySelector('[data-qv-image]');
+  imageWrap.replaceChildren();
+  if (p.image) {
+    const img = document.createElement('img');
+    img.src = p.image;
+    img.alt = name;
+    img.loading = 'eager';
+    img.onerror = function () { imageWrap.textContent = 'SPC'; };
+    imageWrap.appendChild(img);
+  } else {
+    imageWrap.textContent = 'SPC';
+  }
+  modal.querySelector('[data-qv-name]').textContent = name;
+  const categoryKey = 'category.' + (p.cat || '').replace(/-/g, '_');
+  const translatedCategory = window.T ? T(categoryKey) : '';
+  modal.querySelector('[data-qv-category]').textContent = (translatedCategory && translatedCategory !== categoryKey ? translatedCategory : (p.cat || '').replace(/-/g, ' ')).toUpperCase();
+  modal.querySelector('[data-qv-desc]').textContent = desc;
+  const priceLabel = modal.querySelector('[data-qv-price-label]');
+  if (priceLabel) priceLabel.textContent = (lang === 'id' ? 'Harga berdasarkan permintaan' : 'Price upon request');
+  modal.querySelector('[data-qv-details]').href = 'produk/' + getProductSlug(p) + '/';
+  modal.querySelector('[data-qv-add]').onclick = () => {
+    const card = document.querySelector('.product-card[data-id="' + productId + '"]');
+    if (card) addToCart(card);
+    closeFeaturedQuickView();
+  };
+  modal.hidden = false;
+  modal.setAttribute('aria-hidden', 'false');
+  document.body.classList.add('quick-view-open');
+  const closeButton = modal.querySelector('.featured-qv-close');
+  if (closeButton) closeButton.focus();
+}
+function closeFeaturedQuickView() {
+  const modal = document.getElementById('featuredQuickView');
+  if (!modal) return;
+  modal.hidden = true;
+  modal.setAttribute('aria-hidden', 'true');
+  document.body.classList.remove('quick-view-open');
+}
+
 /* ── Render featured grid (index.html) ──────────────────── */
 function renderFeatured() {
   const grid1 = document.getElementById('featured-grid-1');
@@ -645,14 +707,12 @@ function renderFeatured() {
 
   // ── Daftar produk manual untuk Grid 1 (8 produk) ──────────
   const grid1Ids = [
-    'd1407',   // Chain Galvanis (Rantai Galvanis)
-    'd1420',   // Tali PP Monofilament
-    'd75001',  // Terpal Kapal Tongkang A3
-    'd1401',   // Anchor (Jangkar)
-    'd1422',   // Wire Sling – Tali Kawat
-    'd1409',   // Kenter Shackle – Alat Sambung Rantai
-    's1101',   // Jaket Keselamatan - Working Type
-    'd1406'    // Anchor Chain - Rantai Jangkar
+    'mrn-equ-0103',                 // Zinc Anode
+    'spc-wearpack-reflective',      // Safety Wearpack
+    'spc-icom-ic-m36-vhf-radio',    // Icom IC-M36 Marine VHF Radio
+    'spc-ship-logbook',             // Ship Logbook Deck & Engine
+    'rop-mor-0201',                 // PP Rope Monofilament
+    'd1407', 'd75001', 'd1401'      // Other featured marine products
   ];
 
   // ── Daftar produk manual untuk Grid 2 (8 produk) ──────────
@@ -687,3 +747,16 @@ function renderFeatured() {
 }
 
 document.addEventListener('DOMContentLoaded', renderFeatured);
+
+
+document.addEventListener('langchange', () => { try { CartUI?.render?.(); CartUI?.updateBadge?.(); } catch (e) {} });
+
+function refreshFeaturedLanguage() {
+  ['featured-grid-1','featured-grid-2'].forEach(id => {
+    const grid = document.getElementById(id);
+    if (!grid) return;
+    const ids = [...grid.querySelectorAll('.product-card')].map(card => card.dataset.id);
+    grid.innerHTML = ids.map(id => { const p = PRODUCTS.find(item => item.id === id); return p ? featuredCardHtml(p) : ''; }).join('');
+  });
+}
+document.addEventListener('langchange', refreshFeaturedLanguage);

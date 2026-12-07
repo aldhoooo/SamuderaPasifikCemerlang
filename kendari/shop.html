@@ -116,9 +116,10 @@
 
       <!-- Search bar for shop -->
       <div style="margin-bottom:var(--space-lg);">
-        <div class="shop-search-bar">
-          <input type="text" id="shopSearchInput" data-i18n-placeholder="shop.search_ph" placeholder="Search products by name, category or keyword..." style="background:var(--color-white);"/>
-          <button class="search-btn" onclick="shopSearch()"><i class="fas fa-search"></i></button>
+        <div class="shop-search-bar" role="search">
+          <input type="search" id="shopSearchInput" data-i18n-placeholder="shop.search_ph" placeholder="Search products by name, category or keyword..." style="background:var(--color-white);" autocomplete="off" aria-label="Search products"/>
+          <button class="search-btn" type="button" onclick="shopSearch()" aria-label="Search products"><i class="fas fa-search"></i></button>
+          <button class="search-clear-btn" id="shopSearchClear" type="button" onclick="resetFilters()" aria-label="Clear search" hidden><i class="fas fa-times"></i></button>
         </div>
       </div>
 
@@ -131,7 +132,7 @@
       <div id="emptyState" style="display:none;text-align:center;padding:60px 20px;">
         <div style="font-size:4rem;margin-bottom:16px;">🔍</div>
         <h3 style="color:var(--color-primary);margin-bottom:8px;" data-i18n="shop.no_found">No products found</h3>
-        <p style="color:var(--color-text-muted);margin-bottom:24px;">Try a different search term or category.</p>
+        <p style="color:var(--color-text-muted);margin-bottom:24px;" data-i18n="shop.no_found_d">Try adjusting your search or filter criteria.</p>
         <button class="btn btn-navy" onclick="resetFilters()"><i class="fas fa-undo"></i> Reset Filters</button>
       </div>
 
@@ -176,10 +177,11 @@ function init() {
   currentCat  = params.get('cat') || 'all';
   searchQuery = params.get('q')   || '';
   if (searchQuery) document.getElementById('shopSearchInput').value = searchQuery;
+  const clearBtn = document.getElementById('shopSearchClear'); if (clearBtn) clearBtn.hidden = !searchQuery;
 
   // Update breadcrumb
   const catMeta = CATEGORIES.find(c => c.id === currentCat);
-  if (catMeta) document.getElementById('breadcrumbCat').textContent = catMeta.label;
+  if (catMeta) document.getElementById('breadcrumbCat').textContent = (T('category.' + catMeta.id) !== 'category.' + catMeta.id) ? T('category.' + catMeta.id) : catMeta.label;
 
   renderCatFilter();
   renderTagCloud();
@@ -197,20 +199,20 @@ function renderCatFilter() {
         ${subs.map(sub => `
           <button class="filter-subcat-btn ${currentCat === sub.id ? 'active' : ''}"
                   onclick="setCat('${sub.id}')">
-            <span class="filter-subcat-dash">—</span>${sub.label}
+            <span class="filter-subcat-dash">—</span>${T('category.' + sub.id) !== 'category.' + sub.id ? T('category.' + sub.id) : sub.label}
           </button>`).join('')}
       </div>` : '';
     if (parent.id === 'all') {
       return `<button class="filter-cat-btn ${currentCat === 'all' ? 'active' : ''}"
                       onclick="setCat('all')">
-                ${parent.icon ? parent.icon + ' ' : ''}${parent.label}
+                ${parent.icon ? parent.icon + ' ' : ''}${T('category.' + parent.id) !== 'category.' + parent.id ? T('category.' + parent.id) : parent.label}
               </button>`;
     }
     return `
       <div class="filter-cat-group">
         <button class="filter-cat-btn ${isParentActive ? 'active' : ''}"
                 onclick="toggleParentCat('${parent.id}')">
-          <span class="filter-cat-label">${parent.icon ? parent.icon + ' ' : ''}${parent.label}</span>
+          <span class="filter-cat-label">${parent.icon ? parent.icon + ' ' : ''}${T('category.' + parent.id) !== 'category.' + parent.id ? T('category.' + parent.id) : parent.label}</span>
           <i class="fas fa-chevron-${isParentActive ? 'down' : 'right'} filter-cat-arrow"></i>
         </button>
         ${subsHtml}
@@ -259,10 +261,17 @@ function setTag(tag) {
 }
 
 function shopSearch() {
-  searchQuery = document.getElementById('shopSearchInput').value.trim().toLowerCase();
+  searchQuery = document.getElementById('shopSearchInput').value.trim().toLocaleLowerCase();
   currentPage = 1;
   applyFilters();
 }
+const shopSearchInput = document.getElementById('shopSearchInput');
+shopSearchInput.addEventListener('input', () => {
+  if (!shopSearchInput.value.trim()) { currentCat = 'all'; currentTag = ''; currentSort = 'default'; document.getElementById('sortSelect').value = 'default'; renderCatFilter(); renderTagCloud(); }
+  shopSearch();
+  const clear = document.getElementById('shopSearchClear');
+  if (clear) clear.hidden = !shopSearchInput.value;
+});
 document.getElementById('shopSearchInput').addEventListener('keydown', e => e.key==='Enter' && shopSearch());
 
 function sortProducts() {
@@ -279,7 +288,7 @@ function applyFilters() {
   filteredList = PRODUCTS.filter(p => {
     if (matchCats && !matchCats.includes(p.cat)) return false;
     if (currentTag && !p.tags.includes(currentTag)) return false;
-    if (searchQuery && !p.name.toLowerCase().includes(searchQuery) && !p.short.toLowerCase().includes(searchQuery) && !p.tags.some(t=>t.includes(searchQuery))) return false;
+    if (searchQuery && ![p.id,p.name,p.nameEN,p.nameID,p.short,p.descEN,p.descID,p.cat,...(p.tags||[]),...(p.specs||[])].filter(Boolean).join(' ').toLocaleLowerCase().includes(searchQuery)) return false;
     return true;
   });
 
@@ -296,6 +305,7 @@ function applyFilters() {
 function resetFilters() {
   currentCat = 'all'; currentTag = ''; searchQuery = ''; currentPage = 1;
   document.getElementById('shopSearchInput').value = '';
+  const clearBtn = document.getElementById('shopSearchClear'); if (clearBtn) clearBtn.hidden = true;
   document.getElementById('sortSelect').value = 'default';
   renderCatFilter(); renderTagCloud(); applyFilters();
 }
@@ -304,7 +314,7 @@ function renderProducts() {
   const grid = document.getElementById('shopGrid');
   const empty = document.getElementById('emptyState');
   const count = document.getElementById('resultsCount');
-  count.innerHTML = `<strong>${filteredList.length}</strong> product${filteredList.length!==1?'s':''} found`;
+  count.innerHTML = `<strong>${filteredList.length}</strong> ${T('shop.products_found')}`;
 
   if (!filteredList.length) { grid.innerHTML = ''; empty.style.display = 'block'; return; }
   empty.style.display = 'none';
@@ -316,12 +326,12 @@ function renderProducts() {
   grid.innerHTML = page.map(p => {
     const badgeHtml = p.badge ? `<div class="product-badges"><span class="badge badge-${p.badge}">${p.badgeLabel}</span></div>` : '';
     const priceHtml = p.price === 'POA'
-      ? `<span class="price-poa">Price on Application</span>`
+      ? `<span class="price-poa">${T('product.cart_poa')}</span>`
       : `<span class="price-current">AED ${parseFloat(p.price).toFixed(2)}</span>${p.oldPrice ? `<span class="price-old">AED ${parseFloat(p.oldPrice).toFixed(2)}</span>` : ''}`;
 
     return `
       <div class="product-card"
-           data-id="${p.id}" data-name="${p.name.replace(/"/g,'&quot;')}"
+           data-id="${p.id}" data-name="${(getCurrentLang() === 'id' ? (p.nameID || p.name) : (p.nameEN || p.name)).replace(/"/g,'&quot;')}"
            data-price="${p.price}" data-category="${p.cat}" data-emoji="${p.emoji}">
         ${badgeHtml}
         <div class="product-img-wrap">
@@ -332,8 +342,8 @@ function renderProducts() {
           </div>
         </div>
         <div class="product-body">
-          <div class="product-category-tag">${p.cat.toUpperCase()}</div>
-          <a href="produk/${getProductSlug(p)}/"><h3 class="product-name">${p.name}</h3></a>
+          <div class="product-category-tag">${((T('category.' + p.cat) !== 'category.' + p.cat) ? T('category.' + p.cat) : p.cat).toUpperCase()}</div>
+          <a href="produk/${getProductSlug(p)}/"><h3 class="product-name">${getCurrentLang() === 'id' ? (p.nameID || p.name) : (p.nameEN || p.name)}</h3></a>
           <p class="product-desc">${getLocalizedDesc(p)}</p>
           <div class="product-footer">
             <div class="price-wrap">${priceHtml}</div>
@@ -391,7 +401,9 @@ document.addEventListener('DOMContentLoaded', init);
 
 // Keep product-desc text in sync with the EN/ID lang switcher
 document.addEventListener('langchange', () => {
-  renderProducts();
+  renderCatFilter();
+  renderTagCloud();
+  applyFilters();
 });
 </script>
 </body>
