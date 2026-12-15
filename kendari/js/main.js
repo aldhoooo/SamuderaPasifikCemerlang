@@ -512,9 +512,10 @@ document.addEventListener('DOMContentLoaded', () => {
 /* ── Auto-slide carousel: geser 1 kartu per interval, infinite loop ── */
 function initFeaturedCarousel(trackId, intervalMs) {
   const track = document.getElementById(trackId);
-  if (!track) return;
+  if (!track || track.dataset.carouselInitialized === 'true') return;
   const originalCards = Array.from(track.children);
   if (!originalCards.length) return;
+  track.dataset.carouselInitialized = 'true';
 
   // Gandakan semua kartu di belakang supaya transisi terlihat menyambung (infinite loop)
   originalCards.forEach(card => {
@@ -748,24 +749,55 @@ function renderFeatured() {
 
 document.addEventListener('DOMContentLoaded', renderFeatured);
 
-// Update descriptions without restarting the carousel or creating extra timers.
-document.addEventListener('langchange', () => {
-  document.querySelectorAll('.products-carousel__track .product-card').forEach(card => {
-    const product = getProductById(card.dataset.id);
-    const description = card.querySelector('.product-desc');
-    if (product && description) description.textContent = getLocalizedDesc(product);
-  });
-});
-
-
 document.addEventListener('langchange', () => { try { CartUI?.render?.(); CartUI?.updateBadge?.(); } catch (e) {} });
 
+/* Update featured-card language in place.
+   Do not replace grid.innerHTML here: the carousel owns cloned cards and its
+   running timer. Rebuilding the grid during langchange removes those clones,
+   while the timer continues translating the now-shorter track until it looks empty. */
 function refreshFeaturedLanguage() {
-  ['featured-grid-1','featured-grid-2'].forEach(id => {
-    const grid = document.getElementById(id);
-    if (!grid) return;
-    const ids = [...grid.querySelectorAll('.product-card')].map(card => card.dataset.id);
-    grid.innerHTML = ids.map(id => { const p = PRODUCTS.find(item => item.id === id); return p ? featuredCardHtml(p) : ''; }).join('');
+  const lang = window.getCurrentLang ? window.getCurrentLang() : 'en';
+  const quickLabel = window.T ? T('shop.quick_view') : 'Quick View';
+  const addLabel = window.T ? T('shop.add') : 'Add';
+  const poaLabel = window.T ? T('product.cart_poa') : 'Price on Application';
+
+  document.querySelectorAll('#featured-grid-1 .product-card, #featured-grid-2 .product-card').forEach(card => {
+    const product = findFeaturedProduct(card.dataset.id);
+    if (!product) return;
+
+    const productName = lang === 'id'
+      ? (product.nameID || product.name)
+      : (product.nameEN || product.name);
+    card.dataset.name = productName;
+
+    const nameEl = card.querySelector('.product-name');
+    if (nameEl && nameEl.textContent !== productName) nameEl.textContent = productName;
+
+    const description = card.querySelector('.product-desc');
+    const localizedDescription = getLocalizedDesc(product);
+    if (description && description.textContent !== localizedDescription) {
+      description.textContent = localizedDescription;
+    }
+
+    const categoryEl = card.querySelector('.product-category-tag');
+    if (categoryEl) {
+      const categoryKey = 'category.' + product.cat;
+      const translatedCategory = window.T ? T(categoryKey) : '';
+      const categoryLabel = ((translatedCategory && translatedCategory !== categoryKey)
+        ? translatedCategory : String(product.cat || '')).toUpperCase();
+      if (categoryEl.textContent !== categoryLabel) categoryEl.textContent = categoryLabel;
+    }
+
+    const quickButton = card.querySelector('.overlay-btn');
+    if (quickButton && quickButton.textContent !== quickLabel) quickButton.textContent = quickLabel;
+
+    const addButton = card.querySelector('.add-to-cart-btn');
+    if (addButton && addButton.textContent.trim() !== addLabel) {
+      addButton.innerHTML = '<i class="fas fa-plus"></i> ' + addLabel;
+    }
+
+    const poa = card.querySelector('.price-poa');
+    if (poa && poa.textContent !== poaLabel) poa.textContent = poaLabel;
   });
 }
 document.addEventListener('langchange', refreshFeaturedLanguage);
