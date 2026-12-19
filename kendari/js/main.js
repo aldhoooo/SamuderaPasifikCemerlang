@@ -172,7 +172,15 @@ const WhatsAppLead = {
       if (!/(?:wa\.me\/|api\.whatsapp\.com\/)/i.test(href)) return;
       const parsed = anchor.href;
       let phone = '';
-      try { const u = new URL(parsed); phone = u.hostname.toLowerCase() === 'api.whatsapp.com' ? (u.searchParams.get('phone') || '') : (u.pathname.split('/').filter(Boolean).pop() || ''); } catch (_) {}
+      try {
+        const u = new URL(parsed);
+        phone = u.hostname.toLowerCase() === 'api.whatsapp.com'
+          ? (u.searchParams.get('phone') || '')
+          : (u.pathname.split('/').filter(Boolean).pop() || '');
+      } catch (_) {}
+      phone = phone.replace(/\D/g, '');
+      // Ignore share links and any WhatsApp URL without a valid destination number.
+      if (!phone) return;
       let message = '';
       try { const u = new URL(parsed); message = u.searchParams.get('text') || ''; } catch (_) {}
       e.preventDefault(); e.stopPropagation(); e.stopImmediatePropagation();
