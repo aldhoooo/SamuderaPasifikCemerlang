@@ -393,6 +393,37 @@ function renderCartSidebar() {
 <div class="img-zoom-overlay" id="imgZoomOverlay">
   <button class="img-zoom-close" id="imgZoomClose"><i class="fas fa-times"></i></button>
   <div class="img-zoom-content" id="imgZoomContent"></div>
+</div>
+
+<!-- SPC WhatsApp Lead Form -->
+<div class="spc-lead-overlay" id="spcLeadOverlay" aria-hidden="true">
+  <section class="spc-lead-modal" role="dialog" aria-modal="true" aria-labelledby="spcLeadTitle">
+    <div class="spc-lead-header">
+      <div class="spc-lead-heading-icon"><i class="fas fa-clipboard-list"></i></div>
+      <div class="spc-lead-heading-copy">
+        <span class="spc-lead-eyebrow">PT SAMUDERA PASIFIK CEMERLANG</span>
+        <h2 id="spcLeadTitle" data-i18n="lead.title">Send Your Inquiry</h2>
+        <p data-i18n="lead.subtitle">Please complete the form before continuing to WhatsApp.</p>
+      </div>
+      <button type="button" class="spc-lead-close" id="spcLeadClose" aria-label="Close"><i class="fas fa-times"></i></button>
+    </div>
+    <form id="spcLeadForm" class="spc-lead-form">
+      <div class="spc-lead-field">
+        <label for="spcLeadName"><span data-i18n="lead.name">Your Name</span> <b>*</b></label>
+        <input id="spcLeadName" name="lead_name" type="text" autocomplete="name" maxlength="100" required data-i18n-placeholder="lead.name_placeholder" placeholder="Enter your full name">
+      </div>
+      <div class="spc-lead-field">
+        <label for="spcLeadCompany"><span data-i18n="lead.company">Company Name</span> <b>*</b></label>
+        <input id="spcLeadCompany" name="lead_company" type="text" autocomplete="organization" maxlength="150" required data-i18n-placeholder="lead.company_placeholder" placeholder="Enter your company name">
+      </div>
+      <div class="spc-lead-field">
+        <label for="spcLeadRequirement"><span data-i18n="lead.requirement">Inquiry / Requirement</span> <b>*</b></label>
+        <textarea id="spcLeadRequirement" name="lead_requirement" rows="4" maxlength="1500" required data-i18n-placeholder="lead.requirement_placeholder" placeholder="Tell us what you need..."></textarea>
+      </div>
+      <p class="spc-lead-privacy"><i class="fas fa-lock"></i> <span data-i18n="lead.privacy">Your information will be included in your WhatsApp inquiry.</span></p>
+      <button type="submit" class="btn btn-whatsapp spc-lead-submit"><i class="fab fa-whatsapp"></i><span data-i18n="lead.continue">Continue to WhatsApp</span><i class="fas fa-arrow-right"></i></button>
+    </form>
+  </section>
 </div>`;
 }
 

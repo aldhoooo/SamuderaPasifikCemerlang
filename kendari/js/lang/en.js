@@ -473,3 +473,16 @@ Object.assign(window.LANG_EN, {
   "product.back_top": "Back to top",
   "product.cookie_policy": "Privacy Policy"
 });
+
+
+/* SPC WhatsApp Lead Form translations */
+window.LANG_EN['lead.title'] = 'Send Your Inquiry';
+window.LANG_EN['lead.subtitle'] = 'Please complete the form before continuing to WhatsApp.';
+window.LANG_EN['lead.name'] = 'Your Name';
+window.LANG_EN['lead.name_placeholder'] = 'Enter your full name';
+window.LANG_EN['lead.company'] = 'Company Name';
+window.LANG_EN['lead.company_placeholder'] = 'Enter your company name';
+window.LANG_EN['lead.requirement'] = 'Inquiry / Requirement';
+window.LANG_EN['lead.requirement_placeholder'] = 'Tell us what product or service you need...';
+window.LANG_EN['lead.privacy'] = 'Your information will be included in your WhatsApp inquiry.';
+window.LANG_EN['lead.continue'] = 'Continue to WhatsApp';

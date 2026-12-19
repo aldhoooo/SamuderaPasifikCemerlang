@@ -473,3 +473,16 @@ Object.assign(window.LANG_ID, {
   "product.back_top": "Kembali ke atas",
   "product.cookie_policy": "Kebijakan Privasi"
 });
+
+
+/* SPC WhatsApp Lead Form translations */
+window.LANG_ID['lead.title'] = 'Kirim Pertanyaan Anda';
+window.LANG_ID['lead.subtitle'] = 'Lengkapi formulir sebelum melanjutkan ke WhatsApp.';
+window.LANG_ID['lead.name'] = 'Nama Anda';
+window.LANG_ID['lead.name_placeholder'] = 'Masukkan nama lengkap';
+window.LANG_ID['lead.company'] = 'Nama Perusahaan';
+window.LANG_ID['lead.company_placeholder'] = 'Masukkan nama perusahaan';
+window.LANG_ID['lead.requirement'] = 'Kebutuhan / Pertanyaan';
+window.LANG_ID['lead.requirement_placeholder'] = 'Jelaskan produk atau kebutuhan Anda...';
+window.LANG_ID['lead.privacy'] = 'Informasi ini akan disertakan dalam pesan WhatsApp Anda.';
+window.LANG_ID['lead.continue'] = 'Lanjutkan ke WhatsApp';

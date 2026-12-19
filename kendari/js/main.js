@@ -126,7 +126,79 @@ const CartUI = {
 
   sendWA(phone) {
     if (!cart.items.length) { showToast(window.T ? T('product.empty_inquiry') : 'Your inquiry list is empty!', 'error'); return; }
-    window.open(cart.buildWAMessage(phone), '_blank');
+    const message = cart.buildWAMessage(phone).split('?text=')[1] || '';
+    const decodedMessage = message ? decodeURIComponent(message.replace(/\+/g, '%20')) : '';
+    WhatsAppLead.open({ phone: phone || (typeof SITE !== 'undefined' ? SITE.phoneWA : ''), message: decodedMessage, source: 'cart' });
+  }
+};
+
+/* ── WhatsApp Lead Form ───────────────────────────────────── */
+const WhatsAppLead = {
+  pending: null,
+  init() {
+    if (this._initialized) return;
+    this._initialized = true;
+    const overlay = document.getElementById('spcLeadOverlay');
+    const form = document.getElementById('spcLeadForm');
+    const close = () => this.close();
+    document.getElementById('spcLeadClose')?.addEventListener('click', close);
+    overlay?.addEventListener('click', e => { if (e.target === overlay) close(); });
+    document.addEventListener('keydown', e => { if (e.key === 'Escape' && overlay?.classList.contains('open')) close(); });
+    form?.addEventListener('submit', e => {
+      e.preventDefault();
+      const name = document.getElementById('spcLeadName')?.value.trim() || '';
+      const company = document.getElementById('spcLeadCompany')?.value.trim() || '';
+      const requirement = document.getElementById('spcLeadRequirement')?.value.trim() || '';
+      if (!name || !company || !requirement) { form.reportValidity(); return; }
+      const pending = this.pending || {};
+      const lang = window.getCurrentLang?.() || 'en';
+      const labels = lang === 'id'
+        ? { greeting: 'Halo PT Samudera Pasifik Cemerlang,', name: 'Nama', company: 'Perusahaan', requirement: 'Kebutuhan / Pertanyaan', source: 'Sumber' }
+        : { greeting: 'Hello PT Samudera Pasifik Cemerlang,', name: 'Name', company: 'Company', requirement: 'Inquiry / Requirement', source: 'Source' };
+      let message = `${labels.greeting}\n\n${labels.name}: ${name}\n${labels.company}: ${company}\n${labels.requirement}: ${requirement}`;
+      if (pending.message) message += `\n\n${pending.message}`;
+      const phone = String(pending.phone || '').replace(/\D/g, '');
+      if (!phone) { showToast('WhatsApp destination is not configured.', 'error'); return; }
+      const url = `https://wa.me/${phone}?text=${encodeURIComponent(message)}`;
+      this.close();
+      window.open(url, '_blank', 'noopener,noreferrer');
+      if (typeof pending.onComplete === 'function') pending.onComplete();
+    });
+    // Capture all ordinary WhatsApp links before page-specific handlers can bypass the form.
+    document.addEventListener('click', e => {
+      const anchor = e.target.closest?.('a[href]');
+      if (!anchor) return;
+      const href = anchor.getAttribute('href') || '';
+      if (!/(?:wa\.me\/|api\.whatsapp\.com\/)/i.test(href)) return;
+      const parsed = anchor.href;
+      let phone = '';
+      try { const u = new URL(parsed); phone = u.hostname.toLowerCase() === 'api.whatsapp.com' ? (u.searchParams.get('phone') || '') : (u.pathname.split('/').filter(Boolean).pop() || ''); } catch (_) {}
+      let message = '';
+      try { const u = new URL(parsed); message = u.searchParams.get('text') || ''; } catch (_) {}
+      e.preventDefault(); e.stopPropagation(); e.stopImmediatePropagation();
+      this.open({ phone, message, source: anchor.id || anchor.className || 'link' });
+    }, true);
+  },
+  open(options = {}) {
+    const overlay = document.getElementById('spcLeadOverlay');
+    if (!overlay) { showToast('Inquiry form is unavailable. Please refresh the page.', 'error'); return; }
+    this.pending = { phone: options.phone || '', message: options.message || '', source: options.source || 'website', onComplete: options.onComplete || null };
+    const nameInput = document.getElementById('spcLeadName');
+    const companyInput = document.getElementById('spcLeadCompany');
+    const requirement = document.getElementById('spcLeadRequirement');
+    if (!overlay.classList.contains('open')) {
+      if (nameInput) nameInput.value = options.prefill?.name || '';
+      if (companyInput) companyInput.value = options.prefill?.company || '';
+      if (requirement) requirement.value = options.prefill?.requirement || '';
+    }
+    overlay.classList.add('open'); overlay.setAttribute('aria-hidden', 'false');
+    document.body.classList.add('spc-lead-open');
+    window.setTimeout(() => document.getElementById('spcLeadName')?.focus(), 80);
+  },
+  close() {
+    const overlay = document.getElementById('spcLeadOverlay');
+    overlay?.classList.remove('open'); overlay?.setAttribute('aria-hidden', 'true');
+    document.body.classList.remove('spc-lead-open');
   }
 };
 
@@ -313,23 +385,6 @@ function initDetailQty() {
   document.getElementById('qtyPlus')?.addEventListener('click', () => { inp.value = +inp.value + 1; });
 }
 
-/* ── Contact Form ─────────────────────────────────────────── */
-function initContactForm() {
-  const form = document.getElementById('contactForm'); if (!form) return;
-  form.addEventListener('submit', e => {
-    e.preventDefault();
-    const name    = form.querySelector('[name=name]')?.value || '';
-    const email   = form.querySelector('[name=email]')?.value || '';
-    const product = form.querySelector('[name=product]')?.value || '';
-    const msg     = form.querySelector('[name=message]')?.value || '';
-    const phone   = form.querySelector('[name=phone]')?.value || '';
-    const waMsg   = `*New Inquiry from Website*\n\n*Name:* ${name}\n*Email:* ${email}\n*Phone:* ${phone}\n*Product Interest:* ${product}\n\n*Message:*\n${msg}`;
-    window.open(`https://wa.me/6282186846488?text=${encodeURIComponent(waMsg)}`, '_blank');
-    document.getElementById('formSuccess').style.display = 'block';
-    form.style.display = 'none';
-  });
-}
-
 /* ── FAQ Accordion ────────────────────────────────────────── */
 function initFAQ() {
   document.querySelectorAll('.faq-question').forEach(btn => {
@@ -418,10 +473,10 @@ document.addEventListener('DOMContentLoaded', () => {
   initProductTabs();
   initDetailTabs();
   initDetailQty();
-  initContactForm();
   initFAQ();
   initWAFloat();
   initCtaWA();
+  WhatsAppLead.init();
 });
 
 /* ── Additional: Shop Sidebar Mobile Toggle ───────────────── */
