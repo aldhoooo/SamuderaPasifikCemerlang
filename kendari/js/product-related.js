@@ -52,13 +52,14 @@
   function renderRelatedProducts() {
     const grid = document.getElementById('relatedGrid');
     const currentId = document.body && document.body.dataset.productId;
-    if (!grid || !currentId || !Array.isArray(window.PRODUCTS)) return;
+    const catalog = typeof PRODUCTS !== 'undefined' && Array.isArray(PRODUCTS) ? PRODUCTS : (window.PRODUCTS || []);
+    if (!grid || !currentId || !Array.isArray(catalog)) return;
 
-    const current = window.PRODUCTS.find(function (item) { return item.id === currentId; });
+    const current = catalog.find(function (item) { return item.id === currentId; });
     if (!current) return;
 
     const group = recommendationGroup(current);
-    const all = window.PRODUCTS.filter(function (item) { return item && item.id && item.id !== currentId; });
+    const all = catalog.filter(function (item) { return item && item.id && item.id !== currentId; });
     let candidates = all.filter(function (item) { return recommendationGroup(item) === group; });
 
     // Keep recommendations tightly relevant; never fall back to unrelated products.
