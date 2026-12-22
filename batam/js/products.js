@@ -1043,6 +1043,493 @@ const PRODUCTS = [
     specs: ['Deck Log Book - Yellow cover', 'Engine Log Book - Red cover', 'Application: Daily vessel operational records'],
   },
 
+  {
+    "id": "tc-spareparts-0433",
+    "name": "Air Filter Donaldson - Filter Udara Donaldson",
+    "nameEN": "Air Filter Donaldson",
+    "nameID": "Filter Udara Donaldson",
+    "short": "Filter Udara Donaldson dari Donaldson digunakan untuk membantu menyaring kontaminan pada sistem penyaringan udara masuk. Pemilihan filter perlu disesuaikan dengan merek dan tipe mesin, nomor part, serta ukuran filter. SPC melayani permintaan sparepart kapal dan industri di Batam; hubungi tim kami untuk pengecekan kecocokan dan ketersediaan.",
+    "descEN": "Air Filter Donaldson by Donaldson is designed for filtration in the air intake system. Filter selection should be matched to the equipment make and model, part number, and filter dimensions. SPC handles marine and industrial spare-parts enquiries in Batam; contact our team to confirm compatibility and availability.",
+    "descID": "Filter Udara Donaldson dari Donaldson digunakan untuk membantu menyaring kontaminan pada sistem penyaringan udara masuk. Pemilihan filter perlu disesuaikan dengan merek dan tipe mesin, nomor part, serta ukuran filter. SPC melayani permintaan sparepart kapal dan industri di Batam; hubungi tim kami untuk pengecekan kecocokan dan ketersediaan.",
+    "price": "POA",
+    "cat": "ship-spareparts",
+    "tags": [
+      "air filter",
+      "air filtration",
+      "donaldson",
+      "ship spareparts",
+      "marine spareparts"
+    ],
+    "badge": "",
+    "badgeLabel": "",
+    "image": "",
+    "emoji": "📦",
+    "specs": [
+      "Brand: Donaldson",
+      "Filter function: Air filtration",
+      "Part number / dimensions: Confirm upon inquiry",
+      "Compatibility: Confirm by equipment make and model"
+    ]
+  },
+  {
+    "id": "tc-spareparts-0434",
+    "name": "Air Filter Jimco - Filter Udara Jimco",
+    "nameEN": "Air Filter Jimco",
+    "nameID": "Filter Udara Jimco",
+    "short": "Filter Udara Jimco dari Jimco digunakan untuk membantu menyaring kontaminan pada sistem penyaringan udara masuk. Pemilihan filter perlu disesuaikan dengan merek dan tipe mesin, nomor part, serta ukuran filter. SPC melayani permintaan sparepart kapal dan industri di Batam; hubungi tim kami untuk pengecekan kecocokan dan ketersediaan.",
+    "descEN": "Air Filter Jimco by Jimco is designed for filtration in the air intake system. Filter selection should be matched to the equipment make and model, part number, and filter dimensions. SPC handles marine and industrial spare-parts enquiries in Batam; contact our team to confirm compatibility and availability.",
+    "descID": "Filter Udara Jimco dari Jimco digunakan untuk membantu menyaring kontaminan pada sistem penyaringan udara masuk. Pemilihan filter perlu disesuaikan dengan merek dan tipe mesin, nomor part, serta ukuran filter. SPC melayani permintaan sparepart kapal dan industri di Batam; hubungi tim kami untuk pengecekan kecocokan dan ketersediaan.",
+    "price": "POA",
+    "cat": "ship-spareparts",
+    "tags": [
+      "air filter",
+      "air filtration",
+      "jimco",
+      "ship spareparts",
+      "marine spareparts"
+    ],
+    "badge": "",
+    "badgeLabel": "",
+    "image": "",
+    "emoji": "📦",
+    "specs": [
+      "Brand: Jimco",
+      "Filter function: Air filtration",
+      "Part number / dimensions: Confirm upon inquiry",
+      "Compatibility: Confirm by equipment make and model"
+    ]
+  },
+  {
+    "id": "tc-spareparts-0435",
+    "name": "Fuel Filter Donaldson - Filter Solar Donaldson",
+    "nameEN": "Fuel Filter Donaldson",
+    "nameID": "Filter Bahan Bakar Donaldson",
+    "short": "Filter Bahan Bakar Donaldson dari Donaldson digunakan untuk membantu menyaring kontaminan pada sistem penyaringan bahan bakar. Pemilihan filter perlu disesuaikan dengan merek dan tipe mesin, nomor part, serta ukuran filter. SPC melayani permintaan sparepart kapal dan industri di Batam; hubungi tim kami untuk pengecekan kecocokan dan ketersediaan.",
+    "descEN": "Fuel Filter Donaldson by Donaldson is designed for filtration in the fuel supply system. Filter selection should be matched to the equipment make and model, part number, and filter dimensions. SPC handles marine and industrial spare-parts enquiries in Batam; contact our team to confirm compatibility and availability.",
+    "descID": "Filter Bahan Bakar Donaldson dari Donaldson digunakan untuk membantu menyaring kontaminan pada sistem penyaringan bahan bakar. Pemilihan filter perlu disesuaikan dengan merek dan tipe mesin, nomor part, serta ukuran filter. SPC melayani permintaan sparepart kapal dan industri di Batam; hubungi tim kami untuk pengecekan kecocokan dan ketersediaan.",
+    "price": "POA",
+    "cat": "ship-spareparts",
+    "tags": [
+      "fuel filter",
+      "fuel filtration",
+      "donaldson",
+      "ship spareparts",
+      "marine spareparts"
+    ],
+    "badge": "",
+    "badgeLabel": "",
+    "image": "",
+    "emoji": "📦",
+    "specs": [
+      "Brand: Donaldson",
+      "Filter function: Fuel filtration",
+      "Part number / dimensions: Confirm upon inquiry",
+      "Compatibility: Confirm by equipment make and model"
+    ]
+  },
+  {
+    "id": "tc-spareparts-0436",
+    "name": "Fuel Filter Jimco - Filter Solar Jimco",
+    "nameEN": "Fuel Filter Jimco",
+    "nameID": "Filter Bahan Bakar Jimco",
+    "short": "Filter Bahan Bakar Jimco dari Jimco digunakan untuk membantu menyaring kontaminan pada sistem penyaringan bahan bakar. Pemilihan filter perlu disesuaikan dengan merek dan tipe mesin, nomor part, serta ukuran filter. SPC melayani permintaan sparepart kapal dan industri di Batam; hubungi tim kami untuk pengecekan kecocokan dan ketersediaan.",
+    "descEN": "Fuel Filter Jimco by Jimco is designed for filtration in the fuel supply system. Filter selection should be matched to the equipment make and model, part number, and filter dimensions. SPC handles marine and industrial spare-parts enquiries in Batam; contact our team to confirm compatibility and availability.",
+    "descID": "Filter Bahan Bakar Jimco dari Jimco digunakan untuk membantu menyaring kontaminan pada sistem penyaringan bahan bakar. Pemilihan filter perlu disesuaikan dengan merek dan tipe mesin, nomor part, serta ukuran filter. SPC melayani permintaan sparepart kapal dan industri di Batam; hubungi tim kami untuk pengecekan kecocokan dan ketersediaan.",
+    "price": "POA",
+    "cat": "ship-spareparts",
+    "tags": [
+      "fuel filter",
+      "fuel filtration",
+      "jimco",
+      "ship spareparts",
+      "marine spareparts"
+    ],
+    "badge": "",
+    "badgeLabel": "",
+    "image": "",
+    "emoji": "📦",
+    "specs": [
+      "Brand: Jimco",
+      "Filter function: Fuel filtration",
+      "Part number / dimensions: Confirm upon inquiry",
+      "Compatibility: Confirm by equipment make and model"
+    ]
+  },
+  {
+    "id": "tc-spareparts-0437",
+    "name": "Fuel Filter Sakura - Filter Solar Sakura",
+    "nameEN": "Fuel Filter Sakura",
+    "nameID": "Filter Bahan Bakar Sakura",
+    "short": "Filter Bahan Bakar Sakura dari Sakura digunakan untuk membantu menyaring kontaminan pada sistem penyaringan bahan bakar. Pemilihan filter perlu disesuaikan dengan merek dan tipe mesin, nomor part, serta ukuran filter. SPC melayani permintaan sparepart kapal dan industri di Batam; hubungi tim kami untuk pengecekan kecocokan dan ketersediaan.",
+    "descEN": "Fuel Filter Sakura by Sakura is designed for filtration in the fuel supply system. Filter selection should be matched to the equipment make and model, part number, and filter dimensions. SPC handles marine and industrial spare-parts enquiries in Batam; contact our team to confirm compatibility and availability.",
+    "descID": "Filter Bahan Bakar Sakura dari Sakura digunakan untuk membantu menyaring kontaminan pada sistem penyaringan bahan bakar. Pemilihan filter perlu disesuaikan dengan merek dan tipe mesin, nomor part, serta ukuran filter. SPC melayani permintaan sparepart kapal dan industri di Batam; hubungi tim kami untuk pengecekan kecocokan dan ketersediaan.",
+    "price": "POA",
+    "cat": "ship-spareparts",
+    "tags": [
+      "fuel filter",
+      "fuel filtration",
+      "sakura",
+      "ship spareparts",
+      "marine spareparts"
+    ],
+    "badge": "",
+    "badgeLabel": "",
+    "image": "",
+    "emoji": "📦",
+    "specs": [
+      "Brand: Sakura",
+      "Filter function: Fuel filtration",
+      "Part number / dimensions: Confirm upon inquiry",
+      "Compatibility: Confirm by equipment make and model"
+    ]
+  },
+  {
+    "id": "tc-spareparts-0438",
+    "name": "Fuel Filter Weichai - Filter Solar Weichai",
+    "nameEN": "Fuel Filter Weichai",
+    "nameID": "Filter Bahan Bakar Weichai",
+    "short": "Filter Bahan Bakar Weichai dari Weichai digunakan untuk membantu menyaring kontaminan pada sistem penyaringan bahan bakar. Pemilihan filter perlu disesuaikan dengan merek dan tipe mesin, nomor part, serta ukuran filter. SPC melayani permintaan sparepart kapal dan industri di Batam; hubungi tim kami untuk pengecekan kecocokan dan ketersediaan.",
+    "descEN": "Fuel Filter Weichai by Weichai is designed for filtration in the fuel supply system. Filter selection should be matched to the equipment make and model, part number, and filter dimensions. SPC handles marine and industrial spare-parts enquiries in Batam; contact our team to confirm compatibility and availability.",
+    "descID": "Filter Bahan Bakar Weichai dari Weichai digunakan untuk membantu menyaring kontaminan pada sistem penyaringan bahan bakar. Pemilihan filter perlu disesuaikan dengan merek dan tipe mesin, nomor part, serta ukuran filter. SPC melayani permintaan sparepart kapal dan industri di Batam; hubungi tim kami untuk pengecekan kecocokan dan ketersediaan.",
+    "price": "POA",
+    "cat": "ship-spareparts",
+    "tags": [
+      "fuel filter",
+      "fuel filtration",
+      "weichai",
+      "ship spareparts",
+      "marine spareparts"
+    ],
+    "badge": "",
+    "badgeLabel": "",
+    "image": "",
+    "emoji": "📦",
+    "specs": [
+      "Brand: Weichai",
+      "Filter function: Fuel filtration",
+      "Part number / dimensions: Confirm upon inquiry",
+      "Compatibility: Confirm by equipment make and model"
+    ]
+  },
+  {
+    "id": "tc-spareparts-0439",
+    "name": "Hydraulic Filter Sakura - Filter Hidrolik Sakura",
+    "nameEN": "Hydraulic Filter Sakura",
+    "nameID": "Filter Hidrolik Sakura",
+    "short": "Filter Hidrolik Sakura dari Sakura digunakan untuk membantu menyaring kontaminan pada sistem penyaringan oli hidrolik. Pemilihan filter perlu disesuaikan dengan merek dan tipe mesin, nomor part, serta ukuran filter. SPC melayani permintaan sparepart kapal dan industri di Batam; hubungi tim kami untuk pengecekan kecocokan dan ketersediaan.",
+    "descEN": "Hydraulic Filter Sakura by Sakura is designed for filtration in the hydraulic oil system. Filter selection should be matched to the equipment make and model, part number, and filter dimensions. SPC handles marine and industrial spare-parts enquiries in Batam; contact our team to confirm compatibility and availability.",
+    "descID": "Filter Hidrolik Sakura dari Sakura digunakan untuk membantu menyaring kontaminan pada sistem penyaringan oli hidrolik. Pemilihan filter perlu disesuaikan dengan merek dan tipe mesin, nomor part, serta ukuran filter. SPC melayani permintaan sparepart kapal dan industri di Batam; hubungi tim kami untuk pengecekan kecocokan dan ketersediaan.",
+    "price": "POA",
+    "cat": "ship-spareparts",
+    "tags": [
+      "hydraulic filter",
+      "hydraulic filtration",
+      "sakura",
+      "ship spareparts",
+      "marine spareparts"
+    ],
+    "badge": "",
+    "badgeLabel": "",
+    "image": "",
+    "emoji": "📦",
+    "specs": [
+      "Brand: Sakura",
+      "Filter function: Hydraulic oil filtration",
+      "Part number / dimensions: Confirm upon inquiry",
+      "Compatibility: Confirm by equipment make and model"
+    ]
+  },
+  {
+    "id": "tc-spareparts-0440",
+    "name": "Oil Filter Donaldson - Filter Oli Donaldson",
+    "nameEN": "Oil Filter Donaldson",
+    "nameID": "Filter Oli Donaldson",
+    "short": "Filter Oli Donaldson dari Donaldson digunakan untuk membantu menyaring kontaminan pada sistem penyaringan oli pelumas mesin. Pemilihan filter perlu disesuaikan dengan merek dan tipe mesin, nomor part, serta ukuran filter. SPC melayani permintaan sparepart kapal dan industri di Batam; hubungi tim kami untuk pengecekan kecocokan dan ketersediaan.",
+    "descEN": "Oil Filter Donaldson by Donaldson is designed for filtration in the engine lubricating oil system. Filter selection should be matched to the equipment make and model, part number, and filter dimensions. SPC handles marine and industrial spare-parts enquiries in Batam; contact our team to confirm compatibility and availability.",
+    "descID": "Filter Oli Donaldson dari Donaldson digunakan untuk membantu menyaring kontaminan pada sistem penyaringan oli pelumas mesin. Pemilihan filter perlu disesuaikan dengan merek dan tipe mesin, nomor part, serta ukuran filter. SPC melayani permintaan sparepart kapal dan industri di Batam; hubungi tim kami untuk pengecekan kecocokan dan ketersediaan.",
+    "price": "POA",
+    "cat": "ship-spareparts",
+    "tags": [
+      "oil filter",
+      "oil filtration",
+      "donaldson",
+      "ship spareparts",
+      "marine spareparts"
+    ],
+    "badge": "",
+    "badgeLabel": "",
+    "image": "",
+    "emoji": "📦",
+    "specs": [
+      "Brand: Donaldson",
+      "Filter function: Engine oil filtration",
+      "Part number / dimensions: Confirm upon inquiry",
+      "Compatibility: Confirm by equipment make and model"
+    ]
+  },
+  {
+    "id": "tc-spareparts-0441",
+    "name": "Oil Filter Fleetguard - Filter Oli Fleetguard",
+    "nameEN": "Oil Filter Fleetguard",
+    "nameID": "Filter Oli Fleetguard",
+    "short": "Filter Oli Fleetguard dari Fleetguard digunakan untuk membantu menyaring kontaminan pada sistem penyaringan oli pelumas mesin. Pemilihan filter perlu disesuaikan dengan merek dan tipe mesin, nomor part, serta ukuran filter. SPC melayani permintaan sparepart kapal dan industri di Batam; hubungi tim kami untuk pengecekan kecocokan dan ketersediaan.",
+    "descEN": "Oil Filter Fleetguard by Fleetguard is designed for filtration in the engine lubricating oil system. Filter selection should be matched to the equipment make and model, part number, and filter dimensions. SPC handles marine and industrial spare-parts enquiries in Batam; contact our team to confirm compatibility and availability.",
+    "descID": "Filter Oli Fleetguard dari Fleetguard digunakan untuk membantu menyaring kontaminan pada sistem penyaringan oli pelumas mesin. Pemilihan filter perlu disesuaikan dengan merek dan tipe mesin, nomor part, serta ukuran filter. SPC melayani permintaan sparepart kapal dan industri di Batam; hubungi tim kami untuk pengecekan kecocokan dan ketersediaan.",
+    "price": "POA",
+    "cat": "ship-spareparts",
+    "tags": [
+      "oil filter",
+      "oil filtration",
+      "fleetguard",
+      "ship spareparts",
+      "marine spareparts"
+    ],
+    "badge": "",
+    "badgeLabel": "",
+    "image": "",
+    "emoji": "📦",
+    "specs": [
+      "Brand: Fleetguard",
+      "Filter function: Engine oil filtration",
+      "Part number / dimensions: Confirm upon inquiry",
+      "Compatibility: Confirm by equipment make and model"
+    ]
+  },
+  {
+    "id": "tc-spareparts-0442",
+    "name": "Oil Filter Jimco - Filter Oli Jimco",
+    "nameEN": "Oil Filter Jimco",
+    "nameID": "Filter Oli Jimco",
+    "short": "Filter Oli Jimco dari Jimco digunakan untuk membantu menyaring kontaminan pada sistem penyaringan oli pelumas mesin. Pemilihan filter perlu disesuaikan dengan merek dan tipe mesin, nomor part, serta ukuran filter. SPC melayani permintaan sparepart kapal dan industri di Batam; hubungi tim kami untuk pengecekan kecocokan dan ketersediaan.",
+    "descEN": "Oil Filter Jimco by Jimco is designed for filtration in the engine lubricating oil system. Filter selection should be matched to the equipment make and model, part number, and filter dimensions. SPC handles marine and industrial spare-parts enquiries in Batam; contact our team to confirm compatibility and availability.",
+    "descID": "Filter Oli Jimco dari Jimco digunakan untuk membantu menyaring kontaminan pada sistem penyaringan oli pelumas mesin. Pemilihan filter perlu disesuaikan dengan merek dan tipe mesin, nomor part, serta ukuran filter. SPC melayani permintaan sparepart kapal dan industri di Batam; hubungi tim kami untuk pengecekan kecocokan dan ketersediaan.",
+    "price": "POA",
+    "cat": "ship-spareparts",
+    "tags": [
+      "oil filter",
+      "oil filtration",
+      "jimco",
+      "ship spareparts",
+      "marine spareparts"
+    ],
+    "badge": "",
+    "badgeLabel": "",
+    "image": "",
+    "emoji": "📦",
+    "specs": [
+      "Brand: Jimco",
+      "Filter function: Engine oil filtration",
+      "Part number / dimensions: Confirm upon inquiry",
+      "Compatibility: Confirm by equipment make and model"
+    ]
+  },
+  {
+    "id": "tc-spareparts-0443",
+    "name": "Oil Filter Sakura - Filter Oli Sakura",
+    "nameEN": "Oil Filter Sakura",
+    "nameID": "Filter Oli Sakura",
+    "short": "Filter Oli Sakura dari Sakura digunakan untuk membantu menyaring kontaminan pada sistem penyaringan oli pelumas mesin. Pemilihan filter perlu disesuaikan dengan merek dan tipe mesin, nomor part, serta ukuran filter. SPC melayani permintaan sparepart kapal dan industri di Batam; hubungi tim kami untuk pengecekan kecocokan dan ketersediaan.",
+    "descEN": "Oil Filter Sakura by Sakura is designed for filtration in the engine lubricating oil system. Filter selection should be matched to the equipment make and model, part number, and filter dimensions. SPC handles marine and industrial spare-parts enquiries in Batam; contact our team to confirm compatibility and availability.",
+    "descID": "Filter Oli Sakura dari Sakura digunakan untuk membantu menyaring kontaminan pada sistem penyaringan oli pelumas mesin. Pemilihan filter perlu disesuaikan dengan merek dan tipe mesin, nomor part, serta ukuran filter. SPC melayani permintaan sparepart kapal dan industri di Batam; hubungi tim kami untuk pengecekan kecocokan dan ketersediaan.",
+    "price": "POA",
+    "cat": "ship-spareparts",
+    "tags": [
+      "oil filter",
+      "oil filtration",
+      "sakura",
+      "ship spareparts",
+      "marine spareparts"
+    ],
+    "badge": "",
+    "badgeLabel": "",
+    "image": "",
+    "emoji": "📦",
+    "specs": [
+      "Brand: Sakura",
+      "Filter function: Engine oil filtration",
+      "Part number / dimensions: Confirm upon inquiry",
+      "Compatibility: Confirm by equipment make and model"
+    ]
+  },
+  {
+    "id": "spc-icom-ic-m25-vhf-radio",
+    "name": "Icom IC-M25 Marine VHF Radio - HT Kapal",
+    "nameEN": "Icom IC-M25 Marine VHF Radio",
+    "nameID": "Radio VHF Marine Icom IC-M25 - HT Kapal",
+    "cat": "marine-vhf-radios",
+    "slug": "icom-ic-m25-marine-vhf-radio-ht-kapal",
+    "brand": "Icom",
+    "model": "IC-M25",
+    "short": "Radio genggam VHF marine Icom IC-M25 untuk komunikasi kapal dan aktivitas maritim. Model ini memiliki fitur Float'n Flash dan ketahanan air IPX7; versi dan ketersediaan perlu dikonfirmasi. SPC melayani permintaan di Batam.",
+    "descEN": "Icom IC-M25 handheld marine VHF transceiver for vessel and marine communications. The model features Float'n Flash and IPX7 waterproof protection. Confirm the exact version and availability before ordering.",
+    "descID": "Radio genggam VHF marine Icom IC-M25 untuk komunikasi kapal dan aktivitas maritim. Model ini memiliki fitur Float'n Flash dan ketahanan air IPX7; versi dan ketersediaan perlu dikonfirmasi. SPC melayani permintaan di Batam.",
+    "price": "POA",
+    "tags": [
+      "Icom",
+      "icom ic-m25 marine vhf radio",
+      "radio vhf marine icom ic-m25 - ht kapal",
+      "marine supply",
+      "industrial supply"
+    ],
+    "badge": "",
+    "badgeLabel": "",
+    "image": "",
+    "emoji": "📦",
+    "specs": [
+      "Model: Icom IC-M25",
+      "Type: Handheld marine VHF transceiver",
+      "Features: Float'n Flash; IPX7 waterproof protection",
+      "Availability / version: Confirm upon inquiry"
+    ]
+  },
+  {
+    "id": "spc-icom-ic-m37-vhf-radio",
+    "name": "Icom IC-M37 Marine VHF Radio - HT Kapal",
+    "nameEN": "Icom IC-M37 Marine VHF Radio",
+    "nameID": "Radio VHF Marine Icom IC-M37 - HT Kapal",
+    "cat": "marine-vhf-radios",
+    "slug": "icom-ic-m37-marine-vhf-radio-ht-kapal",
+    "brand": "Icom",
+    "model": "IC-M37",
+    "short": "Radio genggam VHF marine Icom IC-M37 untuk komunikasi kapal dan aktivitas maritim. Spesifikasi model mencakup daya pancar hingga 6 W, fitur Float'n Flash, dan perlindungan IP57. Ketersediaan dikonfirmasi saat inquiry di Batam.",
+    "descEN": "Icom IC-M37 handheld marine VHF transceiver for vessel and marine communications. Model specifications include up to 6 W transmit power, Float'n Flash, and IP57 dust-tight and waterproof protection. Confirm availability before ordering.",
+    "descID": "Radio genggam VHF marine Icom IC-M37 untuk komunikasi kapal dan aktivitas maritim. Spesifikasi model mencakup daya pancar hingga 6 W, fitur Float'n Flash, dan perlindungan IP57. Ketersediaan dikonfirmasi saat inquiry di Batam.",
+    "price": "POA",
+    "tags": [
+      "Icom",
+      "icom ic-m37 marine vhf radio",
+      "radio vhf marine icom ic-m37 - ht kapal",
+      "marine supply",
+      "industrial supply"
+    ],
+    "badge": "",
+    "badgeLabel": "",
+    "image": "",
+    "emoji": "📦",
+    "specs": [
+      "Model: Icom IC-M37",
+      "Type: Handheld marine VHF transceiver",
+      "Transmit power: 6 W / 1 W",
+      "Protection: IP57; Float'n Flash",
+      "Availability: Confirm upon inquiry"
+    ]
+  },
+  {
+    "id": "spc-icom-ic-v80-vhf-radio",
+    "name": "Icom IC-V80 VHF Handheld Radio - HT",
+    "nameEN": "Icom IC-V80 VHF Handheld Transceiver",
+    "nameID": "Handy Talky VHF Icom IC-V80",
+    "cat": "navigation-communication",
+    "slug": "icom-ic-v80-vhf-handheld-radio-ht",
+    "brand": "Icom",
+    "model": "IC-V80",
+    "short": "Handy talky VHF FM Icom IC-V80 untuk komunikasi radio dua arah. Model ini merupakan radio VHF FM handheld, bukan radio marine VHF IC-M series; frekuensi, versi, kondisi unit, dan kompatibilitas harus dikonfirmasi sebelum pemesanan. SPC melayani inquiry di Batam.",
+    "descEN": "Icom IC-V80 VHF FM handheld transceiver for two-way radio communication. This is a VHF FM handheld model, not an IC-M series marine VHF radio. Confirm frequency version, unit condition, and compatibility before ordering.",
+    "descID": "Handy talky VHF FM Icom IC-V80 untuk komunikasi radio dua arah. Model ini merupakan radio VHF FM handheld, bukan radio marine VHF IC-M series; frekuensi, versi, kondisi unit, dan kompatibilitas harus dikonfirmasi sebelum pemesanan. SPC melayani inquiry di Batam.",
+    "price": "POA",
+    "tags": [
+      "Icom",
+      "icom ic-v80 vhf handheld transceiver",
+      "handy talky vhf icom ic-v80",
+      "marine supply",
+      "industrial supply"
+    ],
+    "badge": "",
+    "badgeLabel": "",
+    "image": "",
+    "emoji": "📦",
+    "specs": [
+      "Model: Icom IC-V80",
+      "Type: VHF FM handheld transceiver",
+      "Output power: Up to 5.5 W (model specification)",
+      "Protection: IP54",
+      "Frequency version / unit condition: Confirm upon inquiry"
+    ]
+  },
+  {
+    "id": "spc-safety-helmet",
+    "name": "Safety Helmet - Helm Safety",
+    "nameEN": "Safety Helmet",
+    "nameID": "Helm Safety",
+    "cat": "personal-protective-equipment",
+    "slug": "safety-helmet-helm-pelindung-kepala",
+    "short": "Helm safety untuk membantu melindungi kepala pekerja di area proyek, galangan kapal, pergudangan, dan lingkungan industri. Tipe, material, warna, serta standar produk dapat disesuaikan dengan kebutuhan. Tersedia melalui inquiry SPC Batam.",
+    "descEN": "Safety helmet for head protection in project sites, shipyards, warehouses, and industrial workplaces. Helmet type, material, colour, and applicable standards should be confirmed against the required specification.",
+    "descID": "Helm safety untuk membantu melindungi kepala pekerja di area proyek, galangan kapal, pergudangan, dan lingkungan industri. Tipe, material, warna, serta standar produk dapat disesuaikan dengan kebutuhan. Tersedia melalui inquiry SPC Batam.",
+    "price": "POA",
+    "tags": [
+      "safety",
+      "safety helmet",
+      "helm safety",
+      "marine supply",
+      "industrial supply"
+    ],
+    "badge": "",
+    "badgeLabel": "",
+    "image": "",
+    "emoji": "📦",
+    "specs": [
+      "Product: Industrial safety helmet",
+      "Material / colour / size: Confirm upon inquiry",
+      "Applicable safety standard: Confirm product specification"
+    ]
+  },
+  {
+    "id": "spc-marine-spotlight",
+    "name": "Marine Spotlight - Lampu Sorot",
+    "nameEN": "Marine Spotlight",
+    "nameID": "Lampu Sorot Kapal",
+    "cat": "marine-lights",
+    "slug": "marine-spotlight-lampu-sorot",
+    "short": "Lampu sorot untuk kebutuhan pencahayaan area kerja dan operasional kapal. Pilihan daya, tegangan, tipe pemasangan, dan tingkat perlindungan perlu disesuaikan dengan lokasi penggunaan. Hubungi SPC Batam untuk konfirmasi spesifikasi.",
+    "descEN": "Spotlight for vessel operations and work-area illumination. Wattage, voltage, mounting type, and ingress protection should be selected according to the installation environment.",
+    "descID": "Lampu sorot untuk kebutuhan pencahayaan area kerja dan operasional kapal. Pilihan daya, tegangan, tipe pemasangan, dan tingkat perlindungan perlu disesuaikan dengan lokasi penggunaan. Hubungi SPC Batam untuk konfirmasi spesifikasi.",
+    "price": "POA",
+    "tags": [
+      "safety",
+      "marine spotlight",
+      "lampu sorot kapal",
+      "marine supply",
+      "industrial supply"
+    ],
+    "badge": "",
+    "badgeLabel": "",
+    "image": "",
+    "emoji": "📦",
+    "specs": [
+      "Product: Spotlight / searchlight",
+      "Wattage and voltage: Confirm upon inquiry",
+      "Mounting type and protection rating: Confirm upon inquiry"
+    ]
+  },
+  {
+    "id": "spc-osram-lamp",
+    "name": "Osram Lamp - Lampu Osram",
+    "nameEN": "Osram Lamp",
+    "nameID": "Lampu Osram",
+    "cat": "marine-lights",
+    "slug": "osram-lamp-lampu-osram",
+    "short": "Lampu Osram untuk kebutuhan pencahayaan kapal, fasilitas, maupun area kerja sesuai tipe produk yang dibutuhkan. Jenis lampu, daya, tegangan, fitting, dan kode produk perlu dikonfirmasi sebelum pemesanan. Hubungi SPC Batam.",
+    "descEN": "Osram lighting products for vessel, facility, and work-area applications, subject to the required lamp type. Confirm lamp type, wattage, voltage, fitting, and product code before ordering.",
+    "descID": "Lampu Osram untuk kebutuhan pencahayaan kapal, fasilitas, maupun area kerja sesuai tipe produk yang dibutuhkan. Jenis lampu, daya, tegangan, fitting, dan kode produk perlu dikonfirmasi sebelum pemesanan. Hubungi SPC Batam.",
+    "price": "POA",
+    "tags": [
+      "safety",
+      "osram lamp",
+      "lampu osram",
+      "marine supply",
+      "industrial supply"
+    ],
+    "badge": "",
+    "badgeLabel": "",
+    "image": "",
+    "emoji": "📦",
+    "specs": [
+      "Brand: Osram",
+      "Lamp type / product code: Confirm upon inquiry",
+      "Wattage, voltage and fitting: Confirm upon inquiry"
+    ]
+  },
 ];
 
 /* ── Helpers ──────────────────────────────────────────────── */
@@ -1143,6 +1630,6 @@ const CATEGORIES = [
   { id: 'safety-coveralls-wearpacks', label: 'Safety Coveralls & Wearpacks', icon: null, parent: 'safety-ppe' },
 ];
 // Generated SEO slug map. Product records remain the source of truth.
-const PRODUCT_SLUGS = {"tc-anchor-0408": "chain-galvanis-rantai-galvanis", "tc-anchor-0409": "anchor-jangkar", "tc-anchor-0410": "anchor-swivel-swivel-jangkar", "tc-anchor-0411": "anchor-chains-rantai-jangkar", "tc-anchor-0412": "windlass-anchor-mesin-derek-jangkar", "tc-anchor-0413": "pneumatic-quick-release-kait-penarik-lepas-cepat", "tc-anchor-0414": "anchor-shackle-segel-jangkar-kapal", "tc-anchor-0415": "kenter-shackle-alat-sambung-rantai", "tc-anchor-0416": "segel-dapra-kapal", "tc-spareparts-0424": "submersible-pump-pompa-celup", "tc-spareparts-0425": "o-ring-kit", "tc-spareparts-0426": "munual-pump-pompa-manual", "tc-spareparts-0427": "aki-accu-genset-kapal-marine-battery", "tc-spareparts-0428": "filter-donaldson", "tc-spareparts-0429": "filter-sakura", "tc-spareparts-0430": "filter-weichai", "tc-spareparts-0431": "filter-jimco", "tc-spareparts-0432": "filter-fleetguard", "mrn-equ-0101": "barge-tarpaulin-a3-terpal-kapal", "mrn-equ-0102": "barge-tarpaulin-a5-terpal-kapal", "mrn-equ-0103": "zinc-anode", "mrn-oil-0101": "pertamina-oil-sae-40", "mrn-oil-0102": "pertamina-oil-turalik-v48", "mrn-oil-0103": "pertamina-oil-turalik-43", "mrn-oil-0104": "pertamina-meditran-oil-sae-10w", "mrn-oil-0105": "pertamina-meditran-oil-sae-30", "mrn-oil-0106": "pertamina-turalik-52", "rop-mor-0201": "pp-rope-monofilament-tali-polypropylene", "rop-mor-0202": "heaving-line-tali-buangan", "nav-lam-0451": "lampu-navigasi-bay-15d-24v-40w-navigation-lamp", "nav-lam-0452": "lampu-navigasi-bulb-p28s-24v-40w-navigation-bulb", "nav-lam-0453": "lampu-navigasi-e27-24v-40w-navigation-lamp", "nav-lam-0454": "lampu-navigasi-p28s-220v-65w-navigation-lamp", "nav-lam-0455": "lampu-navigasi-p28s-24v-40w-navigation-lamp", "nav-lam-0456": "lampu-navigasi-p28s-24v-60w-navigation-lamp", "nav-com-0101": "gps-navigator-furuno", "nav-com-0102": "automatic-identification-system-ais", "nav-com-0103": "fish-finder-navigation", "tc-lse-0401": "life-jacket-survival", "tc-lse-0402": "life-jacket-working", "tc-lse-0403": "life-jacket-automatic-inflatable-150n", "tc-lse-0404": "pelampung-life-jacket-workvest", "tc-lse-0405": "jaket-pelampung-life-jacket-dfy-ii", "ff-fbl-0193": "fire-blanket", "ff-fbl-0194": "fire-blanket-fiberglass-1mm", "ff-ext-0195": "fire-exthinguisher-apar", "ff-ext-0196": "fire-extinguisher-co2-7kg-apar", "ff-ext-0197": "fire-extinguisher-foam-trolley-50l", "ff-fhs-0198": "fire-hose-10-bar-65mm-x-30m", "ff-fhs-0199": "fire-hose-box-single", "ff-fhs-0200": "fire-hose-canvas-10-bar-50mm-x-20m-hose-coupling-nakajima-50mm", "ff-fhs-0201": "fire-hose-canvas-white-10-bar", "ff-smk-0202": "smoke-detector", "ppe-emf-0179": "ear-muff-kuning", "ppe-emf-0180": "earplug", "sft-sos-0101": "smoke-signal-man-over-board-sinyal-asap-mob", "sft-sos-0102": "epirb-emergency-position-indicating-radio-beacon", "gas-dtc-0101": "gas-detector", "lft-wre-0101": "wire-rope-tali-baja", "lft-swv-0745": "swivel-hook", "lft-clk-0150": "connecting-link-clk-26-21-2t", "lft-chb-0124": "chain-block", "tc-welding-0415": "welding-machine-mesin-las", "tc-welding-0418": "welding-cable-kabel-las", "tc-welding-0416": "cutting-torch", "tc-welding-0420": "chipping-hammer-palu-las", "tc-welding-0421": "wire-brush-sikat-kawat", "tc-welding-0417": "welding-electrode-elektroda-las", "tc-welding-0419": "welding-helmet-helm-las", "tc-welding-0422": "welding-gloves-sarung-tangan-las", "tc-welding-0423": "welding-sleeve-pelindung-lengan", "ind-bls-2101": "pot-blasting", "ind-pai-2201": "blasting-paint-hose", "ind-pai-2202": "steel-grit-abrasive-pasir-sandblasting", "tc-valve-85001": "gate-valve-bronze", "tc-valve-85002": "sdnr-valve-bronze", "tc-valve-85003": "gate-valve-cast-iron", "tc-valve-85004": "quick-closing-valve-bronze", "tc-valve-85005": "check-valve", "tc-valve-85006": "gate-valve-cast-steel", "tc-valve-85007": "butterfly-type-lever-handle", "tc-valve-85008": "butterfly-type-wafer-gear", "tc-valve-85009": "air-vent-head-flame", "tc-valve-85010": "sounding-plug-flush", "tc-valve-85011": "aluminium-fuel-tank-filler-cap", "tc-valve-85012": "rotary-hand-pump", "tc-electrical-15001": "pendant-light-ccd6-lampu-gantung", "tc-electrical-15002": "pendant-light-ds7-lampu-gantung", "tc-electrical-15003": "pendant-light-wb-lampu-gantung", "elc-kbl-0396": "kabel-marine-2-x-1-5mm-marine-cable", "elc-kbl-0398": "kabel-marine-4-x-1-5mm-marine-cable", "spc-wearpack-reflective": "safety-coverall-wearpack-reflective", "spc-icom-ic-m36-vhf-radio": "icom-ic-m36-marine-vhf-radio-ht-kapal", "spc-nautical-chart": "nautical-chart-peta-laut", "spc-ship-logbook": "logbook-buku-harian-kapal-deck-engine"};
+const PRODUCT_SLUGS = {"tc-anchor-0408":"chain-galvanis-rantai-galvanis","tc-anchor-0409":"anchor-jangkar","tc-anchor-0410":"anchor-swivel-swivel-jangkar","tc-anchor-0411":"anchor-chains-rantai-jangkar","tc-anchor-0412":"windlass-anchor-mesin-derek-jangkar","tc-anchor-0413":"pneumatic-quick-release-kait-penarik-lepas-cepat","tc-anchor-0414":"anchor-shackle-segel-jangkar-kapal","tc-anchor-0415":"kenter-shackle-alat-sambung-rantai","tc-anchor-0416":"segel-dapra-kapal","tc-spareparts-0424":"submersible-pump-pompa-celup","tc-spareparts-0425":"o-ring-kit","tc-spareparts-0426":"munual-pump-pompa-manual","tc-spareparts-0427":"aki-accu-genset-kapal-marine-battery","tc-spareparts-0428":"filter-donaldson","tc-spareparts-0429":"filter-sakura","tc-spareparts-0430":"filter-weichai","tc-spareparts-0431":"filter-jimco","tc-spareparts-0432":"filter-fleetguard","mrn-equ-0101":"barge-tarpaulin-a3-terpal-kapal","mrn-equ-0102":"barge-tarpaulin-a5-terpal-kapal","mrn-equ-0103":"zinc-anode","mrn-oil-0101":"pertamina-oil-sae-40","mrn-oil-0102":"pertamina-oil-turalik-v48","mrn-oil-0103":"pertamina-oil-turalik-43","mrn-oil-0104":"pertamina-meditran-oil-sae-10w","mrn-oil-0105":"pertamina-meditran-oil-sae-30","mrn-oil-0106":"pertamina-turalik-52","rop-mor-0201":"pp-rope-monofilament-tali-polypropylene","rop-mor-0202":"heaving-line-tali-buangan","nav-lam-0451":"lampu-navigasi-bay-15d-24v-40w-navigation-lamp","nav-lam-0452":"lampu-navigasi-bulb-p28s-24v-40w-navigation-bulb","nav-lam-0453":"lampu-navigasi-e27-24v-40w-navigation-lamp","nav-lam-0454":"lampu-navigasi-p28s-220v-65w-navigation-lamp","nav-lam-0455":"lampu-navigasi-p28s-24v-40w-navigation-lamp","nav-lam-0456":"lampu-navigasi-p28s-24v-60w-navigation-lamp","nav-com-0101":"gps-navigator-furuno","nav-com-0102":"automatic-identification-system-ais","nav-com-0103":"fish-finder-navigation","tc-lse-0401":"life-jacket-survival","tc-lse-0402":"life-jacket-working","tc-lse-0403":"life-jacket-automatic-inflatable-150n","tc-lse-0404":"pelampung-life-jacket-workvest","tc-lse-0405":"jaket-pelampung-life-jacket-dfy-ii","ff-fbl-0193":"fire-blanket","ff-fbl-0194":"fire-blanket-fiberglass-1mm","ff-ext-0195":"fire-exthinguisher-apar","ff-ext-0196":"fire-extinguisher-co2-7kg-apar","ff-ext-0197":"fire-extinguisher-foam-trolley-50l","ff-fhs-0198":"fire-hose-10-bar-65mm-x-30m","ff-fhs-0199":"fire-hose-box-single","ff-fhs-0200":"fire-hose-canvas-10-bar-50mm-x-20m-hose-coupling-nakajima-50mm","ff-fhs-0201":"fire-hose-canvas-white-10-bar","ff-smk-0202":"smoke-detector","ppe-emf-0179":"ear-muff-kuning","ppe-emf-0180":"earplug","sft-sos-0101":"smoke-signal-man-over-board-sinyal-asap-mob","sft-sos-0102":"epirb-emergency-position-indicating-radio-beacon","gas-dtc-0101":"gas-detector","lft-wre-0101":"wire-rope-tali-baja","lft-swv-0745":"swivel-hook","lft-clk-0150":"connecting-link-clk-26-21-2t","lft-chb-0124":"chain-block","tc-welding-0415":"welding-machine-mesin-las","tc-welding-0418":"welding-cable-kabel-las","tc-welding-0416":"cutting-torch","tc-welding-0420":"chipping-hammer-palu-las","tc-welding-0421":"wire-brush-sikat-kawat","tc-welding-0417":"welding-electrode-elektroda-las","tc-welding-0419":"welding-helmet-helm-las","tc-welding-0422":"welding-gloves-sarung-tangan-las","tc-welding-0423":"welding-sleeve-pelindung-lengan","ind-bls-2101":"pot-blasting","ind-pai-2201":"blasting-paint-hose","ind-pai-2202":"steel-grit-abrasive-pasir-sandblasting","tc-valve-85001":"gate-valve-bronze","tc-valve-85002":"sdnr-valve-bronze","tc-valve-85003":"gate-valve-cast-iron","tc-valve-85004":"quick-closing-valve-bronze","tc-valve-85005":"check-valve","tc-valve-85006":"gate-valve-cast-steel","tc-valve-85007":"butterfly-type-lever-handle","tc-valve-85008":"butterfly-type-wafer-gear","tc-valve-85009":"air-vent-head-flame","tc-valve-85010":"sounding-plug-flush","tc-valve-85011":"aluminium-fuel-tank-filler-cap","tc-valve-85012":"rotary-hand-pump","tc-electrical-15001":"pendant-light-ccd6-lampu-gantung","tc-electrical-15002":"pendant-light-ds7-lampu-gantung","tc-electrical-15003":"pendant-light-wb-lampu-gantung","elc-kbl-0396":"kabel-marine-2-x-1-5mm-marine-cable","elc-kbl-0398":"kabel-marine-4-x-1-5mm-marine-cable","spc-wearpack-reflective":"safety-coverall-wearpack-reflective","spc-icom-ic-m36-vhf-radio":"icom-ic-m36-marine-vhf-radio-ht-kapal","spc-nautical-chart":"nautical-chart-peta-laut","spc-ship-logbook":"logbook-buku-harian-kapal-deck-engine","tc-spareparts-0433":"air-filter-donaldson-filter-udara-donaldson","tc-spareparts-0434":"air-filter-jimco-filter-udara-jimco","tc-spareparts-0435":"fuel-filter-donaldson-filter-solar-donaldson","tc-spareparts-0436":"fuel-filter-jimco-filter-solar-jimco","tc-spareparts-0437":"fuel-filter-sakura-filter-solar-sakura","tc-spareparts-0438":"fuel-filter-weichai-filter-solar-weichai","tc-spareparts-0439":"hydraulic-filter-sakura-filter-hidrolik-sakura","tc-spareparts-0440":"oil-filter-donaldson-filter-oli-donaldson","tc-spareparts-0441":"oil-filter-fleetguard-filter-oli-fleetguard","tc-spareparts-0442":"oil-filter-jimco-filter-oli-jimco","tc-spareparts-0443":"oil-filter-sakura-filter-oli-sakura","spc-icom-ic-m25-vhf-radio":"icom-ic-m25-marine-vhf-radio-ht-kapal","spc-icom-ic-m37-vhf-radio":"icom-ic-m37-marine-vhf-radio-ht-kapal","spc-icom-ic-v80-vhf-radio":"icom-ic-v80-vhf-handheld-radio-ht","spc-safety-helmet":"safety-helmet-helm-pelindung-kepala","spc-marine-spotlight":"marine-spotlight-lampu-sorot","spc-osram-lamp":"osram-lamp-lampu-osram"};
 function getProductSlug(product) { const id = typeof product === 'string' ? product : product && product.id; return PRODUCT_SLUGS[id] || id || ''; }
 function getProductBySlug(slug) { return PRODUCTS.find(p => getProductSlug(p) === slug) || null; }
