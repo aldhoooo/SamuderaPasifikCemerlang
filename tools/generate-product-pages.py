@@ -11,8 +11,8 @@ ROOT = Path(__file__).resolve().parents[1]
 DOMAIN = "https://samuderapasifikcemerlang.com"
 TODAY = "2026-12-03"
 SITES = {
-    "batam": {"city": "Batam", "phone": "6281268577849"},
-    "kendari": {"city": "Kendari", "phone": "6282186846488"},
+    "batam": {"city": "Batam", "phone": "6282312993232"},
+    "kendari": {"city": "Kendari", "phone": "6281268577849"},
 }
 
 def esc(value):
