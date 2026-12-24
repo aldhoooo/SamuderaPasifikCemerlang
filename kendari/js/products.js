@@ -1597,7 +1597,6 @@ const PRODUCTS = [
       "Installation and applicable standard: Confirm product specification"
     ]
   },
-,
   {
     "id": "spc-filter-001",
     "name": "Air Filter DONALDSON 88140 - Filter Udara DONALDSON 88140",
