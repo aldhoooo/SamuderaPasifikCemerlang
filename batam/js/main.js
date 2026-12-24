@@ -583,7 +583,7 @@ function initFeaturedCarousel(trackId, intervalMs) {
   originalCards.forEach(card => {
     const clone = card.cloneNode(true);
     clone.setAttribute('aria-hidden', 'true');
-    clone.classList.add('revealed');
+    clone.classList.add('visible');
     track.appendChild(clone);
   });
 
@@ -800,7 +800,7 @@ function renderFeatured() {
     requestAnimationFrame(() => {
       gridEl.querySelectorAll('.reveal').forEach((el, i) => {
         el.style.transitionDelay = `${i * 0.08}s`;
-        requestAnimationFrame(() => el.classList.add('revealed'));
+        requestAnimationFrame(() => el.classList.add('visible'));
       });
     });
   });
