@@ -227,7 +227,7 @@ function showToast(msg, type = 'success') {
 function addToCart(el) {
   const card = el.closest ? el.closest('[data-id]') : el;
   const product = {
-    id:    card.dataset.id,
+    id:    card.dataset.id + (card.dataset.specification ? '::' + card.dataset.specification : ''),
     name:  card.dataset.name,
     price: card.dataset.price,
     emoji: card.dataset.emoji || '📦',
