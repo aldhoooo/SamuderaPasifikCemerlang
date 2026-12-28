@@ -96,7 +96,10 @@ def generate_site(site, config):
         title = f"{name} | Marine Supplier {city} | PT Samudera Pasifik Cemerlang"
         keywords = ", ".join([name, category, f"marine supplier {city}", f"ship chandler {city}", f"alat perkapalan {city}"])
         specs = [str(x).strip() for x in (p.get("specs") or []) if str(x).strip()]
-        spec_items = ('<div class="product-spec-selector"><label for="productSpecification">Product Specifications / Variant</label><select id="productSpecification" name="productSpecification" required><option value="">Select specification / variant</option>' + "".join(f'<option value="{esc(x)}">{esc(x)}</option>' for x in specs) + '</select><small class="spec-selector-hint">Choose the required specification before adding this product to your enquiry.</small></div>') if specs else '<div class="detail-specs"><h4>Product Specifications</h4><span>Contact us for product specifications.</span></div>'
+        variants = [str(x).strip() for x in (p.get("variants") or []) if str(x).strip()]
+        spec_items = ('<div class="detail-specs"><h4>Product Specifications</h4><div class="spec-list">' + "".join(f'<span class="spec-item">{esc(x)}</span>' for x in specs) + '</div></div>') if specs else '<div class="detail-specs"><h4>Product Specifications</h4><span>Contact us for product specifications.</span></div>'
+        if variants:
+            spec_items += '<div class="product-spec-selector"><label for="productSpecification">Select Specification / Variant</label><select id="productSpecification" name="productSpecification" required><option value="">Select specification / variant</option>' + "".join(f'<option value="{esc(x)}">{esc(x)}</option>' for x in variants) + '</select><small class="spec-selector-hint">Choose the required variant before adding this product to your enquiry.</small></div>'
         spec_rows = "".join(f'<tr><th scope="row">Specification {i+1}</th><td>{esc(x)}</td></tr>' for i,x in enumerate(specs))
         price = str(p.get("price") or "POA")
         price_html = '<div class="detail-price-poa">Price on Application (POA)</div><div class="detail-price-note">Contact our sales team for current pricing and availability.</div>' if price.upper() == "POA" else f'<div class="detail-price">IDR {esc(price)}</div>'
