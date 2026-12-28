@@ -429,6 +429,12 @@ window.LANG_EN = {
   'category.marine-vhf-radios': 'Marine VHF Radios & Handheld Communication',
   'category.ship-logbooks': 'Ship Logbooks & Vessel Records',
   'category.safety-coveralls-wearpacks': 'Safety Coveralls & Wearpacks',
+  'category.filters-elements': 'Filters & Elements',
+  'category.air-filters': 'Air Filters',
+  'category.fuel-filters': 'Fuel Filters',
+  'category.oil-filters': 'Oil Filters',
+  'category.hydraulic-filters': 'Hydraulic Filters',
+  'category.filter-elements': 'Filter Elements',
   'loc.directions': 'Get Directions on Google Maps',
   'shop.products_found': 'products found',
 };

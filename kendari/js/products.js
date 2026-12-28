@@ -1085,313 +1085,722 @@ const PRODUCTS = [
   },
 
   {
-    "id": "tc-spareparts-0433",
-    "name": "Air Filter Donaldson - Filter Udara Donaldson",
-    "nameEN": "Air Filter Donaldson",
-    "nameID": "Filter Udara Donaldson",
-    "short": "Filter Udara Donaldson dari Donaldson digunakan untuk membantu menyaring kontaminan pada sistem penyaringan udara masuk. Pemilihan filter perlu disesuaikan dengan merek dan tipe mesin, nomor part, serta ukuran filter. SPC melayani permintaan sparepart kapal dan industri di Kendari; hubungi tim kami untuk pengecekan kecocokan dan ketersediaan.",
-    "descEN": "Air Filter Donaldson by Donaldson is designed for filtration in the air intake system. Filter selection should be matched to the equipment make and model, part number, and filter dimensions. SPC handles marine and industrial spare-parts enquiries in Kendari; contact our team to confirm compatibility and availability.",
-    "descID": "Filter Udara Donaldson dari Donaldson digunakan untuk membantu menyaring kontaminan pada sistem penyaringan udara masuk. Pemilihan filter perlu disesuaikan dengan merek dan tipe mesin, nomor part, serta ukuran filter. SPC melayani permintaan sparepart kapal dan industri di Kendari; hubungi tim kami untuk pengecekan kecocokan dan ketersediaan.",
-    "price": "POA",
-    "cat": "ship-spareparts",
-    "tags": [
-      "air filter",
-      "air filtration",
-      "donaldson",
-      "ship spareparts",
-      "marine spareparts"
-    ],
-    "badge": "",
-    "badgeLabel": "",
-    "image": "",
-    "emoji": "📦",
-    "specs": [
-      "Brand: Donaldson",
-      "Filter function: Air filtration",
-      "Part number / dimensions: Confirm upon inquiry",
-      "Compatibility: Confirm by equipment make and model"
-    ]
-  },
+  "id": "tc-spareparts-0433",
+  "name": "Air Filter Donaldson - Filter Udara Donaldson",
+  "nameEN": "Air Filter Donaldson",
+  "nameID": "Filter Udara Donaldson",
+  "short": "Filter Udara Donaldson dari Donaldson digunakan untuk membantu menyaring kontaminan pada sistem penyaringan udara masuk. Pemilihan filter perlu disesuaikan dengan merek dan tipe mesin, nomor part, serta ukuran filter. SPC melayani permintaan sparepart kapal dan industri di Kendari; hubungi tim kami untuk pengecekan kecocokan dan ketersediaan.",
+  "descEN": "Air Filter Donaldson by Donaldson is designed for filtration in the air intake system. Filter selection should be matched to the equipment make and model, part number, and filter dimensions. SPC handles marine and industrial spare-parts enquiries in Kendari; contact our team to confirm compatibility and availability.",
+  "descID": "Filter Udara Donaldson dari Donaldson digunakan untuk membantu menyaring kontaminan pada sistem penyaringan udara masuk. Pemilihan filter perlu disesuaikan dengan merek dan tipe mesin, nomor part, serta ukuran filter. SPC melayani permintaan sparepart kapal dan industri di Kendari; hubungi tim kami untuk pengecekan kecocokan dan ketersediaan.",
+  "price": "POA",
+  "cat": "air-filters",
+  "tags": [
+    "air filter",
+    "air filtration",
+    "donaldson",
+    "ship spareparts",
+    "marine spareparts",
+    "filter udara",
+    "filter"
+  ],
+  "badge": "",
+  "badgeLabel": "",
+  "image": "",
+  "emoji": "📦",
+  "specs": [
+    "Brand: DONALDSON",
+    "Filter type: Air Filter",
+    "Compatibility: Confirm by equipment make and model",
+    "Dimensions / micron rating: Confirm upon inquiry"
+  ],
+  "variants": [
+    "88140",
+    "P82-9332",
+    "P82-7653",
+    "P82-8889",
+    "P82-9333",
+    "P18-1099",
+    "P18-1059"
+  ]
+},
   {
-    "id": "tc-spareparts-0434",
-    "name": "Air Filter Jimco - Filter Udara Jimco",
-    "nameEN": "Air Filter Jimco",
-    "nameID": "Filter Udara Jimco",
-    "short": "Filter Udara Jimco dari Jimco digunakan untuk membantu menyaring kontaminan pada sistem penyaringan udara masuk. Pemilihan filter perlu disesuaikan dengan merek dan tipe mesin, nomor part, serta ukuran filter. SPC melayani permintaan sparepart kapal dan industri di Kendari; hubungi tim kami untuk pengecekan kecocokan dan ketersediaan.",
-    "descEN": "Air Filter Jimco by Jimco is designed for filtration in the air intake system. Filter selection should be matched to the equipment make and model, part number, and filter dimensions. SPC handles marine and industrial spare-parts enquiries in Kendari; contact our team to confirm compatibility and availability.",
-    "descID": "Filter Udara Jimco dari Jimco digunakan untuk membantu menyaring kontaminan pada sistem penyaringan udara masuk. Pemilihan filter perlu disesuaikan dengan merek dan tipe mesin, nomor part, serta ukuran filter. SPC melayani permintaan sparepart kapal dan industri di Kendari; hubungi tim kami untuk pengecekan kecocokan dan ketersediaan.",
-    "price": "POA",
-    "cat": "ship-spareparts",
-    "tags": [
-      "air filter",
-      "air filtration",
-      "jimco",
-      "ship spareparts",
-      "marine spareparts"
-    ],
-    "badge": "",
-    "badgeLabel": "",
-    "image": "",
-    "emoji": "📦",
-    "specs": [
-      "Brand: Jimco",
-      "Filter function: Air filtration",
-      "Part number / dimensions: Confirm upon inquiry",
-      "Compatibility: Confirm by equipment make and model"
-    ]
-  },
+  "id": "tc-spareparts-0434",
+  "name": "Air Filter Jimco - Filter Udara Jimco",
+  "nameEN": "Air Filter Jimco",
+  "nameID": "Filter Udara Jimco",
+  "short": "Filter Udara Jimco dari Jimco digunakan untuk membantu menyaring kontaminan pada sistem penyaringan udara masuk. Pemilihan filter perlu disesuaikan dengan merek dan tipe mesin, nomor part, serta ukuran filter. SPC melayani permintaan sparepart kapal dan industri di Kendari; hubungi tim kami untuk pengecekan kecocokan dan ketersediaan.",
+  "descEN": "Air Filter Jimco by Jimco is designed for filtration in the air intake system. Filter selection should be matched to the equipment make and model, part number, and filter dimensions. SPC handles marine and industrial spare-parts enquiries in Kendari; contact our team to confirm compatibility and availability.",
+  "descID": "Filter Udara Jimco dari Jimco digunakan untuk membantu menyaring kontaminan pada sistem penyaringan udara masuk. Pemilihan filter perlu disesuaikan dengan merek dan tipe mesin, nomor part, serta ukuran filter. SPC melayani permintaan sparepart kapal dan industri di Kendari; hubungi tim kami untuk pengecekan kecocokan dan ketersediaan.",
+  "price": "POA",
+  "cat": "air-filters",
+  "tags": [
+    "air filter",
+    "air filtration",
+    "jimco",
+    "ship spareparts",
+    "marine spareparts",
+    "filter udara",
+    "filter"
+  ],
+  "badge": "",
+  "badgeLabel": "",
+  "image": "",
+  "emoji": "📦",
+  "specs": [
+    "Brand: JIMCO",
+    "Filter type: Air Filter",
+    "Compatibility: Confirm by equipment make and model",
+    "Dimensions / micron rating: Confirm upon inquiry"
+  ],
+  "variants": [
+    "JAE-88138",
+    "JAE-88179"
+  ]
+},
   {
-    "id": "tc-spareparts-0435",
-    "name": "Fuel Filter Donaldson - Filter Solar Donaldson",
-    "nameEN": "Fuel Filter Donaldson",
-    "nameID": "Filter Bahan Bakar Donaldson",
-    "short": "Filter Bahan Bakar Donaldson dari Donaldson digunakan untuk membantu menyaring kontaminan pada sistem penyaringan bahan bakar. Pemilihan filter perlu disesuaikan dengan merek dan tipe mesin, nomor part, serta ukuran filter. SPC melayani permintaan sparepart kapal dan industri di Kendari; hubungi tim kami untuk pengecekan kecocokan dan ketersediaan.",
-    "descEN": "Fuel Filter Donaldson by Donaldson is designed for filtration in the fuel supply system. Filter selection should be matched to the equipment make and model, part number, and filter dimensions. SPC handles marine and industrial spare-parts enquiries in Kendari; contact our team to confirm compatibility and availability.",
-    "descID": "Filter Bahan Bakar Donaldson dari Donaldson digunakan untuk membantu menyaring kontaminan pada sistem penyaringan bahan bakar. Pemilihan filter perlu disesuaikan dengan merek dan tipe mesin, nomor part, serta ukuran filter. SPC melayani permintaan sparepart kapal dan industri di Kendari; hubungi tim kami untuk pengecekan kecocokan dan ketersediaan.",
-    "price": "POA",
-    "cat": "ship-spareparts",
-    "tags": [
-      "fuel filter",
-      "fuel filtration",
-      "donaldson",
-      "ship spareparts",
-      "marine spareparts"
-    ],
-    "badge": "",
-    "badgeLabel": "",
-    "image": "",
-    "emoji": "📦",
-    "specs": [
-      "Brand: Donaldson",
-      "Filter function: Fuel filtration",
-      "Part number / dimensions: Confirm upon inquiry",
-      "Compatibility: Confirm by equipment make and model"
-    ]
-  },
+  "id": "tc-spareparts-0435",
+  "name": "Fuel Filter Donaldson - Filter Solar Donaldson",
+  "nameEN": "Fuel Filter Donaldson",
+  "nameID": "Filter Bahan Bakar Donaldson",
+  "short": "Filter Bahan Bakar Donaldson dari Donaldson digunakan untuk membantu menyaring kontaminan pada sistem penyaringan bahan bakar. Pemilihan filter perlu disesuaikan dengan merek dan tipe mesin, nomor part, serta ukuran filter. SPC melayani permintaan sparepart kapal dan industri di Kendari; hubungi tim kami untuk pengecekan kecocokan dan ketersediaan.",
+  "descEN": "Fuel Filter Donaldson by Donaldson is designed for filtration in the fuel supply system. Filter selection should be matched to the equipment make and model, part number, and filter dimensions. SPC handles marine and industrial spare-parts enquiries in Kendari; contact our team to confirm compatibility and availability.",
+  "descID": "Filter Bahan Bakar Donaldson dari Donaldson digunakan untuk membantu menyaring kontaminan pada sistem penyaringan bahan bakar. Pemilihan filter perlu disesuaikan dengan merek dan tipe mesin, nomor part, serta ukuran filter. SPC melayani permintaan sparepart kapal dan industri di Kendari; hubungi tim kami untuk pengecekan kecocokan dan ketersediaan.",
+  "price": "POA",
+  "cat": "fuel-filters",
+  "tags": [
+    "fuel filter",
+    "fuel filtration",
+    "donaldson",
+    "ship spareparts",
+    "marine spareparts",
+    "filter bahan bakar",
+    "filter"
+  ],
+  "badge": "",
+  "badgeLabel": "",
+  "image": "",
+  "emoji": "📦",
+  "specs": [
+    "Brand: DONALDSON",
+    "Filter type: Fuel Filter",
+    "Compatibility: Confirm by equipment make and model",
+    "Dimensions / micron rating: Confirm upon inquiry"
+  ],
+  "variants": [
+    "J86-20212",
+    "J86-21105D",
+    "J86-21202",
+    "J86-21311",
+    "P55-0248",
+    "P55-0587",
+    "P55-1329",
+    "P55-2010PM",
+    "P55-3004",
+    "P55-5823",
+    "P55-7440",
+    "P82-9333",
+    "P55-4620",
+    "P50-5961 / F03-2242"
+  ]
+},
   {
-    "id": "tc-spareparts-0436",
-    "name": "Fuel Filter Jimco - Filter Solar Jimco",
-    "nameEN": "Fuel Filter Jimco",
-    "nameID": "Filter Bahan Bakar Jimco",
-    "short": "Filter Bahan Bakar Jimco dari Jimco digunakan untuk membantu menyaring kontaminan pada sistem penyaringan bahan bakar. Pemilihan filter perlu disesuaikan dengan merek dan tipe mesin, nomor part, serta ukuran filter. SPC melayani permintaan sparepart kapal dan industri di Kendari; hubungi tim kami untuk pengecekan kecocokan dan ketersediaan.",
-    "descEN": "Fuel Filter Jimco by Jimco is designed for filtration in the fuel supply system. Filter selection should be matched to the equipment make and model, part number, and filter dimensions. SPC handles marine and industrial spare-parts enquiries in Kendari; contact our team to confirm compatibility and availability.",
-    "descID": "Filter Bahan Bakar Jimco dari Jimco digunakan untuk membantu menyaring kontaminan pada sistem penyaringan bahan bakar. Pemilihan filter perlu disesuaikan dengan merek dan tipe mesin, nomor part, serta ukuran filter. SPC melayani permintaan sparepart kapal dan industri di Kendari; hubungi tim kami untuk pengecekan kecocokan dan ketersediaan.",
-    "price": "POA",
-    "cat": "ship-spareparts",
-    "tags": [
-      "fuel filter",
-      "fuel filtration",
-      "jimco",
-      "ship spareparts",
-      "marine spareparts"
-    ],
-    "badge": "",
-    "badgeLabel": "",
-    "image": "",
-    "emoji": "📦",
-    "specs": [
-      "Brand: Jimco",
-      "Filter function: Fuel filtration",
-      "Part number / dimensions: Confirm upon inquiry",
-      "Compatibility: Confirm by equipment make and model"
-    ]
-  },
+  "id": "tc-spareparts-0436",
+  "name": "Fuel Filter Jimco - Filter Solar Jimco",
+  "nameEN": "Fuel Filter Jimco",
+  "nameID": "Filter Bahan Bakar Jimco",
+  "short": "Filter Bahan Bakar Jimco dari Jimco digunakan untuk membantu menyaring kontaminan pada sistem penyaringan bahan bakar. Pemilihan filter perlu disesuaikan dengan merek dan tipe mesin, nomor part, serta ukuran filter. SPC melayani permintaan sparepart kapal dan industri di Kendari; hubungi tim kami untuk pengecekan kecocokan dan ketersediaan.",
+  "descEN": "Fuel Filter Jimco by Jimco is designed for filtration in the fuel supply system. Filter selection should be matched to the equipment make and model, part number, and filter dimensions. SPC handles marine and industrial spare-parts enquiries in Kendari; contact our team to confirm compatibility and availability.",
+  "descID": "Filter Bahan Bakar Jimco dari Jimco digunakan untuk membantu menyaring kontaminan pada sistem penyaringan bahan bakar. Pemilihan filter perlu disesuaikan dengan merek dan tipe mesin, nomor part, serta ukuran filter. SPC melayani permintaan sparepart kapal dan industri di Kendari; hubungi tim kami untuk pengecekan kecocokan dan ketersediaan.",
+  "price": "POA",
+  "cat": "fuel-filters",
+  "tags": [
+    "fuel filter",
+    "fuel filtration",
+    "jimco",
+    "ship spareparts",
+    "marine spareparts",
+    "filter bahan bakar",
+    "filter"
+  ],
+  "badge": "",
+  "badgeLabel": "",
+  "image": "",
+  "emoji": "📦",
+  "specs": [
+    "Brand: JIMCO",
+    "Filter type: Fuel Filter",
+    "Compatibility: Confirm by equipment make and model",
+    "Dimensions / micron rating: Confirm upon inquiry"
+  ],
+  "variants": [
+    "JFC-16001",
+    "JFC-21000",
+    "JFC-88030",
+    "JFC-88036"
+  ]
+},
   {
-    "id": "tc-spareparts-0437",
-    "name": "Fuel Filter Sakura - Filter Solar Sakura",
-    "nameEN": "Fuel Filter Sakura",
-    "nameID": "Filter Bahan Bakar Sakura",
-    "short": "Filter Bahan Bakar Sakura dari Sakura digunakan untuk membantu menyaring kontaminan pada sistem penyaringan bahan bakar. Pemilihan filter perlu disesuaikan dengan merek dan tipe mesin, nomor part, serta ukuran filter. SPC melayani permintaan sparepart kapal dan industri di Kendari; hubungi tim kami untuk pengecekan kecocokan dan ketersediaan.",
-    "descEN": "Fuel Filter Sakura by Sakura is designed for filtration in the fuel supply system. Filter selection should be matched to the equipment make and model, part number, and filter dimensions. SPC handles marine and industrial spare-parts enquiries in Kendari; contact our team to confirm compatibility and availability.",
-    "descID": "Filter Bahan Bakar Sakura dari Sakura digunakan untuk membantu menyaring kontaminan pada sistem penyaringan bahan bakar. Pemilihan filter perlu disesuaikan dengan merek dan tipe mesin, nomor part, serta ukuran filter. SPC melayani permintaan sparepart kapal dan industri di Kendari; hubungi tim kami untuk pengecekan kecocokan dan ketersediaan.",
-    "price": "POA",
-    "cat": "ship-spareparts",
-    "tags": [
-      "fuel filter",
-      "fuel filtration",
-      "sakura",
-      "ship spareparts",
-      "marine spareparts"
-    ],
-    "badge": "",
-    "badgeLabel": "",
-    "image": "",
-    "emoji": "📦",
-    "specs": [
-      "Brand: Sakura",
-      "Filter function: Fuel filtration",
-      "Part number / dimensions: Confirm upon inquiry",
-      "Compatibility: Confirm by equipment make and model"
-    ]
-  },
+  "id": "tc-spareparts-0437",
+  "name": "Fuel Filter Sakura - Filter Solar Sakura",
+  "nameEN": "Fuel Filter Sakura",
+  "nameID": "Filter Bahan Bakar Sakura",
+  "short": "Filter Bahan Bakar Sakura dari Sakura digunakan untuk membantu menyaring kontaminan pada sistem penyaringan bahan bakar. Pemilihan filter perlu disesuaikan dengan merek dan tipe mesin, nomor part, serta ukuran filter. SPC melayani permintaan sparepart kapal dan industri di Kendari; hubungi tim kami untuk pengecekan kecocokan dan ketersediaan.",
+  "descEN": "Fuel Filter Sakura by Sakura is designed for filtration in the fuel supply system. Filter selection should be matched to the equipment make and model, part number, and filter dimensions. SPC handles marine and industrial spare-parts enquiries in Kendari; contact our team to confirm compatibility and availability.",
+  "descID": "Filter Bahan Bakar Sakura dari Sakura digunakan untuk membantu menyaring kontaminan pada sistem penyaringan bahan bakar. Pemilihan filter perlu disesuaikan dengan merek dan tipe mesin, nomor part, serta ukuran filter. SPC melayani permintaan sparepart kapal dan industri di Kendari; hubungi tim kami untuk pengecekan kecocokan dan ketersediaan.",
+  "price": "POA",
+  "cat": "fuel-filters",
+  "tags": [
+    "fuel filter",
+    "fuel filtration",
+    "sakura",
+    "ship spareparts",
+    "marine spareparts",
+    "filter bahan bakar",
+    "filter"
+  ],
+  "badge": "",
+  "badgeLabel": "",
+  "image": "",
+  "emoji": "📦",
+  "specs": [
+    "Brand: SAKURA",
+    "Filter type: Fuel Filter",
+    "Compatibility: Confirm by equipment make and model",
+    "Dimensions / micron rating: Confirm upon inquiry"
+  ],
+  "variants": [
+    "F-1004",
+    "F-1004.",
+    "F-5701",
+    "FC-1004",
+    "FC-1022",
+    "FC-29080",
+    "FC-5716",
+    "FC6203",
+    "FC-6024"
+  ]
+},
   {
-    "id": "tc-spareparts-0438",
-    "name": "Fuel Filter Weichai - Filter Solar Weichai",
-    "nameEN": "Fuel Filter Weichai",
-    "nameID": "Filter Bahan Bakar Weichai",
-    "short": "Filter Bahan Bakar Weichai dari Weichai digunakan untuk membantu menyaring kontaminan pada sistem penyaringan bahan bakar. Pemilihan filter perlu disesuaikan dengan merek dan tipe mesin, nomor part, serta ukuran filter. SPC melayani permintaan sparepart kapal dan industri di Kendari; hubungi tim kami untuk pengecekan kecocokan dan ketersediaan.",
-    "descEN": "Fuel Filter Weichai by Weichai is designed for filtration in the fuel supply system. Filter selection should be matched to the equipment make and model, part number, and filter dimensions. SPC handles marine and industrial spare-parts enquiries in Kendari; contact our team to confirm compatibility and availability.",
-    "descID": "Filter Bahan Bakar Weichai dari Weichai digunakan untuk membantu menyaring kontaminan pada sistem penyaringan bahan bakar. Pemilihan filter perlu disesuaikan dengan merek dan tipe mesin, nomor part, serta ukuran filter. SPC melayani permintaan sparepart kapal dan industri di Kendari; hubungi tim kami untuk pengecekan kecocokan dan ketersediaan.",
-    "price": "POA",
-    "cat": "ship-spareparts",
-    "tags": [
-      "fuel filter",
-      "fuel filtration",
-      "weichai",
-      "ship spareparts",
-      "marine spareparts"
-    ],
-    "badge": "",
-    "badgeLabel": "",
-    "image": "",
-    "emoji": "📦",
-    "specs": [
-      "Brand: Weichai",
-      "Filter function: Fuel filtration",
-      "Part number / dimensions: Confirm upon inquiry",
-      "Compatibility: Confirm by equipment make and model"
-    ]
-  },
+  "id": "tc-spareparts-0438",
+  "name": "Fuel Filter Weichai - Filter Solar Weichai",
+  "nameEN": "Fuel Filter Weichai",
+  "nameID": "Filter Bahan Bakar Weichai",
+  "short": "Filter Bahan Bakar Weichai dari Weichai digunakan untuk membantu menyaring kontaminan pada sistem penyaringan bahan bakar. Pemilihan filter perlu disesuaikan dengan merek dan tipe mesin, nomor part, serta ukuran filter. SPC melayani permintaan sparepart kapal dan industri di Kendari; hubungi tim kami untuk pengecekan kecocokan dan ketersediaan.",
+  "descEN": "Fuel Filter Weichai by Weichai is designed for filtration in the fuel supply system. Filter selection should be matched to the equipment make and model, part number, and filter dimensions. SPC handles marine and industrial spare-parts enquiries in Kendari; contact our team to confirm compatibility and availability.",
+  "descID": "Filter Bahan Bakar Weichai dari Weichai digunakan untuk membantu menyaring kontaminan pada sistem penyaringan bahan bakar. Pemilihan filter perlu disesuaikan dengan merek dan tipe mesin, nomor part, serta ukuran filter. SPC melayani permintaan sparepart kapal dan industri di Kendari; hubungi tim kami untuk pengecekan kecocokan dan ketersediaan.",
+  "price": "POA",
+  "cat": "fuel-filters",
+  "tags": [
+    "fuel filter",
+    "fuel filtration",
+    "weichai",
+    "ship spareparts",
+    "marine spareparts",
+    "filter bahan bakar",
+    "filter"
+  ],
+  "badge": "",
+  "badgeLabel": "",
+  "image": "",
+  "emoji": "📦",
+  "specs": [
+    "Brand: WEICHAI",
+    "Filter type: Fuel Filter",
+    "Compatibility: Confirm by equipment make and model",
+    "Dimensions / micron rating: Confirm upon inquiry"
+  ],
+  "variants": [
+    "1000422384/1000816697",
+    "1000422384/612600080934",
+    "1000622860",
+    "1000700908*",
+    "1000700909*",
+    "1001959132/620HP",
+    "1002826713",
+    "13020488*",
+    "13022658",
+    "612600080934"
+  ]
+},
   {
-    "id": "tc-spareparts-0439",
-    "name": "Hydraulic Filter Sakura - Filter Hidrolik Sakura",
-    "nameEN": "Hydraulic Filter Sakura",
-    "nameID": "Filter Hidrolik Sakura",
-    "short": "Filter Hidrolik Sakura dari Sakura digunakan untuk membantu menyaring kontaminan pada sistem penyaringan oli hidrolik. Pemilihan filter perlu disesuaikan dengan merek dan tipe mesin, nomor part, serta ukuran filter. SPC melayani permintaan sparepart kapal dan industri di Kendari; hubungi tim kami untuk pengecekan kecocokan dan ketersediaan.",
-    "descEN": "Hydraulic Filter Sakura by Sakura is designed for filtration in the hydraulic oil system. Filter selection should be matched to the equipment make and model, part number, and filter dimensions. SPC handles marine and industrial spare-parts enquiries in Kendari; contact our team to confirm compatibility and availability.",
-    "descID": "Filter Hidrolik Sakura dari Sakura digunakan untuk membantu menyaring kontaminan pada sistem penyaringan oli hidrolik. Pemilihan filter perlu disesuaikan dengan merek dan tipe mesin, nomor part, serta ukuran filter. SPC melayani permintaan sparepart kapal dan industri di Kendari; hubungi tim kami untuk pengecekan kecocokan dan ketersediaan.",
-    "price": "POA",
-    "cat": "ship-spareparts",
-    "tags": [
-      "hydraulic filter",
-      "hydraulic filtration",
-      "sakura",
-      "ship spareparts",
-      "marine spareparts"
-    ],
-    "badge": "",
-    "badgeLabel": "",
-    "image": "",
-    "emoji": "📦",
-    "specs": [
-      "Brand: Sakura",
-      "Filter function: Hydraulic oil filtration",
-      "Part number / dimensions: Confirm upon inquiry",
-      "Compatibility: Confirm by equipment make and model"
-    ]
-  },
+  "id": "tc-spareparts-0439",
+  "name": "Hydraulic Filter Sakura - Filter Hidrolik Sakura",
+  "nameEN": "Hydraulic Filter Sakura",
+  "nameID": "Filter Hidrolik Sakura",
+  "short": "Filter Hidrolik Sakura dari Sakura digunakan untuk membantu menyaring kontaminan pada sistem penyaringan oli hidrolik. Pemilihan filter perlu disesuaikan dengan merek dan tipe mesin, nomor part, serta ukuran filter. SPC melayani permintaan sparepart kapal dan industri di Kendari; hubungi tim kami untuk pengecekan kecocokan dan ketersediaan.",
+  "descEN": "Hydraulic Filter Sakura by Sakura is designed for filtration in the hydraulic oil system. Filter selection should be matched to the equipment make and model, part number, and filter dimensions. SPC handles marine and industrial spare-parts enquiries in Kendari; contact our team to confirm compatibility and availability.",
+  "descID": "Filter Hidrolik Sakura dari Sakura digunakan untuk membantu menyaring kontaminan pada sistem penyaringan oli hidrolik. Pemilihan filter perlu disesuaikan dengan merek dan tipe mesin, nomor part, serta ukuran filter. SPC melayani permintaan sparepart kapal dan industri di Kendari; hubungi tim kami untuk pengecekan kecocokan dan ketersediaan.",
+  "price": "POA",
+  "cat": "hydraulic-filters",
+  "tags": [
+    "hydraulic filter",
+    "hydraulic filtration",
+    "sakura",
+    "ship spareparts",
+    "marine spareparts",
+    "filter hidrolik",
+    "filter"
+  ],
+  "badge": "",
+  "badgeLabel": "",
+  "image": "",
+  "emoji": "📦",
+  "specs": [
+    "Brand: SAKURA",
+    "Filter type: Hydraulic Filter",
+    "Compatibility: Confirm by equipment make and model",
+    "Dimensions / micron rating: Confirm upon inquiry"
+  ],
+  "variants": [
+    "HC-5801"
+  ]
+},
   {
-    "id": "tc-spareparts-0440",
-    "name": "Oil Filter Donaldson - Filter Oli Donaldson",
-    "nameEN": "Oil Filter Donaldson",
-    "nameID": "Filter Oli Donaldson",
-    "short": "Filter Oli Donaldson dari Donaldson digunakan untuk membantu menyaring kontaminan pada sistem penyaringan oli pelumas mesin. Pemilihan filter perlu disesuaikan dengan merek dan tipe mesin, nomor part, serta ukuran filter. SPC melayani permintaan sparepart kapal dan industri di Kendari; hubungi tim kami untuk pengecekan kecocokan dan ketersediaan.",
-    "descEN": "Oil Filter Donaldson by Donaldson is designed for filtration in the engine lubricating oil system. Filter selection should be matched to the equipment make and model, part number, and filter dimensions. SPC handles marine and industrial spare-parts enquiries in Kendari; contact our team to confirm compatibility and availability.",
-    "descID": "Filter Oli Donaldson dari Donaldson digunakan untuk membantu menyaring kontaminan pada sistem penyaringan oli pelumas mesin. Pemilihan filter perlu disesuaikan dengan merek dan tipe mesin, nomor part, serta ukuran filter. SPC melayani permintaan sparepart kapal dan industri di Kendari; hubungi tim kami untuk pengecekan kecocokan dan ketersediaan.",
-    "price": "POA",
-    "cat": "ship-spareparts",
-    "tags": [
-      "oil filter",
-      "oil filtration",
-      "donaldson",
-      "ship spareparts",
-      "marine spareparts"
-    ],
-    "badge": "",
-    "badgeLabel": "",
-    "image": "",
-    "emoji": "📦",
-    "specs": [
-      "Brand: Donaldson",
-      "Filter function: Engine oil filtration",
-      "Part number / dimensions: Confirm upon inquiry",
-      "Compatibility: Confirm by equipment make and model"
-    ]
-  },
+  "id": "tc-spareparts-0440",
+  "name": "Oil Filter Donaldson - Filter Oli Donaldson",
+  "nameEN": "Oil Filter Donaldson",
+  "nameID": "Filter Oli Donaldson",
+  "short": "Filter Oli Donaldson dari Donaldson digunakan untuk membantu menyaring kontaminan pada sistem penyaringan oli pelumas mesin. Pemilihan filter perlu disesuaikan dengan merek dan tipe mesin, nomor part, serta ukuran filter. SPC melayani permintaan sparepart kapal dan industri di Kendari; hubungi tim kami untuk pengecekan kecocokan dan ketersediaan.",
+  "descEN": "Oil Filter Donaldson by Donaldson is designed for filtration in the engine lubricating oil system. Filter selection should be matched to the equipment make and model, part number, and filter dimensions. SPC handles marine and industrial spare-parts enquiries in Kendari; contact our team to confirm compatibility and availability.",
+  "descID": "Filter Oli Donaldson dari Donaldson digunakan untuk membantu menyaring kontaminan pada sistem penyaringan oli pelumas mesin. Pemilihan filter perlu disesuaikan dengan merek dan tipe mesin, nomor part, serta ukuran filter. SPC melayani permintaan sparepart kapal dan industri di Kendari; hubungi tim kami untuk pengecekan kecocokan dan ketersediaan.",
+  "price": "POA",
+  "cat": "oil-filters",
+  "tags": [
+    "oil filter",
+    "oil filtration",
+    "donaldson",
+    "ship spareparts",
+    "marine spareparts",
+    "filter oli",
+    "filter"
+  ],
+  "badge": "",
+  "badgeLabel": "",
+  "image": "",
+  "emoji": "📦",
+  "specs": [
+    "Brand: DONALDSON",
+    "Filter type: Oil Filter",
+    "Compatibility: Confirm by equipment make and model",
+    "Dimensions / micron rating: Confirm upon inquiry"
+  ],
+  "variants": [
+    "J86-10240",
+    "J86-10460",
+    "J86-10611",
+    "P55-0162",
+    "P55-1348",
+    "P55-3639",
+    "P55-3771",
+    "P55-4004",
+    "P55-4005",
+    "P55-4403",
+    "P55-5680",
+    "P55-6007",
+    "P55-8616",
+    "P82-7653",
+    "P55-0520"
+  ]
+},
   {
-    "id": "tc-spareparts-0441",
-    "name": "Oil Filter Fleetguard - Filter Oli Fleetguard",
-    "nameEN": "Oil Filter Fleetguard",
-    "nameID": "Filter Oli Fleetguard",
-    "short": "Filter Oli Fleetguard dari Fleetguard digunakan untuk membantu menyaring kontaminan pada sistem penyaringan oli pelumas mesin. Pemilihan filter perlu disesuaikan dengan merek dan tipe mesin, nomor part, serta ukuran filter. SPC melayani permintaan sparepart kapal dan industri di Kendari; hubungi tim kami untuk pengecekan kecocokan dan ketersediaan.",
-    "descEN": "Oil Filter Fleetguard by Fleetguard is designed for filtration in the engine lubricating oil system. Filter selection should be matched to the equipment make and model, part number, and filter dimensions. SPC handles marine and industrial spare-parts enquiries in Kendari; contact our team to confirm compatibility and availability.",
-    "descID": "Filter Oli Fleetguard dari Fleetguard digunakan untuk membantu menyaring kontaminan pada sistem penyaringan oli pelumas mesin. Pemilihan filter perlu disesuaikan dengan merek dan tipe mesin, nomor part, serta ukuran filter. SPC melayani permintaan sparepart kapal dan industri di Kendari; hubungi tim kami untuk pengecekan kecocokan dan ketersediaan.",
-    "price": "POA",
-    "cat": "ship-spareparts",
-    "tags": [
-      "oil filter",
-      "oil filtration",
-      "fleetguard",
-      "ship spareparts",
-      "marine spareparts"
-    ],
-    "badge": "",
-    "badgeLabel": "",
-    "image": "",
-    "emoji": "📦",
-    "specs": [
-      "Brand: Fleetguard",
-      "Filter function: Engine oil filtration",
-      "Part number / dimensions: Confirm upon inquiry",
-      "Compatibility: Confirm by equipment make and model"
-    ]
-  },
+  "id": "tc-spareparts-0441",
+  "name": "Oil Filter Fleetguard - Filter Oli Fleetguard",
+  "nameEN": "Oil Filter Fleetguard",
+  "nameID": "Filter Oli Fleetguard",
+  "short": "Filter Oli Fleetguard dari Fleetguard digunakan untuk membantu menyaring kontaminan pada sistem penyaringan oli pelumas mesin. Pemilihan filter perlu disesuaikan dengan merek dan tipe mesin, nomor part, serta ukuran filter. SPC melayani permintaan sparepart kapal dan industri di Kendari; hubungi tim kami untuk pengecekan kecocokan dan ketersediaan.",
+  "descEN": "Oil Filter Fleetguard by Fleetguard is designed for filtration in the engine lubricating oil system. Filter selection should be matched to the equipment make and model, part number, and filter dimensions. SPC handles marine and industrial spare-parts enquiries in Kendari; contact our team to confirm compatibility and availability.",
+  "descID": "Filter Oli Fleetguard dari Fleetguard digunakan untuk membantu menyaring kontaminan pada sistem penyaringan oli pelumas mesin. Pemilihan filter perlu disesuaikan dengan merek dan tipe mesin, nomor part, serta ukuran filter. SPC melayani permintaan sparepart kapal dan industri di Kendari; hubungi tim kami untuk pengecekan kecocokan dan ketersediaan.",
+  "price": "POA",
+  "cat": "oil-filters",
+  "tags": [
+    "oil filter",
+    "oil filtration",
+    "fleetguard",
+    "ship spareparts",
+    "marine spareparts",
+    "filter oli",
+    "filter"
+  ],
+  "badge": "",
+  "badgeLabel": "",
+  "image": "",
+  "emoji": "📦",
+  "specs": [
+    "Brand: FLEETGUARD",
+    "Filter type: Oil Filter",
+    "Compatibility: Confirm by equipment make and model",
+    "Dimensions / micron rating: Confirm upon inquiry"
+  ],
+  "variants": [
+    "LF670",
+    "LF777"
+  ]
+},
   {
-    "id": "tc-spareparts-0442",
-    "name": "Oil Filter Jimco - Filter Oli Jimco",
-    "nameEN": "Oil Filter Jimco",
-    "nameID": "Filter Oli Jimco",
-    "short": "Filter Oli Jimco dari Jimco digunakan untuk membantu menyaring kontaminan pada sistem penyaringan oli pelumas mesin. Pemilihan filter perlu disesuaikan dengan merek dan tipe mesin, nomor part, serta ukuran filter. SPC melayani permintaan sparepart kapal dan industri di Kendari; hubungi tim kami untuk pengecekan kecocokan dan ketersediaan.",
-    "descEN": "Oil Filter Jimco by Jimco is designed for filtration in the engine lubricating oil system. Filter selection should be matched to the equipment make and model, part number, and filter dimensions. SPC handles marine and industrial spare-parts enquiries in Kendari; contact our team to confirm compatibility and availability.",
-    "descID": "Filter Oli Jimco dari Jimco digunakan untuk membantu menyaring kontaminan pada sistem penyaringan oli pelumas mesin. Pemilihan filter perlu disesuaikan dengan merek dan tipe mesin, nomor part, serta ukuran filter. SPC melayani permintaan sparepart kapal dan industri di Kendari; hubungi tim kami untuk pengecekan kecocokan dan ketersediaan.",
-    "price": "POA",
-    "cat": "ship-spareparts",
-    "tags": [
-      "oil filter",
-      "oil filtration",
-      "jimco",
-      "ship spareparts",
-      "marine spareparts"
-    ],
-    "badge": "",
-    "badgeLabel": "",
-    "image": "",
-    "emoji": "📦",
-    "specs": [
-      "Brand: Jimco",
-      "Filter function: Engine oil filtration",
-      "Part number / dimensions: Confirm upon inquiry",
-      "Compatibility: Confirm by equipment make and model"
-    ]
-  },
+  "id": "tc-spareparts-0442",
+  "name": "Oil Filter Jimco - Filter Oli Jimco",
+  "nameEN": "Oil Filter Jimco",
+  "nameID": "Filter Oli Jimco",
+  "short": "Filter Oli Jimco dari Jimco digunakan untuk membantu menyaring kontaminan pada sistem penyaringan oli pelumas mesin. Pemilihan filter perlu disesuaikan dengan merek dan tipe mesin, nomor part, serta ukuran filter. SPC melayani permintaan sparepart kapal dan industri di Kendari; hubungi tim kami untuk pengecekan kecocokan dan ketersediaan.",
+  "descEN": "Oil Filter Jimco by Jimco is designed for filtration in the engine lubricating oil system. Filter selection should be matched to the equipment make and model, part number, and filter dimensions. SPC handles marine and industrial spare-parts enquiries in Kendari; contact our team to confirm compatibility and availability.",
+  "descID": "Filter Oli Jimco dari Jimco digunakan untuk membantu menyaring kontaminan pada sistem penyaringan oli pelumas mesin. Pemilihan filter perlu disesuaikan dengan merek dan tipe mesin, nomor part, serta ukuran filter. SPC melayani permintaan sparepart kapal dan industri di Kendari; hubungi tim kami untuk pengecekan kecocokan dan ketersediaan.",
+  "price": "POA",
+  "cat": "oil-filters",
+  "tags": [
+    "oil filter",
+    "oil filtration",
+    "jimco",
+    "ship spareparts",
+    "marine spareparts",
+    "filter oli",
+    "filter"
+  ],
+  "badge": "",
+  "badgeLabel": "",
+  "image": "",
+  "emoji": "📦",
+  "specs": [
+    "Brand: JIMCO",
+    "Filter type: Oil Filter",
+    "Compatibility: Confirm by equipment make and model",
+    "Dimensions / micron rating: Confirm upon inquiry"
+  ],
+  "variants": [
+    "JOC-11001",
+    "JOC-13000",
+    "JOC-16008",
+    "JOC-88018",
+    "JOE-88004-1"
+  ]
+},
   {
-    "id": "tc-spareparts-0443",
-    "name": "Oil Filter Sakura - Filter Oli Sakura",
-    "nameEN": "Oil Filter Sakura",
-    "nameID": "Filter Oli Sakura",
-    "short": "Filter Oli Sakura dari Sakura digunakan untuk membantu menyaring kontaminan pada sistem penyaringan oli pelumas mesin. Pemilihan filter perlu disesuaikan dengan merek dan tipe mesin, nomor part, serta ukuran filter. SPC melayani permintaan sparepart kapal dan industri di Kendari; hubungi tim kami untuk pengecekan kecocokan dan ketersediaan.",
-    "descEN": "Oil Filter Sakura by Sakura is designed for filtration in the engine lubricating oil system. Filter selection should be matched to the equipment make and model, part number, and filter dimensions. SPC handles marine and industrial spare-parts enquiries in Kendari; contact our team to confirm compatibility and availability.",
-    "descID": "Filter Oli Sakura dari Sakura digunakan untuk membantu menyaring kontaminan pada sistem penyaringan oli pelumas mesin. Pemilihan filter perlu disesuaikan dengan merek dan tipe mesin, nomor part, serta ukuran filter. SPC melayani permintaan sparepart kapal dan industri di Kendari; hubungi tim kami untuk pengecekan kecocokan dan ketersediaan.",
-    "price": "POA",
-    "cat": "ship-spareparts",
-    "tags": [
-      "oil filter",
-      "oil filtration",
-      "sakura",
-      "ship spareparts",
-      "marine spareparts"
-    ],
-    "badge": "",
-    "badgeLabel": "",
-    "image": "",
-    "emoji": "📦",
-    "specs": [
-      "Brand: Sakura",
-      "Filter function: Engine oil filtration",
-      "Part number / dimensions: Confirm upon inquiry",
-      "Compatibility: Confirm by equipment make and model"
-    ]
-  },
+  "id": "tc-spareparts-0443",
+  "name": "Oil Filter Sakura - Filter Oli Sakura",
+  "nameEN": "Oil Filter Sakura",
+  "nameID": "Filter Oli Sakura",
+  "short": "Filter Oli Sakura dari Sakura digunakan untuk membantu menyaring kontaminan pada sistem penyaringan oli pelumas mesin. Pemilihan filter perlu disesuaikan dengan merek dan tipe mesin, nomor part, serta ukuran filter. SPC melayani permintaan sparepart kapal dan industri di Kendari; hubungi tim kami untuk pengecekan kecocokan dan ketersediaan.",
+  "descEN": "Oil Filter Sakura by Sakura is designed for filtration in the engine lubricating oil system. Filter selection should be matched to the equipment make and model, part number, and filter dimensions. SPC handles marine and industrial spare-parts enquiries in Kendari; contact our team to confirm compatibility and availability.",
+  "descID": "Filter Oli Sakura dari Sakura digunakan untuk membantu menyaring kontaminan pada sistem penyaringan oli pelumas mesin. Pemilihan filter perlu disesuaikan dengan merek dan tipe mesin, nomor part, serta ukuran filter. SPC melayani permintaan sparepart kapal dan industri di Kendari; hubungi tim kami untuk pengecekan kecocokan dan ketersediaan.",
+  "price": "POA",
+  "cat": "oil-filters",
+  "tags": [
+    "oil filter",
+    "oil filtration",
+    "sakura",
+    "ship spareparts",
+    "marine spareparts",
+    "filter oli",
+    "filter"
+  ],
+  "badge": "",
+  "badgeLabel": "",
+  "image": "",
+  "emoji": "📦",
+  "specs": [
+    "Brand: SAKURA",
+    "Filter type: Oil Filter",
+    "Compatibility: Confirm by equipment make and model",
+    "Dimensions / micron rating: Confirm upon inquiry"
+  ],
+  "variants": [
+    "C-1003",
+    "C-1005",
+    "C-6204",
+    "C-1002",
+    "C-1004",
+    "C-1006",
+    "C-1007",
+    "C-1011",
+    "C-1012",
+    "C-1208",
+    "C-5704",
+    "C-6601",
+    "C1305",
+    "O-1006",
+    "0-1304",
+    "C-10610"
+  ]
+},
+  {
+  "id": "spc-filter-group-air-sakura",
+  "name": "Air Filter Sakura - Filter Udara Sakura",
+  "nameEN": "Air Filter Sakura",
+  "nameID": "Filter Udara Sakura",
+  "short": "Filter Udara Sakura dari Sakura digunakan untuk penyaringan udara masuk. Pilih nomor part yang sesuai dan pastikan kecocokan dengan merek serta tipe peralatan. SPC melayani permintaan sparepart kapal dan industri di Kendari; hubungi tim kami untuk konfirmasi ketersediaan.",
+  "descEN": "Air Filter Sakura by Sakura is designed for air intake filtration. Select the correct part number and confirm compatibility with your equipment make and model. SPC handles marine and industrial spare-parts enquiries in Kendari; contact our team to confirm availability.",
+  "descID": "Filter Udara Sakura dari Sakura digunakan untuk penyaringan udara masuk. Pilih nomor part yang sesuai dan pastikan kecocokan dengan merek serta tipe peralatan. SPC melayani permintaan sparepart kapal dan industri di Kendari; hubungi tim kami untuk konfirmasi ketersediaan.",
+  "price": "POA",
+  "cat": "air-filters",
+  "tags": [
+    "air filter",
+    "filter udara",
+    "filter",
+    "sakura",
+    "marine spareparts",
+    "ship spareparts",
+    "batam",
+    "kendari"
+  ],
+  "badge": "",
+  "badgeLabel": "",
+  "image": "",
+  "emoji": "📦",
+  "specs": [
+    "Brand: SAKURA",
+    "Filter type: Air Filter",
+    "Compatibility: Confirm by equipment make and model",
+    "Dimensions / micron rating: Confirm upon inquiry"
+  ],
+  "variants": [
+    "A-1505",
+    "AH-5501"
+  ]
+},
+  {
+  "id": "spc-filter-group-air-sure",
+  "name": "Air Filter Sure - Filter Udara Sure",
+  "nameEN": "Air Filter Sure",
+  "nameID": "Filter Udara Sure",
+  "short": "Filter Udara Sure dari Sure digunakan untuk penyaringan udara masuk. Pilih nomor part yang sesuai dan pastikan kecocokan dengan merek serta tipe peralatan. SPC melayani permintaan sparepart kapal dan industri di Kendari; hubungi tim kami untuk konfirmasi ketersediaan.",
+  "descEN": "Air Filter Sure by Sure is designed for air intake filtration. Select the correct part number and confirm compatibility with your equipment make and model. SPC handles marine and industrial spare-parts enquiries in Kendari; contact our team to confirm availability.",
+  "descID": "Filter Udara Sure dari Sure digunakan untuk penyaringan udara masuk. Pilih nomor part yang sesuai dan pastikan kecocokan dengan merek serta tipe peralatan. SPC melayani permintaan sparepart kapal dan industri di Kendari; hubungi tim kami untuk konfirmasi ketersediaan.",
+  "price": "POA",
+  "cat": "air-filters",
+  "tags": [
+    "air filter",
+    "filter udara",
+    "filter",
+    "sure",
+    "marine spareparts",
+    "ship spareparts",
+    "batam",
+    "kendari"
+  ],
+  "badge": "",
+  "badgeLabel": "",
+  "image": "",
+  "emoji": "📦",
+  "specs": [
+    "Brand: SURE",
+    "Filter type: Air Filter",
+    "Compatibility: Confirm by equipment make and model",
+    "Dimensions / micron rating: Confirm upon inquiry"
+  ],
+  "variants": [
+    "P16-5569 / SFH-5569"
+  ]
+},
+  {
+  "id": "spc-filter-group-element-racor",
+  "name": "Filter Element Racor - Elemen Filter Racor",
+  "nameEN": "Filter Element Racor",
+  "nameID": "Elemen Filter Racor",
+  "short": "Elemen Filter Racor dari Racor digunakan untuk penyaringan bahan bakar pada sistem Racor. Pilih nomor part yang sesuai dan pastikan kecocokan dengan merek serta tipe peralatan. SPC melayani permintaan sparepart kapal dan industri di Kendari; hubungi tim kami untuk konfirmasi ketersediaan.",
+  "descEN": "Filter Element Racor by Racor is designed for filtration in Racor fuel filtration systems. Select the correct part number and confirm compatibility with your equipment make and model. SPC handles marine and industrial spare-parts enquiries in Kendari; contact our team to confirm availability.",
+  "descID": "Elemen Filter Racor dari Racor digunakan untuk penyaringan bahan bakar pada sistem Racor. Pilih nomor part yang sesuai dan pastikan kecocokan dengan merek serta tipe peralatan. SPC melayani permintaan sparepart kapal dan industri di Kendari; hubungi tim kami untuk konfirmasi ketersediaan.",
+  "price": "POA",
+  "cat": "filter-elements",
+  "tags": [
+    "filter element",
+    "elemen filter",
+    "filter",
+    "racor",
+    "marine spareparts",
+    "ship spareparts",
+    "batam",
+    "kendari"
+  ],
+  "badge": "",
+  "badgeLabel": "",
+  "image": "",
+  "emoji": "📦",
+  "specs": [
+    "Brand: RACOR",
+    "Filter type: Filter Element",
+    "Compatibility: Confirm by equipment make and model",
+    "Dimensions / micron rating: Confirm upon inquiry"
+  ],
+  "variants": [
+    "2020-PM (30 MIC)",
+    "2040-PM (30 MIC)"
+  ]
+},
+  {
+  "id": "spc-filter-group-fuel-fleetguard",
+  "name": "Fuel Filter Fleetguard - Filter Bahan Bakar Fleetguard",
+  "nameEN": "Fuel Filter Fleetguard",
+  "nameID": "Filter Bahan Bakar Fleetguard",
+  "short": "Filter Bahan Bakar Fleetguard dari Fleetguard digunakan untuk penyaringan bahan bakar. Pilih nomor part yang sesuai dan pastikan kecocokan dengan merek serta tipe peralatan. SPC melayani permintaan sparepart kapal dan industri di Kendari; hubungi tim kami untuk konfirmasi ketersediaan.",
+  "descEN": "Fuel Filter Fleetguard by Fleetguard is designed for fuel filtration. Select the correct part number and confirm compatibility with your equipment make and model. SPC handles marine and industrial spare-parts enquiries in Kendari; contact our team to confirm availability.",
+  "descID": "Filter Bahan Bakar Fleetguard dari Fleetguard digunakan untuk penyaringan bahan bakar. Pilih nomor part yang sesuai dan pastikan kecocokan dengan merek serta tipe peralatan. SPC melayani permintaan sparepart kapal dan industri di Kendari; hubungi tim kami untuk konfirmasi ketersediaan.",
+  "price": "POA",
+  "cat": "fuel-filters",
+  "tags": [
+    "fuel filter",
+    "filter bahan bakar",
+    "filter",
+    "fleetguard",
+    "marine spareparts",
+    "ship spareparts",
+    "batam",
+    "kendari"
+  ],
+  "badge": "",
+  "badgeLabel": "",
+  "image": "",
+  "emoji": "📦",
+  "specs": [
+    "Brand: FLEETGUARD",
+    "Filter type: Fuel Filter",
+    "Compatibility: Confirm by equipment make and model",
+    "Dimensions / micron rating: Confirm upon inquiry"
+  ],
+  "variants": [
+    "FS19624",
+    "FS20019*",
+    "ME S00031285+02"
+  ]
+},
+  {
+  "id": "spc-filter-group-fuel-kwk",
+  "name": "Fuel Filter KWK - Filter Bahan Bakar KWK",
+  "nameEN": "Fuel Filter KWK",
+  "nameID": "Filter Bahan Bakar KWK",
+  "short": "Filter Bahan Bakar KWK dari KWK digunakan untuk penyaringan bahan bakar. Pilih nomor part yang sesuai dan pastikan kecocokan dengan merek serta tipe peralatan. SPC melayani permintaan sparepart kapal dan industri di Kendari; hubungi tim kami untuk konfirmasi ketersediaan.",
+  "descEN": "Fuel Filter KWK by KWK is designed for fuel filtration. Select the correct part number and confirm compatibility with your equipment make and model. SPC handles marine and industrial spare-parts enquiries in Kendari; contact our team to confirm availability.",
+  "descID": "Filter Bahan Bakar KWK dari KWK digunakan untuk penyaringan bahan bakar. Pilih nomor part yang sesuai dan pastikan kecocokan dengan merek serta tipe peralatan. SPC melayani permintaan sparepart kapal dan industri di Kendari; hubungi tim kami untuk konfirmasi ketersediaan.",
+  "price": "POA",
+  "cat": "fuel-filters",
+  "tags": [
+    "fuel filter",
+    "filter bahan bakar",
+    "filter",
+    "kwk",
+    "marine spareparts",
+    "ship spareparts",
+    "batam",
+    "kendari"
+  ],
+  "badge": "",
+  "badgeLabel": "",
+  "image": "",
+  "emoji": "📦",
+  "specs": [
+    "Brand: KWK",
+    "Filter type: Fuel Filter",
+    "Compatibility: Confirm by equipment make and model",
+    "Dimensions / micron rating: Confirm upon inquiry"
+  ],
+  "variants": [
+    "CX-0710B4"
+  ]
+},
+  {
+  "id": "spc-filter-group-fuel-sure",
+  "name": "Fuel Filter Sure - Filter Bahan Bakar Sure",
+  "nameEN": "Fuel Filter Sure",
+  "nameID": "Filter Bahan Bakar Sure",
+  "short": "Filter Bahan Bakar Sure dari Sure digunakan untuk penyaringan bahan bakar. Pilih nomor part yang sesuai dan pastikan kecocokan dengan merek serta tipe peralatan. SPC melayani permintaan sparepart kapal dan industri di Kendari; hubungi tim kami untuk konfirmasi ketersediaan.",
+  "descEN": "Fuel Filter Sure by Sure is designed for fuel filtration. Select the correct part number and confirm compatibility with your equipment make and model. SPC handles marine and industrial spare-parts enquiries in Kendari; contact our team to confirm availability.",
+  "descID": "Filter Bahan Bakar Sure dari Sure digunakan untuk penyaringan bahan bakar. Pilih nomor part yang sesuai dan pastikan kecocokan dengan merek serta tipe peralatan. SPC melayani permintaan sparepart kapal dan industri di Kendari; hubungi tim kami untuk konfirmasi ketersediaan.",
+  "price": "POA",
+  "cat": "fuel-filters",
+  "tags": [
+    "fuel filter",
+    "filter bahan bakar",
+    "filter",
+    "sure",
+    "marine spareparts",
+    "ship spareparts",
+    "batam",
+    "kendari"
+  ],
+  "badge": "",
+  "badgeLabel": "",
+  "image": "",
+  "emoji": "📦",
+  "specs": [
+    "Brand: SURE",
+    "Filter type: Fuel Filter",
+    "Compatibility: Confirm by equipment make and model",
+    "Dimensions / micron rating: Confirm upon inquiry"
+  ],
+  "variants": [
+    "SFR1212FW"
+  ]
+},
+  {
+  "id": "spc-filter-group-oil-kwk",
+  "name": "Oil Filter KWK - Filter Oli KWK",
+  "nameEN": "Oil Filter KWK",
+  "nameID": "Filter Oli KWK",
+  "short": "Filter Oli KWK dari KWK digunakan untuk penyaringan oli mesin. Pilih nomor part yang sesuai dan pastikan kecocokan dengan merek serta tipe peralatan. SPC melayani permintaan sparepart kapal dan industri di Kendari; hubungi tim kami untuk konfirmasi ketersediaan.",
+  "descEN": "Oil Filter KWK by KWK is designed for engine oil filtration. Select the correct part number and confirm compatibility with your equipment make and model. SPC handles marine and industrial spare-parts enquiries in Kendari; contact our team to confirm availability.",
+  "descID": "Filter Oli KWK dari KWK digunakan untuk penyaringan oli mesin. Pilih nomor part yang sesuai dan pastikan kecocokan dengan merek serta tipe peralatan. SPC melayani permintaan sparepart kapal dan industri di Kendari; hubungi tim kami untuk konfirmasi ketersediaan.",
+  "price": "POA",
+  "cat": "oil-filters",
+  "tags": [
+    "oil filter",
+    "filter oli",
+    "filter",
+    "kwk",
+    "marine spareparts",
+    "ship spareparts",
+    "batam",
+    "kendari"
+  ],
+  "badge": "",
+  "badgeLabel": "",
+  "image": "",
+  "emoji": "📦",
+  "specs": [
+    "Brand: KWK",
+    "Filter type: Oil Filter",
+    "Compatibility: Confirm by equipment make and model",
+    "Dimensions / micron rating: Confirm upon inquiry"
+  ],
+  "variants": [
+    "JX1008L"
+  ]
+},
+  {
+  "id": "spc-filter-group-oil-weichai",
+  "name": "Oil Filter Weichai - Filter Oli Weichai",
+  "nameEN": "Oil Filter Weichai",
+  "nameID": "Filter Oli Weichai",
+  "short": "Filter Oli Weichai dari Weichai digunakan untuk penyaringan oli mesin. Pilih nomor part yang sesuai dan pastikan kecocokan dengan merek serta tipe peralatan. SPC melayani permintaan sparepart kapal dan industri di Kendari; hubungi tim kami untuk konfirmasi ketersediaan.",
+  "descEN": "Oil Filter Weichai by Weichai is designed for engine oil filtration. Select the correct part number and confirm compatibility with your equipment make and model. SPC handles marine and industrial spare-parts enquiries in Kendari; contact our team to confirm availability.",
+  "descID": "Filter Oli Weichai dari Weichai digunakan untuk penyaringan oli mesin. Pilih nomor part yang sesuai dan pastikan kecocokan dengan merek serta tipe peralatan. SPC melayani permintaan sparepart kapal dan industri di Kendari; hubungi tim kami untuk konfirmasi ketersediaan.",
+  "price": "POA",
+  "cat": "oil-filters",
+  "tags": [
+    "oil filter",
+    "filter oli",
+    "filter",
+    "weichai",
+    "marine spareparts",
+    "ship spareparts",
+    "batam",
+    "kendari"
+  ],
+  "badge": "",
+  "badgeLabel": "",
+  "image": "",
+  "emoji": "📦",
+  "specs": [
+    "Brand: WEICHAI",
+    "Filter type: Oil Filter",
+    "Compatibility: Confirm by equipment make and model",
+    "Dimensions / micron rating: Confirm upon inquiry"
+  ],
+  "variants": [
+    "1000736513",
+    "1000736512 (W4/6 DEUTZ 226B)",
+    "WP2.3/2.1-1000697807/1001807030A",
+    "1001807030A",
+    "1001807030"
+  ]
+},
   {
     "id": "spc-icom-ic-m25-vhf-radio",
     "name": "Icom IC-M25 Marine VHF Radio - HT Kapal",
@@ -1597,6 +2006,107 @@ const PRODUCTS = [
       "Installation and applicable standard: Confirm product specification"
     ]
   },
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
 ];
 
 /* ── Helpers ──────────────────────────────────────────────── */
@@ -1688,8 +2198,15 @@ const CATEGORIES = [
   { id: 'marine-vhf-radios', label: 'Marine VHF Radios & Handheld Communication', icon: null, parent: 'marine-products' },
   { id: 'ship-logbooks', label: 'Ship Logbooks & Vessel Records', icon: null, parent: 'marine-products' },
   { id: 'safety-coveralls-wearpacks', label: 'Safety Coveralls & Wearpacks', icon: null, parent: 'safety-ppe' },
+  /* Dedicated filter catalog */
+  { id: 'filters-elements', label: 'Filters & Elements', icon: '🧰', parent: 'marine-products' },
+  { id: 'air-filters', label: 'Air Filters', icon: null, parent: 'filters-elements' },
+  { id: 'fuel-filters', label: 'Fuel Filters', icon: null, parent: 'filters-elements' },
+  { id: 'oil-filters', label: 'Oil Filters', icon: null, parent: 'filters-elements' },
+  { id: 'hydraulic-filters', label: 'Hydraulic Filters', icon: null, parent: 'filters-elements' },
+  { id: 'filter-elements', label: 'Filter Elements', icon: null, parent: 'filters-elements' },
 ];
 // Generated SEO slug map. Product records remain the source of truth.
-const PRODUCT_SLUGS = {"tc-anchor-0408":"chain-galvanis-rantai-galvanis","tc-anchor-0409":"anchor-jangkar","tc-anchor-0410":"anchor-swivel-swivel-jangkar","tc-anchor-0411":"anchor-chains-rantai-jangkar","tc-anchor-0412":"windlass-anchor-mesin-derek-jangkar","tc-anchor-0413":"pneumatic-quick-release-kait-penarik-lepas-cepat","tc-anchor-0414":"anchor-shackle-segel-jangkar-kapal","tc-anchor-0415":"kenter-shackle-alat-sambung-rantai","tc-anchor-0416":"segel-dapra-kapal","tc-spareparts-0424":"submersible-pump-pompa-celup","tc-spareparts-0425":"o-ring-kit","tc-spareparts-0426":"munual-pump-pompa-manual","tc-spareparts-0427":"aki-accu-genset-kapal-marine-battery","tc-spareparts-0428":"filter-donaldson","tc-spareparts-0429":"filter-sakura","tc-spareparts-0430":"filter-weichai","tc-spareparts-0431":"filter-jimco","tc-spareparts-0432":"filter-fleetguard","mrn-equ-0101":"barge-tarpaulin-a3-terpal-kapal","mrn-equ-0102":"barge-tarpaulin-a5-terpal-kapal","mrn-equ-0103":"zinc-anode","mrn-oil-0101":"pertamina-oil-sae-40","mrn-oil-0102":"pertamina-oil-turalik-v48","mrn-oil-0103":"pertamina-oil-turalik-43","mrn-oil-0104":"pertamina-meditran-oil-sae-10w","mrn-oil-0105":"pertamina-meditran-oil-sae-30","mrn-oil-0106":"pertamina-turalik-52","mrn-gre-0107":"grease-chassis-force","mrn-gre-0108":"grease-lithium-force","mrn-for-0109":"force-super-duty-sae-40w-cf","mrn-for-0110":"force-turbo-duty-8000-sae-15w-40-cf-4-sh","mrn-for-0111":"force-turbo-10-000-sae-15w-40-api-ci-4","mrn-for-0112":"oil-force-asus-hydraulic-aw-iso-vg-46","mrn-for-0113":"oil-force-asus-hydraulic-aw-iso-vg-68","rop-mor-0201":"pp-rope-monofilament-tali-polypropyline","rop-mor-0202":"heaving-line-tali-buangan","nav-lam-0451":"lampu-navigasi-bay-15d-24v-40w-navigation-lamp","nav-lam-0452":"lampu-navigasi-bulb-p28s-24v-40w-navigation-bulb","nav-lam-0453":"lampu-navigasi-e27-24v-40w-navigation-lamp","nav-lam-0454":"lampu-navigasi-p28s-220v-65w-navigation-lamp","nav-lam-0455":"lampu-navigasi-p28s-24v-40w-navigation-lamp","nav-lam-0456":"lampu-navigasi-p28s-24v-60w-navigation-lamp","nav-com-0101":"gps-navigator-furuno","nav-com-0102":"automatic-identification-system-ais","nav-com-0103":"fish-finder-navigation","tc-lse-0401":"life-jacket-survival","tc-lse-0402":"life-jacket-working","tc-lse-0403":"life-jacket-automatic-inflatable-150n","tc-lse-0404":"pelampung-life-jacket-workvest","tc-lse-0405":"jaket-pelampung-life-jacket-dfy-ii","ff-fbl-0193":"fire-blanket","ff-fbl-0194":"fire-blanket-fiberglass-1mm","ff-ext-0195":"fire-exthinguisher-apar","ff-ext-0196":"fire-extinguisher-co2-7kg-apar","ff-ext-0197":"fire-extinguisher-foam-trolley-50l","ff-fhs-0198":"fire-hose-10-bar-65mm-x-30m","ff-fhs-0199":"fire-hose-box-single","ff-fhs-0200":"fire-hose-canvas-10-bar-50mm-x-20m-hose-coupling-nakajima-50mm","ff-fhs-0201":"fire-hose-canvas-white-10-bar","ppe-emf-0179":"ear-muff-kuning","ppe-emf-0180":"earplug","sft-sos-0101":"smoke-signal-man-over-board-sinyal-asap-mob","sft-sos-0102":"epirb-emergency-position-indicating-radio-beacon","lft-wre-0101":"wire-rope-tali-baja","lft-swv-0745":"swivel-hook","lft-clk-0150":"connecting-link-clk-26-21-2t","lft-chb-0124":"chain-block","tc-welding-0415":"welding-machine-mesin-las","tc-welding-0418":"welding-cable-kabel-las","tc-welding-0416":"cutting-torch","tc-welding-0420":"chipping-hammer-palu-las","tc-welding-0421":"wire-brush-sikat-kawat","tc-welding-0417":"welding-electrode-elektroda-las","tc-welding-0419":"welding-helmet-helm-las","tc-welding-0422":"welding-gloves-sarung-tangan-las","tc-welding-0423":"welding-sleeve-pelindung-lengan","ind-bls-2101":"pot-blasting","ind-pai-2201":"blasting-paint-hose","ind-pai-2202":"steel-grit-abrasive-pasir-sandblasting","tc-valve-85001":"gate-valve-bronze","tc-valve-85002":"sdnr-valve-bronze","tc-valve-85003":"gate-valve-cast-iron","tc-valve-85004":"quick-closing-valve-bronze","tc-valve-85005":"check-valve","tc-valve-85006":"gate-valve-cast-steel","tc-valve-85007":"butterfly-type-lever-handle","tc-valve-85008":"butterfly-type-wafer-gear","tc-valve-85009":"air-vent-head-flame","tc-valve-85010":"sounding-plug-flush","tc-valve-85011":"aluminium-fuel-tank-filler-cap","tc-valve-85012":"rotary-hand-pump","tc-electrical-15001":"pendant-light-ccd6-lampu-gantung","tc-electrical-15002":"pendant-light-ds7-lampu-gantung","tc-electrical-15003":"pendant-light-wb-lampu-gantung","elc-kbl-0396":"kabel-marine-2-x-1-5mm-marine-cable","elc-kbl-0398":"kabel-marine-4-x-1-5mm-marine-cable","spc-wearpack-reflective":"safety-coverall-wearpack-reflective","spc-icom-ic-m36-vhf-radio":"icom-ic-m36-marine-vhf-radio-ht-kapal","spc-nautical-chart":"nautical-chart-peta-laut","spc-ship-logbook":"logbook-buku-harian-kapal-deck-engine","tc-spareparts-0433":"air-filter-donaldson-filter-udara-donaldson","tc-spareparts-0434":"air-filter-jimco-filter-udara-jimco","tc-spareparts-0435":"fuel-filter-donaldson-filter-solar-donaldson","tc-spareparts-0436":"fuel-filter-jimco-filter-solar-jimco","tc-spareparts-0437":"fuel-filter-sakura-filter-solar-sakura","tc-spareparts-0438":"fuel-filter-weichai-filter-solar-weichai","tc-spareparts-0439":"hydraulic-filter-sakura-filter-hidrolik-sakura","tc-spareparts-0440":"oil-filter-donaldson-filter-oli-donaldson","tc-spareparts-0441":"oil-filter-fleetguard-filter-oli-fleetguard","tc-spareparts-0442":"oil-filter-jimco-filter-oli-jimco","tc-spareparts-0443":"oil-filter-sakura-filter-oli-sakura","spc-icom-ic-m25-vhf-radio":"icom-ic-m25-marine-vhf-radio-ht-kapal","spc-icom-ic-m37-vhf-radio":"icom-ic-m37-marine-vhf-radio-ht-kapal","spc-icom-ic-v80-vhf-radio":"icom-ic-v80-vhf-handheld-radio-ht","spc-safety-helmet":"safety-helmet-helm-pelindung-kepala","spc-marine-spotlight":"marine-spotlight-lampu-sorot","spc-osram-lamp":"osram-lamp-lampu-osram","ff-smk-0203":"smoke-detector-kendari"};
+const PRODUCT_SLUGS = {"tc-anchor-0408":"chain-galvanis-rantai-galvanis","tc-anchor-0409":"anchor-jangkar","tc-anchor-0410":"anchor-swivel-swivel-jangkar","tc-anchor-0411":"anchor-chains-rantai-jangkar","tc-anchor-0412":"windlass-anchor-mesin-derek-jangkar","tc-anchor-0413":"pneumatic-quick-release-kait-penarik-lepas-cepat","tc-anchor-0414":"anchor-shackle-segel-jangkar-kapal","tc-anchor-0415":"kenter-shackle-alat-sambung-rantai","tc-anchor-0416":"segel-dapra-kapal","tc-spareparts-0424":"submersible-pump-pompa-celup","tc-spareparts-0425":"o-ring-kit","tc-spareparts-0426":"munual-pump-pompa-manual","tc-spareparts-0427":"aki-accu-genset-kapal-marine-battery","tc-spareparts-0428":"filter-donaldson","tc-spareparts-0429":"filter-sakura","tc-spareparts-0430":"filter-weichai","tc-spareparts-0431":"filter-jimco","tc-spareparts-0432":"filter-fleetguard","mrn-equ-0101":"barge-tarpaulin-a3-terpal-kapal","mrn-equ-0102":"barge-tarpaulin-a5-terpal-kapal","mrn-equ-0103":"zinc-anode","mrn-oil-0101":"pertamina-oil-sae-40","mrn-oil-0102":"pertamina-oil-turalik-v48","mrn-oil-0103":"pertamina-oil-turalik-43","mrn-oil-0104":"pertamina-meditran-oil-sae-10w","mrn-oil-0105":"pertamina-meditran-oil-sae-30","mrn-oil-0106":"pertamina-turalik-52","mrn-gre-0107":"grease-chassis-force","mrn-gre-0108":"grease-lithium-force","mrn-for-0109":"force-super-duty-sae-40w-cf","mrn-for-0110":"force-turbo-duty-8000-sae-15w-40-cf-4-sh","mrn-for-0111":"force-turbo-10-000-sae-15w-40-api-ci-4","mrn-for-0112":"oil-force-asus-hydraulic-aw-iso-vg-46","mrn-for-0113":"oil-force-asus-hydraulic-aw-iso-vg-68","rop-mor-0201":"pp-rope-monofilament-tali-polypropyline","rop-mor-0202":"heaving-line-tali-buangan","nav-lam-0451":"lampu-navigasi-bay-15d-24v-40w-navigation-lamp","nav-lam-0452":"lampu-navigasi-bulb-p28s-24v-40w-navigation-bulb","nav-lam-0453":"lampu-navigasi-e27-24v-40w-navigation-lamp","nav-lam-0454":"lampu-navigasi-p28s-220v-65w-navigation-lamp","nav-lam-0455":"lampu-navigasi-p28s-24v-40w-navigation-lamp","nav-lam-0456":"lampu-navigasi-p28s-24v-60w-navigation-lamp","nav-com-0101":"gps-navigator-furuno","nav-com-0102":"automatic-identification-system-ais","nav-com-0103":"fish-finder-navigation","tc-lse-0401":"life-jacket-survival","tc-lse-0402":"life-jacket-working","tc-lse-0403":"life-jacket-automatic-inflatable-150n","tc-lse-0404":"pelampung-life-jacket-workvest","tc-lse-0405":"jaket-pelampung-life-jacket-dfy-ii","ff-fbl-0193":"fire-blanket","ff-fbl-0194":"fire-blanket-fiberglass-1mm","ff-ext-0195":"fire-exthinguisher-apar","ff-ext-0196":"fire-extinguisher-co2-7kg-apar","ff-ext-0197":"fire-extinguisher-foam-trolley-50l","ff-fhs-0198":"fire-hose-10-bar-65mm-x-30m","ff-fhs-0199":"fire-hose-box-single","ff-fhs-0200":"fire-hose-canvas-10-bar-50mm-x-20m-hose-coupling-nakajima-50mm","ff-fhs-0201":"fire-hose-canvas-white-10-bar","ppe-emf-0179":"ear-muff-kuning","ppe-emf-0180":"earplug","sft-sos-0101":"smoke-signal-man-over-board-sinyal-asap-mob","sft-sos-0102":"epirb-emergency-position-indicating-radio-beacon","lft-wre-0101":"wire-rope-tali-baja","lft-swv-0745":"swivel-hook","lft-clk-0150":"connecting-link-clk-26-21-2t","lft-chb-0124":"chain-block","tc-welding-0415":"welding-machine-mesin-las","tc-welding-0418":"welding-cable-kabel-las","tc-welding-0416":"cutting-torch","tc-welding-0420":"chipping-hammer-palu-las","tc-welding-0421":"wire-brush-sikat-kawat","tc-welding-0417":"welding-electrode-elektroda-las","tc-welding-0419":"welding-helmet-helm-las","tc-welding-0422":"welding-gloves-sarung-tangan-las","tc-welding-0423":"welding-sleeve-pelindung-lengan","ind-bls-2101":"pot-blasting","ind-pai-2201":"blasting-paint-hose","ind-pai-2202":"steel-grit-abrasive-pasir-sandblasting","tc-valve-85001":"gate-valve-bronze","tc-valve-85002":"sdnr-valve-bronze","tc-valve-85003":"gate-valve-cast-iron","tc-valve-85004":"quick-closing-valve-bronze","tc-valve-85005":"check-valve","tc-valve-85006":"gate-valve-cast-steel","tc-valve-85007":"butterfly-type-lever-handle","tc-valve-85008":"butterfly-type-wafer-gear","tc-valve-85009":"air-vent-head-flame","tc-valve-85010":"sounding-plug-flush","tc-valve-85011":"aluminium-fuel-tank-filler-cap","tc-valve-85012":"rotary-hand-pump","tc-electrical-15001":"pendant-light-ccd6-lampu-gantung","tc-electrical-15002":"pendant-light-ds7-lampu-gantung","tc-electrical-15003":"pendant-light-wb-lampu-gantung","elc-kbl-0396":"kabel-marine-2-x-1-5mm-marine-cable","elc-kbl-0398":"kabel-marine-4-x-1-5mm-marine-cable","spc-wearpack-reflective":"safety-coverall-wearpack-reflective","spc-icom-ic-m36-vhf-radio":"icom-ic-m36-marine-vhf-radio-ht-kapal","spc-nautical-chart":"nautical-chart-peta-laut","spc-ship-logbook":"logbook-buku-harian-kapal-deck-engine","tc-spareparts-0433":"air-filter-donaldson-filter-udara-donaldson","tc-spareparts-0434":"air-filter-jimco-filter-udara-jimco","tc-spareparts-0435":"fuel-filter-donaldson-filter-solar-donaldson","tc-spareparts-0436":"fuel-filter-jimco-filter-solar-jimco","tc-spareparts-0437":"fuel-filter-sakura-filter-solar-sakura","tc-spareparts-0438":"fuel-filter-weichai-filter-solar-weichai","tc-spareparts-0439":"hydraulic-filter-sakura-filter-hidrolik-sakura","tc-spareparts-0440":"oil-filter-donaldson-filter-oli-donaldson","tc-spareparts-0441":"oil-filter-fleetguard-filter-oli-fleetguard","tc-spareparts-0442":"oil-filter-jimco-filter-oli-jimco","tc-spareparts-0443":"oil-filter-sakura-filter-oli-sakura","spc-icom-ic-m25-vhf-radio":"icom-ic-m25-marine-vhf-radio-ht-kapal","spc-icom-ic-m37-vhf-radio":"icom-ic-m37-marine-vhf-radio-ht-kapal","spc-icom-ic-v80-vhf-radio":"icom-ic-v80-vhf-handheld-radio-ht","spc-safety-helmet":"safety-helmet-helm-pelindung-kepala","spc-marine-spotlight":"marine-spotlight-lampu-sorot","spc-osram-lamp":"osram-lamp-lampu-osram","ff-smk-0203":"smoke-detector-kendari","spc-filter-group-air-sakura":"air-filter-sakura-filter-udara-sakura","spc-filter-group-air-sure":"air-filter-sure-filter-udara-sure","spc-filter-group-element-racor":"filter-element-racor-elemen-filter-racor","spc-filter-group-fuel-fleetguard":"fuel-filter-fleetguard-filter-bahan-bakar-fleetguard","spc-filter-group-fuel-kwk":"fuel-filter-kwk-filter-bahan-bakar-kwk","spc-filter-group-fuel-sure":"fuel-filter-sure-filter-bahan-bakar-sure","spc-filter-group-oil-kwk":"oil-filter-kwk-filter-oli-kwk","spc-filter-group-oil-weichai":"oil-filter-weichai-filter-oli-weichai"};
 function getProductSlug(product) { const id = typeof product === 'string' ? product : product && product.id; return PRODUCT_SLUGS[id] || id || ''; }
 function getProductBySlug(slug) { return PRODUCTS.find(p => getProductSlug(p) === slug) || null; }

@@ -429,6 +429,12 @@ window.LANG_ID = {
   'category.marine-vhf-radios': 'Radio VHF Marine & Komunikasi Genggam',
   'category.ship-logbooks': 'Buku Harian & Catatan Kapal',
   'category.safety-coveralls-wearpacks': 'Wearpack & Pakaian Keselamatan',
+  'category.filters-elements': 'Filter & Elemen',
+  'category.air-filters': 'Filter Udara',
+  'category.fuel-filters': 'Filter Bahan Bakar',
+  'category.oil-filters': 'Filter Oli',
+  'category.hydraulic-filters': 'Filter Hidrolik',
+  'category.filter-elements': 'Elemen Filter',
   'loc.directions': 'Lihat Petunjuk Arah di Google Maps',
   'shop.products_found': 'produk ditemukan',
 };
