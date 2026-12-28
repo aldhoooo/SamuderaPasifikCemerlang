@@ -22,7 +22,8 @@ const PRODUCTS = [
     price: 'POA', cat: 'anchor-chains-shackles', tags: ['anchor'],
     badge: '', badgeLabel: '', image: 'assets/images/products/anchor/tc-anchor-0409-jangkar.jpg',
     emoji: "<img src='assets/images/products/anchor/tc-anchor-0409-jangkar.jpg' alt='Anchor - Jangkar Kapal' style='max-width:100%;max-height:100%;object-fit:contain;'>",
-    specs: ['1.920 KG','1.740 KG','1.590 KG','1.440 KG','1.290 KG','1.020 KG','900 KG','780 KG','570 KG','480 KG','420 KG','360 KG','300 KG','150 KG'],
+    specs: ['1.920 KG','1.740 KG','1.590 KG','1.440 KG','1.290 KG','1.020 KG','900 KG','780 KG','570 KG','480 KG','420 KG','360 KG','300 KG','150 KG']
+    variants: ['1.920 KG','1.740 KG','1.590 KG','1.440 KG','1.290 KG','1.020 KG','900 KG','780 KG','570 KG','480 KG','420 KG','360 KG','300 KG','150 KG'],,
   },
   {
     id: 'tc-anchor-0410', name: 'Anchor Swivel - Swivel Jangkar', nameEN: "Anchor Swivel", nameID: "Swivel Jangkar",
