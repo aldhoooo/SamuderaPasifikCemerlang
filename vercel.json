@@ -1,0 +1,3438 @@
+{
+  "redirects": [
+    {
+      "source": "/batam/produk/air-filter-donaldson-88140-spc-filter-001/",
+      "destination": "/batam/produk/air-filter-donaldson-filter-udara-donaldson/",
+      "permanent": true
+    },
+    {
+      "source": "/batam/product.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "spc-filter-001"
+        }
+      ],
+      "destination": "/batam/produk/air-filter-donaldson-filter-udara-donaldson/",
+      "permanent": true
+    },
+    {
+      "source": "/batam/produk/air-filter-donaldson-p82-9332-spc-filter-002/",
+      "destination": "/batam/produk/air-filter-donaldson-filter-udara-donaldson/",
+      "permanent": true
+    },
+    {
+      "source": "/batam/product.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "spc-filter-002"
+        }
+      ],
+      "destination": "/batam/produk/air-filter-donaldson-filter-udara-donaldson/",
+      "permanent": true
+    },
+    {
+      "source": "/batam/produk/air-filter-donaldson-p82-7653-spc-filter-003/",
+      "destination": "/batam/produk/air-filter-donaldson-filter-udara-donaldson/",
+      "permanent": true
+    },
+    {
+      "source": "/batam/product.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "spc-filter-003"
+        }
+      ],
+      "destination": "/batam/produk/air-filter-donaldson-filter-udara-donaldson/",
+      "permanent": true
+    },
+    {
+      "source": "/batam/produk/air-filter-donaldson-p82-8889-spc-filter-004/",
+      "destination": "/batam/produk/air-filter-donaldson-filter-udara-donaldson/",
+      "permanent": true
+    },
+    {
+      "source": "/batam/product.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "spc-filter-004"
+        }
+      ],
+      "destination": "/batam/produk/air-filter-donaldson-filter-udara-donaldson/",
+      "permanent": true
+    },
+    {
+      "source": "/batam/produk/air-filter-donaldson-p82-9333-spc-filter-005/",
+      "destination": "/batam/produk/air-filter-donaldson-filter-udara-donaldson/",
+      "permanent": true
+    },
+    {
+      "source": "/batam/product.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "spc-filter-005"
+        }
+      ],
+      "destination": "/batam/produk/air-filter-donaldson-filter-udara-donaldson/",
+      "permanent": true
+    },
+    {
+      "source": "/batam/produk/air-filter-jimco-jae-88138-spc-filter-006/",
+      "destination": "/batam/produk/air-filter-jimco-filter-udara-jimco/",
+      "permanent": true
+    },
+    {
+      "source": "/batam/product.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "spc-filter-006"
+        }
+      ],
+      "destination": "/batam/produk/air-filter-jimco-filter-udara-jimco/",
+      "permanent": true
+    },
+    {
+      "source": "/batam/produk/air-filter-jimco-jae-88179-spc-filter-007/",
+      "destination": "/batam/produk/air-filter-jimco-filter-udara-jimco/",
+      "permanent": true
+    },
+    {
+      "source": "/batam/product.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "spc-filter-007"
+        }
+      ],
+      "destination": "/batam/produk/air-filter-jimco-filter-udara-jimco/",
+      "permanent": true
+    },
+    {
+      "source": "/batam/produk/air-filter-sakura-a-1505-spc-filter-008/",
+      "destination": "/batam/produk/air-filter-sakura-filter-udara-sakura/",
+      "permanent": true
+    },
+    {
+      "source": "/batam/product.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "spc-filter-008"
+        }
+      ],
+      "destination": "/batam/produk/air-filter-sakura-filter-udara-sakura/",
+      "permanent": true
+    },
+    {
+      "source": "/batam/produk/air-filter-sakura-ah-5501-spc-filter-009/",
+      "destination": "/batam/produk/air-filter-sakura-filter-udara-sakura/",
+      "permanent": true
+    },
+    {
+      "source": "/batam/product.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "spc-filter-009"
+        }
+      ],
+      "destination": "/batam/produk/air-filter-sakura-filter-udara-sakura/",
+      "permanent": true
+    },
+    {
+      "source": "/batam/produk/air-filter-sure-p16-5569-sfh-5569-spc-filter-010/",
+      "destination": "/batam/produk/air-filter-sure-filter-udara-sure/",
+      "permanent": true
+    },
+    {
+      "source": "/batam/product.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "spc-filter-010"
+        }
+      ],
+      "destination": "/batam/produk/air-filter-sure-filter-udara-sure/",
+      "permanent": true
+    },
+    {
+      "source": "/batam/produk/air-filter-donaldson-p18-1099-spc-filter-011/",
+      "destination": "/batam/produk/air-filter-donaldson-filter-udara-donaldson/",
+      "permanent": true
+    },
+    {
+      "source": "/batam/product.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "spc-filter-011"
+        }
+      ],
+      "destination": "/batam/produk/air-filter-donaldson-filter-udara-donaldson/",
+      "permanent": true
+    },
+    {
+      "source": "/batam/produk/air-filter-donaldson-p18-1059-spc-filter-012/",
+      "destination": "/batam/produk/air-filter-donaldson-filter-udara-donaldson/",
+      "permanent": true
+    },
+    {
+      "source": "/batam/product.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "spc-filter-012"
+        }
+      ],
+      "destination": "/batam/produk/air-filter-donaldson-filter-udara-donaldson/",
+      "permanent": true
+    },
+    {
+      "source": "/batam/produk/filter-element-racor-2020-pm-30-mic-spc-filter-013/",
+      "destination": "/batam/produk/filter-element-racor-elemen-filter-racor/",
+      "permanent": true
+    },
+    {
+      "source": "/batam/product.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "spc-filter-013"
+        }
+      ],
+      "destination": "/batam/produk/filter-element-racor-elemen-filter-racor/",
+      "permanent": true
+    },
+    {
+      "source": "/batam/produk/filter-element-racor-2040-pm-30-mic-spc-filter-014/",
+      "destination": "/batam/produk/filter-element-racor-elemen-filter-racor/",
+      "permanent": true
+    },
+    {
+      "source": "/batam/product.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "spc-filter-014"
+        }
+      ],
+      "destination": "/batam/produk/filter-element-racor-elemen-filter-racor/",
+      "permanent": true
+    },
+    {
+      "source": "/batam/produk/fuel-filter-donaldson-j86-20212-spc-filter-015/",
+      "destination": "/batam/produk/fuel-filter-donaldson-filter-solar-donaldson/",
+      "permanent": true
+    },
+    {
+      "source": "/batam/product.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "spc-filter-015"
+        }
+      ],
+      "destination": "/batam/produk/fuel-filter-donaldson-filter-solar-donaldson/",
+      "permanent": true
+    },
+    {
+      "source": "/batam/produk/fuel-filter-donaldson-j86-21105d-spc-filter-016/",
+      "destination": "/batam/produk/fuel-filter-donaldson-filter-solar-donaldson/",
+      "permanent": true
+    },
+    {
+      "source": "/batam/product.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "spc-filter-016"
+        }
+      ],
+      "destination": "/batam/produk/fuel-filter-donaldson-filter-solar-donaldson/",
+      "permanent": true
+    },
+    {
+      "source": "/batam/produk/fuel-filter-donaldson-j86-21202-spc-filter-017/",
+      "destination": "/batam/produk/fuel-filter-donaldson-filter-solar-donaldson/",
+      "permanent": true
+    },
+    {
+      "source": "/batam/product.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "spc-filter-017"
+        }
+      ],
+      "destination": "/batam/produk/fuel-filter-donaldson-filter-solar-donaldson/",
+      "permanent": true
+    },
+    {
+      "source": "/batam/produk/fuel-filter-donaldson-j86-21311-spc-filter-018/",
+      "destination": "/batam/produk/fuel-filter-donaldson-filter-solar-donaldson/",
+      "permanent": true
+    },
+    {
+      "source": "/batam/product.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "spc-filter-018"
+        }
+      ],
+      "destination": "/batam/produk/fuel-filter-donaldson-filter-solar-donaldson/",
+      "permanent": true
+    },
+    {
+      "source": "/batam/produk/fuel-filter-donaldson-p55-0248-spc-filter-019/",
+      "destination": "/batam/produk/fuel-filter-donaldson-filter-solar-donaldson/",
+      "permanent": true
+    },
+    {
+      "source": "/batam/product.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "spc-filter-019"
+        }
+      ],
+      "destination": "/batam/produk/fuel-filter-donaldson-filter-solar-donaldson/",
+      "permanent": true
+    },
+    {
+      "source": "/batam/produk/fuel-filter-donaldson-p55-0587-spc-filter-020/",
+      "destination": "/batam/produk/fuel-filter-donaldson-filter-solar-donaldson/",
+      "permanent": true
+    },
+    {
+      "source": "/batam/product.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "spc-filter-020"
+        }
+      ],
+      "destination": "/batam/produk/fuel-filter-donaldson-filter-solar-donaldson/",
+      "permanent": true
+    },
+    {
+      "source": "/batam/produk/fuel-filter-donaldson-p55-1329-spc-filter-021/",
+      "destination": "/batam/produk/fuel-filter-donaldson-filter-solar-donaldson/",
+      "permanent": true
+    },
+    {
+      "source": "/batam/product.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "spc-filter-021"
+        }
+      ],
+      "destination": "/batam/produk/fuel-filter-donaldson-filter-solar-donaldson/",
+      "permanent": true
+    },
+    {
+      "source": "/batam/produk/fuel-filter-donaldson-p55-2010pm-spc-filter-022/",
+      "destination": "/batam/produk/fuel-filter-donaldson-filter-solar-donaldson/",
+      "permanent": true
+    },
+    {
+      "source": "/batam/product.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "spc-filter-022"
+        }
+      ],
+      "destination": "/batam/produk/fuel-filter-donaldson-filter-solar-donaldson/",
+      "permanent": true
+    },
+    {
+      "source": "/batam/produk/fuel-filter-donaldson-p55-3004-spc-filter-023/",
+      "destination": "/batam/produk/fuel-filter-donaldson-filter-solar-donaldson/",
+      "permanent": true
+    },
+    {
+      "source": "/batam/product.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "spc-filter-023"
+        }
+      ],
+      "destination": "/batam/produk/fuel-filter-donaldson-filter-solar-donaldson/",
+      "permanent": true
+    },
+    {
+      "source": "/batam/produk/fuel-filter-donaldson-p55-5823-spc-filter-024/",
+      "destination": "/batam/produk/fuel-filter-donaldson-filter-solar-donaldson/",
+      "permanent": true
+    },
+    {
+      "source": "/batam/product.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "spc-filter-024"
+        }
+      ],
+      "destination": "/batam/produk/fuel-filter-donaldson-filter-solar-donaldson/",
+      "permanent": true
+    },
+    {
+      "source": "/batam/produk/fuel-filter-donaldson-p55-7440-spc-filter-025/",
+      "destination": "/batam/produk/fuel-filter-donaldson-filter-solar-donaldson/",
+      "permanent": true
+    },
+    {
+      "source": "/batam/product.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "spc-filter-025"
+        }
+      ],
+      "destination": "/batam/produk/fuel-filter-donaldson-filter-solar-donaldson/",
+      "permanent": true
+    },
+    {
+      "source": "/batam/produk/fuel-filter-donaldson-p82-9333-spc-filter-026/",
+      "destination": "/batam/produk/fuel-filter-donaldson-filter-solar-donaldson/",
+      "permanent": true
+    },
+    {
+      "source": "/batam/product.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "spc-filter-026"
+        }
+      ],
+      "destination": "/batam/produk/fuel-filter-donaldson-filter-solar-donaldson/",
+      "permanent": true
+    },
+    {
+      "source": "/batam/produk/fuel-filter-fleetguard-fs19624-spc-filter-027/",
+      "destination": "/batam/produk/fuel-filter-fleetguard-filter-bahan-bakar-fleetguard/",
+      "permanent": true
+    },
+    {
+      "source": "/batam/product.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "spc-filter-027"
+        }
+      ],
+      "destination": "/batam/produk/fuel-filter-fleetguard-filter-bahan-bakar-fleetguard/",
+      "permanent": true
+    },
+    {
+      "source": "/batam/produk/fuel-filter-fleetguard-fs20019-spc-filter-028/",
+      "destination": "/batam/produk/fuel-filter-fleetguard-filter-bahan-bakar-fleetguard/",
+      "permanent": true
+    },
+    {
+      "source": "/batam/product.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "spc-filter-028"
+        }
+      ],
+      "destination": "/batam/produk/fuel-filter-fleetguard-filter-bahan-bakar-fleetguard/",
+      "permanent": true
+    },
+    {
+      "source": "/batam/produk/fuel-filter-fleetguard-me-s00031285-plus-02-spc-filter-029/",
+      "destination": "/batam/produk/fuel-filter-fleetguard-filter-bahan-bakar-fleetguard/",
+      "permanent": true
+    },
+    {
+      "source": "/batam/product.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "spc-filter-029"
+        }
+      ],
+      "destination": "/batam/produk/fuel-filter-fleetguard-filter-bahan-bakar-fleetguard/",
+      "permanent": true
+    },
+    {
+      "source": "/batam/produk/fuel-filter-jimco-jfc-16001-spc-filter-030/",
+      "destination": "/batam/produk/fuel-filter-jimco-filter-solar-jimco/",
+      "permanent": true
+    },
+    {
+      "source": "/batam/product.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "spc-filter-030"
+        }
+      ],
+      "destination": "/batam/produk/fuel-filter-jimco-filter-solar-jimco/",
+      "permanent": true
+    },
+    {
+      "source": "/batam/produk/fuel-filter-jimco-jfc-21000-spc-filter-031/",
+      "destination": "/batam/produk/fuel-filter-jimco-filter-solar-jimco/",
+      "permanent": true
+    },
+    {
+      "source": "/batam/product.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "spc-filter-031"
+        }
+      ],
+      "destination": "/batam/produk/fuel-filter-jimco-filter-solar-jimco/",
+      "permanent": true
+    },
+    {
+      "source": "/batam/produk/fuel-filter-jimco-jfc-88030-spc-filter-032/",
+      "destination": "/batam/produk/fuel-filter-jimco-filter-solar-jimco/",
+      "permanent": true
+    },
+    {
+      "source": "/batam/product.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "spc-filter-032"
+        }
+      ],
+      "destination": "/batam/produk/fuel-filter-jimco-filter-solar-jimco/",
+      "permanent": true
+    },
+    {
+      "source": "/batam/produk/fuel-filter-jimco-jfc-88036-spc-filter-033/",
+      "destination": "/batam/produk/fuel-filter-jimco-filter-solar-jimco/",
+      "permanent": true
+    },
+    {
+      "source": "/batam/product.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "spc-filter-033"
+        }
+      ],
+      "destination": "/batam/produk/fuel-filter-jimco-filter-solar-jimco/",
+      "permanent": true
+    },
+    {
+      "source": "/batam/produk/fuel-filter-kwk-cx-0710b4-spc-filter-034/",
+      "destination": "/batam/produk/fuel-filter-kwk-filter-bahan-bakar-kwk/",
+      "permanent": true
+    },
+    {
+      "source": "/batam/product.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "spc-filter-034"
+        }
+      ],
+      "destination": "/batam/produk/fuel-filter-kwk-filter-bahan-bakar-kwk/",
+      "permanent": true
+    },
+    {
+      "source": "/batam/produk/fuel-filter-sakura-f-1004-spc-filter-035/",
+      "destination": "/batam/produk/fuel-filter-sakura-filter-solar-sakura/",
+      "permanent": true
+    },
+    {
+      "source": "/batam/product.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "spc-filter-035"
+        }
+      ],
+      "destination": "/batam/produk/fuel-filter-sakura-filter-solar-sakura/",
+      "permanent": true
+    },
+    {
+      "source": "/batam/produk/fuel-filter-sakura-f-1004-spc-filter-036/",
+      "destination": "/batam/produk/fuel-filter-sakura-filter-solar-sakura/",
+      "permanent": true
+    },
+    {
+      "source": "/batam/product.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "spc-filter-036"
+        }
+      ],
+      "destination": "/batam/produk/fuel-filter-sakura-filter-solar-sakura/",
+      "permanent": true
+    },
+    {
+      "source": "/batam/produk/fuel-filter-sakura-f-5701-spc-filter-037/",
+      "destination": "/batam/produk/fuel-filter-sakura-filter-solar-sakura/",
+      "permanent": true
+    },
+    {
+      "source": "/batam/product.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "spc-filter-037"
+        }
+      ],
+      "destination": "/batam/produk/fuel-filter-sakura-filter-solar-sakura/",
+      "permanent": true
+    },
+    {
+      "source": "/batam/produk/fuel-filter-sakura-fc-1004-spc-filter-038/",
+      "destination": "/batam/produk/fuel-filter-sakura-filter-solar-sakura/",
+      "permanent": true
+    },
+    {
+      "source": "/batam/product.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "spc-filter-038"
+        }
+      ],
+      "destination": "/batam/produk/fuel-filter-sakura-filter-solar-sakura/",
+      "permanent": true
+    },
+    {
+      "source": "/batam/produk/fuel-filter-sakura-fc-1022-spc-filter-039/",
+      "destination": "/batam/produk/fuel-filter-sakura-filter-solar-sakura/",
+      "permanent": true
+    },
+    {
+      "source": "/batam/product.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "spc-filter-039"
+        }
+      ],
+      "destination": "/batam/produk/fuel-filter-sakura-filter-solar-sakura/",
+      "permanent": true
+    },
+    {
+      "source": "/batam/produk/fuel-filter-sakura-fc-29080-spc-filter-040/",
+      "destination": "/batam/produk/fuel-filter-sakura-filter-solar-sakura/",
+      "permanent": true
+    },
+    {
+      "source": "/batam/product.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "spc-filter-040"
+        }
+      ],
+      "destination": "/batam/produk/fuel-filter-sakura-filter-solar-sakura/",
+      "permanent": true
+    },
+    {
+      "source": "/batam/produk/fuel-filter-sakura-fc-5716-spc-filter-041/",
+      "destination": "/batam/produk/fuel-filter-sakura-filter-solar-sakura/",
+      "permanent": true
+    },
+    {
+      "source": "/batam/product.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "spc-filter-041"
+        }
+      ],
+      "destination": "/batam/produk/fuel-filter-sakura-filter-solar-sakura/",
+      "permanent": true
+    },
+    {
+      "source": "/batam/produk/fuel-filter-sakura-fc6203-spc-filter-042/",
+      "destination": "/batam/produk/fuel-filter-sakura-filter-solar-sakura/",
+      "permanent": true
+    },
+    {
+      "source": "/batam/product.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "spc-filter-042"
+        }
+      ],
+      "destination": "/batam/produk/fuel-filter-sakura-filter-solar-sakura/",
+      "permanent": true
+    },
+    {
+      "source": "/batam/produk/fuel-filter-sure-sfr1212fw-spc-filter-043/",
+      "destination": "/batam/produk/fuel-filter-sure-filter-bahan-bakar-sure/",
+      "permanent": true
+    },
+    {
+      "source": "/batam/product.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "spc-filter-043"
+        }
+      ],
+      "destination": "/batam/produk/fuel-filter-sure-filter-bahan-bakar-sure/",
+      "permanent": true
+    },
+    {
+      "source": "/batam/produk/fuel-filter-weichai-1000422384-1000816697-spc-filter-044/",
+      "destination": "/batam/produk/fuel-filter-weichai-filter-solar-weichai/",
+      "permanent": true
+    },
+    {
+      "source": "/batam/product.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "spc-filter-044"
+        }
+      ],
+      "destination": "/batam/produk/fuel-filter-weichai-filter-solar-weichai/",
+      "permanent": true
+    },
+    {
+      "source": "/batam/produk/fuel-filter-weichai-1000422384-612600080934-spc-filter-045/",
+      "destination": "/batam/produk/fuel-filter-weichai-filter-solar-weichai/",
+      "permanent": true
+    },
+    {
+      "source": "/batam/product.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "spc-filter-045"
+        }
+      ],
+      "destination": "/batam/produk/fuel-filter-weichai-filter-solar-weichai/",
+      "permanent": true
+    },
+    {
+      "source": "/batam/produk/fuel-filter-weichai-1000622860-spc-filter-046/",
+      "destination": "/batam/produk/fuel-filter-weichai-filter-solar-weichai/",
+      "permanent": true
+    },
+    {
+      "source": "/batam/product.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "spc-filter-046"
+        }
+      ],
+      "destination": "/batam/produk/fuel-filter-weichai-filter-solar-weichai/",
+      "permanent": true
+    },
+    {
+      "source": "/batam/produk/fuel-filter-weichai-1000700908-spc-filter-047/",
+      "destination": "/batam/produk/fuel-filter-weichai-filter-solar-weichai/",
+      "permanent": true
+    },
+    {
+      "source": "/batam/product.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "spc-filter-047"
+        }
+      ],
+      "destination": "/batam/produk/fuel-filter-weichai-filter-solar-weichai/",
+      "permanent": true
+    },
+    {
+      "source": "/batam/produk/fuel-filter-weichai-1000700909-spc-filter-048/",
+      "destination": "/batam/produk/fuel-filter-weichai-filter-solar-weichai/",
+      "permanent": true
+    },
+    {
+      "source": "/batam/product.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "spc-filter-048"
+        }
+      ],
+      "destination": "/batam/produk/fuel-filter-weichai-filter-solar-weichai/",
+      "permanent": true
+    },
+    {
+      "source": "/batam/produk/fuel-filter-weichai-1001959132-620hp-spc-filter-049/",
+      "destination": "/batam/produk/fuel-filter-weichai-filter-solar-weichai/",
+      "permanent": true
+    },
+    {
+      "source": "/batam/product.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "spc-filter-049"
+        }
+      ],
+      "destination": "/batam/produk/fuel-filter-weichai-filter-solar-weichai/",
+      "permanent": true
+    },
+    {
+      "source": "/batam/produk/fuel-filter-weichai-1002826713-spc-filter-050/",
+      "destination": "/batam/produk/fuel-filter-weichai-filter-solar-weichai/",
+      "permanent": true
+    },
+    {
+      "source": "/batam/product.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "spc-filter-050"
+        }
+      ],
+      "destination": "/batam/produk/fuel-filter-weichai-filter-solar-weichai/",
+      "permanent": true
+    },
+    {
+      "source": "/batam/produk/fuel-filter-weichai-13020488-spc-filter-051/",
+      "destination": "/batam/produk/fuel-filter-weichai-filter-solar-weichai/",
+      "permanent": true
+    },
+    {
+      "source": "/batam/product.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "spc-filter-051"
+        }
+      ],
+      "destination": "/batam/produk/fuel-filter-weichai-filter-solar-weichai/",
+      "permanent": true
+    },
+    {
+      "source": "/batam/produk/fuel-filter-weichai-13022658-spc-filter-052/",
+      "destination": "/batam/produk/fuel-filter-weichai-filter-solar-weichai/",
+      "permanent": true
+    },
+    {
+      "source": "/batam/product.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "spc-filter-052"
+        }
+      ],
+      "destination": "/batam/produk/fuel-filter-weichai-filter-solar-weichai/",
+      "permanent": true
+    },
+    {
+      "source": "/batam/produk/fuel-filter-weichai-612600080934-spc-filter-053/",
+      "destination": "/batam/produk/fuel-filter-weichai-filter-solar-weichai/",
+      "permanent": true
+    },
+    {
+      "source": "/batam/product.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "spc-filter-053"
+        }
+      ],
+      "destination": "/batam/produk/fuel-filter-weichai-filter-solar-weichai/",
+      "permanent": true
+    },
+    {
+      "source": "/batam/produk/fuel-filter-donaldson-p55-4620-spc-filter-054/",
+      "destination": "/batam/produk/fuel-filter-donaldson-filter-solar-donaldson/",
+      "permanent": true
+    },
+    {
+      "source": "/batam/product.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "spc-filter-054"
+        }
+      ],
+      "destination": "/batam/produk/fuel-filter-donaldson-filter-solar-donaldson/",
+      "permanent": true
+    },
+    {
+      "source": "/batam/produk/fuel-filter-sakura-fc-6024-spc-filter-055/",
+      "destination": "/batam/produk/fuel-filter-sakura-filter-solar-sakura/",
+      "permanent": true
+    },
+    {
+      "source": "/batam/product.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "spc-filter-055"
+        }
+      ],
+      "destination": "/batam/produk/fuel-filter-sakura-filter-solar-sakura/",
+      "permanent": true
+    },
+    {
+      "source": "/batam/produk/hydraulic-filter-sakura-hc-5801-spc-filter-056/",
+      "destination": "/batam/produk/hydraulic-filter-sakura-filter-hidrolik-sakura/",
+      "permanent": true
+    },
+    {
+      "source": "/batam/product.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "spc-filter-056"
+        }
+      ],
+      "destination": "/batam/produk/hydraulic-filter-sakura-filter-hidrolik-sakura/",
+      "permanent": true
+    },
+    {
+      "source": "/batam/produk/oil-filter-sakura-c-1003-spc-filter-057/",
+      "destination": "/batam/produk/oil-filter-sakura-filter-oli-sakura/",
+      "permanent": true
+    },
+    {
+      "source": "/batam/product.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "spc-filter-057"
+        }
+      ],
+      "destination": "/batam/produk/oil-filter-sakura-filter-oli-sakura/",
+      "permanent": true
+    },
+    {
+      "source": "/batam/produk/oil-filter-sakura-c-1005-spc-filter-058/",
+      "destination": "/batam/produk/oil-filter-sakura-filter-oli-sakura/",
+      "permanent": true
+    },
+    {
+      "source": "/batam/product.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "spc-filter-058"
+        }
+      ],
+      "destination": "/batam/produk/oil-filter-sakura-filter-oli-sakura/",
+      "permanent": true
+    },
+    {
+      "source": "/batam/produk/oil-filter-sakura-c-6204-spc-filter-059/",
+      "destination": "/batam/produk/oil-filter-sakura-filter-oli-sakura/",
+      "permanent": true
+    },
+    {
+      "source": "/batam/product.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "spc-filter-059"
+        }
+      ],
+      "destination": "/batam/produk/oil-filter-sakura-filter-oli-sakura/",
+      "permanent": true
+    },
+    {
+      "source": "/batam/produk/oil-filter-weichai-1000736513-spc-filter-060/",
+      "destination": "/batam/produk/oil-filter-weichai-filter-oli-weichai/",
+      "permanent": true
+    },
+    {
+      "source": "/batam/product.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "spc-filter-060"
+        }
+      ],
+      "destination": "/batam/produk/oil-filter-weichai-filter-oli-weichai/",
+      "permanent": true
+    },
+    {
+      "source": "/batam/produk/oil-filter-weichai-1000736512-w4-6-deutz-226b-spc-filter-061/",
+      "destination": "/batam/produk/oil-filter-weichai-filter-oli-weichai/",
+      "permanent": true
+    },
+    {
+      "source": "/batam/product.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "spc-filter-061"
+        }
+      ],
+      "destination": "/batam/produk/oil-filter-weichai-filter-oli-weichai/",
+      "permanent": true
+    },
+    {
+      "source": "/batam/produk/oil-filter-weichai-wp2-3-2-1-1000697807-1001807030a-spc-filter-062/",
+      "destination": "/batam/produk/oil-filter-weichai-filter-oli-weichai/",
+      "permanent": true
+    },
+    {
+      "source": "/batam/product.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "spc-filter-062"
+        }
+      ],
+      "destination": "/batam/produk/oil-filter-weichai-filter-oli-weichai/",
+      "permanent": true
+    },
+    {
+      "source": "/batam/produk/oil-filter-donaldson-j86-10240-spc-filter-063/",
+      "destination": "/batam/produk/oil-filter-donaldson-filter-oli-donaldson/",
+      "permanent": true
+    },
+    {
+      "source": "/batam/product.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "spc-filter-063"
+        }
+      ],
+      "destination": "/batam/produk/oil-filter-donaldson-filter-oli-donaldson/",
+      "permanent": true
+    },
+    {
+      "source": "/batam/produk/oil-filter-donaldson-j86-10460-spc-filter-064/",
+      "destination": "/batam/produk/oil-filter-donaldson-filter-oli-donaldson/",
+      "permanent": true
+    },
+    {
+      "source": "/batam/product.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "spc-filter-064"
+        }
+      ],
+      "destination": "/batam/produk/oil-filter-donaldson-filter-oli-donaldson/",
+      "permanent": true
+    },
+    {
+      "source": "/batam/produk/oil-filter-donaldson-j86-10611-spc-filter-065/",
+      "destination": "/batam/produk/oil-filter-donaldson-filter-oli-donaldson/",
+      "permanent": true
+    },
+    {
+      "source": "/batam/product.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "spc-filter-065"
+        }
+      ],
+      "destination": "/batam/produk/oil-filter-donaldson-filter-oli-donaldson/",
+      "permanent": true
+    },
+    {
+      "source": "/batam/produk/oil-filter-donaldson-p55-0162-spc-filter-066/",
+      "destination": "/batam/produk/oil-filter-donaldson-filter-oli-donaldson/",
+      "permanent": true
+    },
+    {
+      "source": "/batam/product.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "spc-filter-066"
+        }
+      ],
+      "destination": "/batam/produk/oil-filter-donaldson-filter-oli-donaldson/",
+      "permanent": true
+    },
+    {
+      "source": "/batam/produk/oil-filter-donaldson-p55-1348-spc-filter-067/",
+      "destination": "/batam/produk/oil-filter-donaldson-filter-oli-donaldson/",
+      "permanent": true
+    },
+    {
+      "source": "/batam/product.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "spc-filter-067"
+        }
+      ],
+      "destination": "/batam/produk/oil-filter-donaldson-filter-oli-donaldson/",
+      "permanent": true
+    },
+    {
+      "source": "/batam/produk/oil-filter-donaldson-p55-3639-spc-filter-068/",
+      "destination": "/batam/produk/oil-filter-donaldson-filter-oli-donaldson/",
+      "permanent": true
+    },
+    {
+      "source": "/batam/product.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "spc-filter-068"
+        }
+      ],
+      "destination": "/batam/produk/oil-filter-donaldson-filter-oli-donaldson/",
+      "permanent": true
+    },
+    {
+      "source": "/batam/produk/oil-filter-donaldson-p55-3771-spc-filter-069/",
+      "destination": "/batam/produk/oil-filter-donaldson-filter-oli-donaldson/",
+      "permanent": true
+    },
+    {
+      "source": "/batam/product.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "spc-filter-069"
+        }
+      ],
+      "destination": "/batam/produk/oil-filter-donaldson-filter-oli-donaldson/",
+      "permanent": true
+    },
+    {
+      "source": "/batam/produk/oil-filter-donaldson-p55-4004-spc-filter-070/",
+      "destination": "/batam/produk/oil-filter-donaldson-filter-oli-donaldson/",
+      "permanent": true
+    },
+    {
+      "source": "/batam/product.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "spc-filter-070"
+        }
+      ],
+      "destination": "/batam/produk/oil-filter-donaldson-filter-oli-donaldson/",
+      "permanent": true
+    },
+    {
+      "source": "/batam/produk/oil-filter-donaldson-p55-4005-spc-filter-071/",
+      "destination": "/batam/produk/oil-filter-donaldson-filter-oli-donaldson/",
+      "permanent": true
+    },
+    {
+      "source": "/batam/product.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "spc-filter-071"
+        }
+      ],
+      "destination": "/batam/produk/oil-filter-donaldson-filter-oli-donaldson/",
+      "permanent": true
+    },
+    {
+      "source": "/batam/produk/oil-filter-donaldson-p55-4403-spc-filter-072/",
+      "destination": "/batam/produk/oil-filter-donaldson-filter-oli-donaldson/",
+      "permanent": true
+    },
+    {
+      "source": "/batam/product.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "spc-filter-072"
+        }
+      ],
+      "destination": "/batam/produk/oil-filter-donaldson-filter-oli-donaldson/",
+      "permanent": true
+    },
+    {
+      "source": "/batam/produk/oil-filter-donaldson-p55-5680-spc-filter-073/",
+      "destination": "/batam/produk/oil-filter-donaldson-filter-oli-donaldson/",
+      "permanent": true
+    },
+    {
+      "source": "/batam/product.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "spc-filter-073"
+        }
+      ],
+      "destination": "/batam/produk/oil-filter-donaldson-filter-oli-donaldson/",
+      "permanent": true
+    },
+    {
+      "source": "/batam/produk/oil-filter-donaldson-p55-6007-spc-filter-074/",
+      "destination": "/batam/produk/oil-filter-donaldson-filter-oli-donaldson/",
+      "permanent": true
+    },
+    {
+      "source": "/batam/product.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "spc-filter-074"
+        }
+      ],
+      "destination": "/batam/produk/oil-filter-donaldson-filter-oli-donaldson/",
+      "permanent": true
+    },
+    {
+      "source": "/batam/produk/oil-filter-donaldson-p55-8616-spc-filter-075/",
+      "destination": "/batam/produk/oil-filter-donaldson-filter-oli-donaldson/",
+      "permanent": true
+    },
+    {
+      "source": "/batam/product.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "spc-filter-075"
+        }
+      ],
+      "destination": "/batam/produk/oil-filter-donaldson-filter-oli-donaldson/",
+      "permanent": true
+    },
+    {
+      "source": "/batam/produk/oil-filter-donaldson-p82-7653-spc-filter-076/",
+      "destination": "/batam/produk/oil-filter-donaldson-filter-oli-donaldson/",
+      "permanent": true
+    },
+    {
+      "source": "/batam/product.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "spc-filter-076"
+        }
+      ],
+      "destination": "/batam/produk/oil-filter-donaldson-filter-oli-donaldson/",
+      "permanent": true
+    },
+    {
+      "source": "/batam/produk/oil-filter-fleetguard-lf670-spc-filter-077/",
+      "destination": "/batam/produk/oil-filter-fleetguard-filter-oli-fleetguard/",
+      "permanent": true
+    },
+    {
+      "source": "/batam/product.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "spc-filter-077"
+        }
+      ],
+      "destination": "/batam/produk/oil-filter-fleetguard-filter-oli-fleetguard/",
+      "permanent": true
+    },
+    {
+      "source": "/batam/produk/oil-filter-fleetguard-lf777-spc-filter-078/",
+      "destination": "/batam/produk/oil-filter-fleetguard-filter-oli-fleetguard/",
+      "permanent": true
+    },
+    {
+      "source": "/batam/product.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "spc-filter-078"
+        }
+      ],
+      "destination": "/batam/produk/oil-filter-fleetguard-filter-oli-fleetguard/",
+      "permanent": true
+    },
+    {
+      "source": "/batam/produk/oil-filter-jimco-joc-11001-spc-filter-079/",
+      "destination": "/batam/produk/oil-filter-jimco-filter-oli-jimco/",
+      "permanent": true
+    },
+    {
+      "source": "/batam/product.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "spc-filter-079"
+        }
+      ],
+      "destination": "/batam/produk/oil-filter-jimco-filter-oli-jimco/",
+      "permanent": true
+    },
+    {
+      "source": "/batam/produk/oil-filter-jimco-joc-13000-spc-filter-080/",
+      "destination": "/batam/produk/oil-filter-jimco-filter-oli-jimco/",
+      "permanent": true
+    },
+    {
+      "source": "/batam/product.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "spc-filter-080"
+        }
+      ],
+      "destination": "/batam/produk/oil-filter-jimco-filter-oli-jimco/",
+      "permanent": true
+    },
+    {
+      "source": "/batam/produk/oil-filter-jimco-joc-16008-spc-filter-081/",
+      "destination": "/batam/produk/oil-filter-jimco-filter-oli-jimco/",
+      "permanent": true
+    },
+    {
+      "source": "/batam/product.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "spc-filter-081"
+        }
+      ],
+      "destination": "/batam/produk/oil-filter-jimco-filter-oli-jimco/",
+      "permanent": true
+    },
+    {
+      "source": "/batam/produk/oil-filter-jimco-joc-88018-spc-filter-082/",
+      "destination": "/batam/produk/oil-filter-jimco-filter-oli-jimco/",
+      "permanent": true
+    },
+    {
+      "source": "/batam/product.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "spc-filter-082"
+        }
+      ],
+      "destination": "/batam/produk/oil-filter-jimco-filter-oli-jimco/",
+      "permanent": true
+    },
+    {
+      "source": "/batam/produk/oil-filter-jimco-joe-88004-1-spc-filter-083/",
+      "destination": "/batam/produk/oil-filter-jimco-filter-oli-jimco/",
+      "permanent": true
+    },
+    {
+      "source": "/batam/product.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "spc-filter-083"
+        }
+      ],
+      "destination": "/batam/produk/oil-filter-jimco-filter-oli-jimco/",
+      "permanent": true
+    },
+    {
+      "source": "/batam/produk/oil-filter-kwk-jx1008l-spc-filter-084/",
+      "destination": "/batam/produk/oil-filter-kwk-filter-oli-kwk/",
+      "permanent": true
+    },
+    {
+      "source": "/batam/product.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "spc-filter-084"
+        }
+      ],
+      "destination": "/batam/produk/oil-filter-kwk-filter-oli-kwk/",
+      "permanent": true
+    },
+    {
+      "source": "/batam/produk/oil-filter-sakura-c-1002-spc-filter-085/",
+      "destination": "/batam/produk/oil-filter-sakura-filter-oli-sakura/",
+      "permanent": true
+    },
+    {
+      "source": "/batam/product.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "spc-filter-085"
+        }
+      ],
+      "destination": "/batam/produk/oil-filter-sakura-filter-oli-sakura/",
+      "permanent": true
+    },
+    {
+      "source": "/batam/produk/oil-filter-sakura-c-1004-spc-filter-086/",
+      "destination": "/batam/produk/oil-filter-sakura-filter-oli-sakura/",
+      "permanent": true
+    },
+    {
+      "source": "/batam/product.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "spc-filter-086"
+        }
+      ],
+      "destination": "/batam/produk/oil-filter-sakura-filter-oli-sakura/",
+      "permanent": true
+    },
+    {
+      "source": "/batam/produk/oil-filter-sakura-c-1006-spc-filter-087/",
+      "destination": "/batam/produk/oil-filter-sakura-filter-oli-sakura/",
+      "permanent": true
+    },
+    {
+      "source": "/batam/product.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "spc-filter-087"
+        }
+      ],
+      "destination": "/batam/produk/oil-filter-sakura-filter-oli-sakura/",
+      "permanent": true
+    },
+    {
+      "source": "/batam/produk/oil-filter-sakura-c-1007-spc-filter-088/",
+      "destination": "/batam/produk/oil-filter-sakura-filter-oli-sakura/",
+      "permanent": true
+    },
+    {
+      "source": "/batam/product.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "spc-filter-088"
+        }
+      ],
+      "destination": "/batam/produk/oil-filter-sakura-filter-oli-sakura/",
+      "permanent": true
+    },
+    {
+      "source": "/batam/produk/oil-filter-sakura-c-1011-spc-filter-089/",
+      "destination": "/batam/produk/oil-filter-sakura-filter-oli-sakura/",
+      "permanent": true
+    },
+    {
+      "source": "/batam/product.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "spc-filter-089"
+        }
+      ],
+      "destination": "/batam/produk/oil-filter-sakura-filter-oli-sakura/",
+      "permanent": true
+    },
+    {
+      "source": "/batam/produk/oil-filter-sakura-c-1012-spc-filter-090/",
+      "destination": "/batam/produk/oil-filter-sakura-filter-oli-sakura/",
+      "permanent": true
+    },
+    {
+      "source": "/batam/product.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "spc-filter-090"
+        }
+      ],
+      "destination": "/batam/produk/oil-filter-sakura-filter-oli-sakura/",
+      "permanent": true
+    },
+    {
+      "source": "/batam/produk/oil-filter-sakura-c-1208-spc-filter-091/",
+      "destination": "/batam/produk/oil-filter-sakura-filter-oli-sakura/",
+      "permanent": true
+    },
+    {
+      "source": "/batam/product.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "spc-filter-091"
+        }
+      ],
+      "destination": "/batam/produk/oil-filter-sakura-filter-oli-sakura/",
+      "permanent": true
+    },
+    {
+      "source": "/batam/produk/oil-filter-sakura-c-5704-spc-filter-092/",
+      "destination": "/batam/produk/oil-filter-sakura-filter-oli-sakura/",
+      "permanent": true
+    },
+    {
+      "source": "/batam/product.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "spc-filter-092"
+        }
+      ],
+      "destination": "/batam/produk/oil-filter-sakura-filter-oli-sakura/",
+      "permanent": true
+    },
+    {
+      "source": "/batam/produk/oil-filter-sakura-c-6601-spc-filter-093/",
+      "destination": "/batam/produk/oil-filter-sakura-filter-oli-sakura/",
+      "permanent": true
+    },
+    {
+      "source": "/batam/product.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "spc-filter-093"
+        }
+      ],
+      "destination": "/batam/produk/oil-filter-sakura-filter-oli-sakura/",
+      "permanent": true
+    },
+    {
+      "source": "/batam/produk/oil-filter-sakura-c1305-spc-filter-094/",
+      "destination": "/batam/produk/oil-filter-sakura-filter-oli-sakura/",
+      "permanent": true
+    },
+    {
+      "source": "/batam/product.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "spc-filter-094"
+        }
+      ],
+      "destination": "/batam/produk/oil-filter-sakura-filter-oli-sakura/",
+      "permanent": true
+    },
+    {
+      "source": "/batam/produk/oil-filter-sakura-o-1006-spc-filter-095/",
+      "destination": "/batam/produk/oil-filter-sakura-filter-oli-sakura/",
+      "permanent": true
+    },
+    {
+      "source": "/batam/product.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "spc-filter-095"
+        }
+      ],
+      "destination": "/batam/produk/oil-filter-sakura-filter-oli-sakura/",
+      "permanent": true
+    },
+    {
+      "source": "/batam/produk/oil-filter-weichai-1001807030a-spc-filter-096/",
+      "destination": "/batam/produk/oil-filter-weichai-filter-oli-weichai/",
+      "permanent": true
+    },
+    {
+      "source": "/batam/product.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "spc-filter-096"
+        }
+      ],
+      "destination": "/batam/produk/oil-filter-weichai-filter-oli-weichai/",
+      "permanent": true
+    },
+    {
+      "source": "/batam/produk/oil-filter-donaldson-p55-0520-spc-filter-097/",
+      "destination": "/batam/produk/oil-filter-donaldson-filter-oli-donaldson/",
+      "permanent": true
+    },
+    {
+      "source": "/batam/product.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "spc-filter-097"
+        }
+      ],
+      "destination": "/batam/produk/oil-filter-donaldson-filter-oli-donaldson/",
+      "permanent": true
+    },
+    {
+      "source": "/batam/produk/oil-filter-sakura-0-1304-spc-filter-098/",
+      "destination": "/batam/produk/oil-filter-sakura-filter-oli-sakura/",
+      "permanent": true
+    },
+    {
+      "source": "/batam/product.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "spc-filter-098"
+        }
+      ],
+      "destination": "/batam/produk/oil-filter-sakura-filter-oli-sakura/",
+      "permanent": true
+    },
+    {
+      "source": "/batam/produk/oil-filter-weichai-1001807030-spc-filter-099/",
+      "destination": "/batam/produk/oil-filter-weichai-filter-oli-weichai/",
+      "permanent": true
+    },
+    {
+      "source": "/batam/product.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "spc-filter-099"
+        }
+      ],
+      "destination": "/batam/produk/oil-filter-weichai-filter-oli-weichai/",
+      "permanent": true
+    },
+    {
+      "source": "/batam/produk/oil-filter-sakura-c-10610-spc-filter-100/",
+      "destination": "/batam/produk/oil-filter-sakura-filter-oli-sakura/",
+      "permanent": true
+    },
+    {
+      "source": "/batam/product.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "spc-filter-100"
+        }
+      ],
+      "destination": "/batam/produk/oil-filter-sakura-filter-oli-sakura/",
+      "permanent": true
+    },
+    {
+      "source": "/batam/produk/fuel-filter-donaldson-p50-5961-f03-2242-spc-filter-101/",
+      "destination": "/batam/produk/fuel-filter-donaldson-filter-solar-donaldson/",
+      "permanent": true
+    },
+    {
+      "source": "/batam/product.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "spc-filter-101"
+        }
+      ],
+      "destination": "/batam/produk/fuel-filter-donaldson-filter-solar-donaldson/",
+      "permanent": true
+    },
+    {
+      "source": "/kendari/produk/air-filter-donaldson-88140-spc-filter-001/",
+      "destination": "/kendari/produk/air-filter-donaldson-filter-udara-donaldson/",
+      "permanent": true
+    },
+    {
+      "source": "/kendari/product.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "spc-filter-001"
+        }
+      ],
+      "destination": "/kendari/produk/air-filter-donaldson-filter-udara-donaldson/",
+      "permanent": true
+    },
+    {
+      "source": "/kendari/produk/air-filter-donaldson-p82-9332-spc-filter-002/",
+      "destination": "/kendari/produk/air-filter-donaldson-filter-udara-donaldson/",
+      "permanent": true
+    },
+    {
+      "source": "/kendari/product.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "spc-filter-002"
+        }
+      ],
+      "destination": "/kendari/produk/air-filter-donaldson-filter-udara-donaldson/",
+      "permanent": true
+    },
+    {
+      "source": "/kendari/produk/air-filter-donaldson-p82-7653-spc-filter-003/",
+      "destination": "/kendari/produk/air-filter-donaldson-filter-udara-donaldson/",
+      "permanent": true
+    },
+    {
+      "source": "/kendari/product.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "spc-filter-003"
+        }
+      ],
+      "destination": "/kendari/produk/air-filter-donaldson-filter-udara-donaldson/",
+      "permanent": true
+    },
+    {
+      "source": "/kendari/produk/air-filter-donaldson-p82-8889-spc-filter-004/",
+      "destination": "/kendari/produk/air-filter-donaldson-filter-udara-donaldson/",
+      "permanent": true
+    },
+    {
+      "source": "/kendari/product.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "spc-filter-004"
+        }
+      ],
+      "destination": "/kendari/produk/air-filter-donaldson-filter-udara-donaldson/",
+      "permanent": true
+    },
+    {
+      "source": "/kendari/produk/air-filter-donaldson-p82-9333-spc-filter-005/",
+      "destination": "/kendari/produk/air-filter-donaldson-filter-udara-donaldson/",
+      "permanent": true
+    },
+    {
+      "source": "/kendari/product.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "spc-filter-005"
+        }
+      ],
+      "destination": "/kendari/produk/air-filter-donaldson-filter-udara-donaldson/",
+      "permanent": true
+    },
+    {
+      "source": "/kendari/produk/air-filter-jimco-jae-88138-spc-filter-006/",
+      "destination": "/kendari/produk/air-filter-jimco-filter-udara-jimco/",
+      "permanent": true
+    },
+    {
+      "source": "/kendari/product.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "spc-filter-006"
+        }
+      ],
+      "destination": "/kendari/produk/air-filter-jimco-filter-udara-jimco/",
+      "permanent": true
+    },
+    {
+      "source": "/kendari/produk/air-filter-jimco-jae-88179-spc-filter-007/",
+      "destination": "/kendari/produk/air-filter-jimco-filter-udara-jimco/",
+      "permanent": true
+    },
+    {
+      "source": "/kendari/product.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "spc-filter-007"
+        }
+      ],
+      "destination": "/kendari/produk/air-filter-jimco-filter-udara-jimco/",
+      "permanent": true
+    },
+    {
+      "source": "/kendari/produk/air-filter-sakura-a-1505-spc-filter-008/",
+      "destination": "/kendari/produk/air-filter-sakura-filter-udara-sakura/",
+      "permanent": true
+    },
+    {
+      "source": "/kendari/product.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "spc-filter-008"
+        }
+      ],
+      "destination": "/kendari/produk/air-filter-sakura-filter-udara-sakura/",
+      "permanent": true
+    },
+    {
+      "source": "/kendari/produk/air-filter-sakura-ah-5501-spc-filter-009/",
+      "destination": "/kendari/produk/air-filter-sakura-filter-udara-sakura/",
+      "permanent": true
+    },
+    {
+      "source": "/kendari/product.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "spc-filter-009"
+        }
+      ],
+      "destination": "/kendari/produk/air-filter-sakura-filter-udara-sakura/",
+      "permanent": true
+    },
+    {
+      "source": "/kendari/produk/air-filter-sure-p16-5569-sfh-5569-spc-filter-010/",
+      "destination": "/kendari/produk/air-filter-sure-filter-udara-sure/",
+      "permanent": true
+    },
+    {
+      "source": "/kendari/product.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "spc-filter-010"
+        }
+      ],
+      "destination": "/kendari/produk/air-filter-sure-filter-udara-sure/",
+      "permanent": true
+    },
+    {
+      "source": "/kendari/produk/air-filter-donaldson-p18-1099-spc-filter-011/",
+      "destination": "/kendari/produk/air-filter-donaldson-filter-udara-donaldson/",
+      "permanent": true
+    },
+    {
+      "source": "/kendari/product.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "spc-filter-011"
+        }
+      ],
+      "destination": "/kendari/produk/air-filter-donaldson-filter-udara-donaldson/",
+      "permanent": true
+    },
+    {
+      "source": "/kendari/produk/air-filter-donaldson-p18-1059-spc-filter-012/",
+      "destination": "/kendari/produk/air-filter-donaldson-filter-udara-donaldson/",
+      "permanent": true
+    },
+    {
+      "source": "/kendari/product.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "spc-filter-012"
+        }
+      ],
+      "destination": "/kendari/produk/air-filter-donaldson-filter-udara-donaldson/",
+      "permanent": true
+    },
+    {
+      "source": "/kendari/produk/filter-element-racor-2020-pm-30-mic-spc-filter-013/",
+      "destination": "/kendari/produk/filter-element-racor-elemen-filter-racor/",
+      "permanent": true
+    },
+    {
+      "source": "/kendari/product.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "spc-filter-013"
+        }
+      ],
+      "destination": "/kendari/produk/filter-element-racor-elemen-filter-racor/",
+      "permanent": true
+    },
+    {
+      "source": "/kendari/produk/filter-element-racor-2040-pm-30-mic-spc-filter-014/",
+      "destination": "/kendari/produk/filter-element-racor-elemen-filter-racor/",
+      "permanent": true
+    },
+    {
+      "source": "/kendari/product.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "spc-filter-014"
+        }
+      ],
+      "destination": "/kendari/produk/filter-element-racor-elemen-filter-racor/",
+      "permanent": true
+    },
+    {
+      "source": "/kendari/produk/fuel-filter-donaldson-j86-20212-spc-filter-015/",
+      "destination": "/kendari/produk/fuel-filter-donaldson-filter-solar-donaldson/",
+      "permanent": true
+    },
+    {
+      "source": "/kendari/product.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "spc-filter-015"
+        }
+      ],
+      "destination": "/kendari/produk/fuel-filter-donaldson-filter-solar-donaldson/",
+      "permanent": true
+    },
+    {
+      "source": "/kendari/produk/fuel-filter-donaldson-j86-21105d-spc-filter-016/",
+      "destination": "/kendari/produk/fuel-filter-donaldson-filter-solar-donaldson/",
+      "permanent": true
+    },
+    {
+      "source": "/kendari/product.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "spc-filter-016"
+        }
+      ],
+      "destination": "/kendari/produk/fuel-filter-donaldson-filter-solar-donaldson/",
+      "permanent": true
+    },
+    {
+      "source": "/kendari/produk/fuel-filter-donaldson-j86-21202-spc-filter-017/",
+      "destination": "/kendari/produk/fuel-filter-donaldson-filter-solar-donaldson/",
+      "permanent": true
+    },
+    {
+      "source": "/kendari/product.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "spc-filter-017"
+        }
+      ],
+      "destination": "/kendari/produk/fuel-filter-donaldson-filter-solar-donaldson/",
+      "permanent": true
+    },
+    {
+      "source": "/kendari/produk/fuel-filter-donaldson-j86-21311-spc-filter-018/",
+      "destination": "/kendari/produk/fuel-filter-donaldson-filter-solar-donaldson/",
+      "permanent": true
+    },
+    {
+      "source": "/kendari/product.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "spc-filter-018"
+        }
+      ],
+      "destination": "/kendari/produk/fuel-filter-donaldson-filter-solar-donaldson/",
+      "permanent": true
+    },
+    {
+      "source": "/kendari/produk/fuel-filter-donaldson-p55-0248-spc-filter-019/",
+      "destination": "/kendari/produk/fuel-filter-donaldson-filter-solar-donaldson/",
+      "permanent": true
+    },
+    {
+      "source": "/kendari/product.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "spc-filter-019"
+        }
+      ],
+      "destination": "/kendari/produk/fuel-filter-donaldson-filter-solar-donaldson/",
+      "permanent": true
+    },
+    {
+      "source": "/kendari/produk/fuel-filter-donaldson-p55-0587-spc-filter-020/",
+      "destination": "/kendari/produk/fuel-filter-donaldson-filter-solar-donaldson/",
+      "permanent": true
+    },
+    {
+      "source": "/kendari/product.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "spc-filter-020"
+        }
+      ],
+      "destination": "/kendari/produk/fuel-filter-donaldson-filter-solar-donaldson/",
+      "permanent": true
+    },
+    {
+      "source": "/kendari/produk/fuel-filter-donaldson-p55-1329-spc-filter-021/",
+      "destination": "/kendari/produk/fuel-filter-donaldson-filter-solar-donaldson/",
+      "permanent": true
+    },
+    {
+      "source": "/kendari/product.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "spc-filter-021"
+        }
+      ],
+      "destination": "/kendari/produk/fuel-filter-donaldson-filter-solar-donaldson/",
+      "permanent": true
+    },
+    {
+      "source": "/kendari/produk/fuel-filter-donaldson-p55-2010pm-spc-filter-022/",
+      "destination": "/kendari/produk/fuel-filter-donaldson-filter-solar-donaldson/",
+      "permanent": true
+    },
+    {
+      "source": "/kendari/product.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "spc-filter-022"
+        }
+      ],
+      "destination": "/kendari/produk/fuel-filter-donaldson-filter-solar-donaldson/",
+      "permanent": true
+    },
+    {
+      "source": "/kendari/produk/fuel-filter-donaldson-p55-3004-spc-filter-023/",
+      "destination": "/kendari/produk/fuel-filter-donaldson-filter-solar-donaldson/",
+      "permanent": true
+    },
+    {
+      "source": "/kendari/product.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "spc-filter-023"
+        }
+      ],
+      "destination": "/kendari/produk/fuel-filter-donaldson-filter-solar-donaldson/",
+      "permanent": true
+    },
+    {
+      "source": "/kendari/produk/fuel-filter-donaldson-p55-5823-spc-filter-024/",
+      "destination": "/kendari/produk/fuel-filter-donaldson-filter-solar-donaldson/",
+      "permanent": true
+    },
+    {
+      "source": "/kendari/product.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "spc-filter-024"
+        }
+      ],
+      "destination": "/kendari/produk/fuel-filter-donaldson-filter-solar-donaldson/",
+      "permanent": true
+    },
+    {
+      "source": "/kendari/produk/fuel-filter-donaldson-p55-7440-spc-filter-025/",
+      "destination": "/kendari/produk/fuel-filter-donaldson-filter-solar-donaldson/",
+      "permanent": true
+    },
+    {
+      "source": "/kendari/product.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "spc-filter-025"
+        }
+      ],
+      "destination": "/kendari/produk/fuel-filter-donaldson-filter-solar-donaldson/",
+      "permanent": true
+    },
+    {
+      "source": "/kendari/produk/fuel-filter-donaldson-p82-9333-spc-filter-026/",
+      "destination": "/kendari/produk/fuel-filter-donaldson-filter-solar-donaldson/",
+      "permanent": true
+    },
+    {
+      "source": "/kendari/product.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "spc-filter-026"
+        }
+      ],
+      "destination": "/kendari/produk/fuel-filter-donaldson-filter-solar-donaldson/",
+      "permanent": true
+    },
+    {
+      "source": "/kendari/produk/fuel-filter-fleetguard-fs19624-spc-filter-027/",
+      "destination": "/kendari/produk/fuel-filter-fleetguard-filter-bahan-bakar-fleetguard/",
+      "permanent": true
+    },
+    {
+      "source": "/kendari/product.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "spc-filter-027"
+        }
+      ],
+      "destination": "/kendari/produk/fuel-filter-fleetguard-filter-bahan-bakar-fleetguard/",
+      "permanent": true
+    },
+    {
+      "source": "/kendari/produk/fuel-filter-fleetguard-fs20019-spc-filter-028/",
+      "destination": "/kendari/produk/fuel-filter-fleetguard-filter-bahan-bakar-fleetguard/",
+      "permanent": true
+    },
+    {
+      "source": "/kendari/product.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "spc-filter-028"
+        }
+      ],
+      "destination": "/kendari/produk/fuel-filter-fleetguard-filter-bahan-bakar-fleetguard/",
+      "permanent": true
+    },
+    {
+      "source": "/kendari/produk/fuel-filter-fleetguard-me-s00031285-plus-02-spc-filter-029/",
+      "destination": "/kendari/produk/fuel-filter-fleetguard-filter-bahan-bakar-fleetguard/",
+      "permanent": true
+    },
+    {
+      "source": "/kendari/product.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "spc-filter-029"
+        }
+      ],
+      "destination": "/kendari/produk/fuel-filter-fleetguard-filter-bahan-bakar-fleetguard/",
+      "permanent": true
+    },
+    {
+      "source": "/kendari/produk/fuel-filter-jimco-jfc-16001-spc-filter-030/",
+      "destination": "/kendari/produk/fuel-filter-jimco-filter-solar-jimco/",
+      "permanent": true
+    },
+    {
+      "source": "/kendari/product.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "spc-filter-030"
+        }
+      ],
+      "destination": "/kendari/produk/fuel-filter-jimco-filter-solar-jimco/",
+      "permanent": true
+    },
+    {
+      "source": "/kendari/produk/fuel-filter-jimco-jfc-21000-spc-filter-031/",
+      "destination": "/kendari/produk/fuel-filter-jimco-filter-solar-jimco/",
+      "permanent": true
+    },
+    {
+      "source": "/kendari/product.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "spc-filter-031"
+        }
+      ],
+      "destination": "/kendari/produk/fuel-filter-jimco-filter-solar-jimco/",
+      "permanent": true
+    },
+    {
+      "source": "/kendari/produk/fuel-filter-jimco-jfc-88030-spc-filter-032/",
+      "destination": "/kendari/produk/fuel-filter-jimco-filter-solar-jimco/",
+      "permanent": true
+    },
+    {
+      "source": "/kendari/product.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "spc-filter-032"
+        }
+      ],
+      "destination": "/kendari/produk/fuel-filter-jimco-filter-solar-jimco/",
+      "permanent": true
+    },
+    {
+      "source": "/kendari/produk/fuel-filter-jimco-jfc-88036-spc-filter-033/",
+      "destination": "/kendari/produk/fuel-filter-jimco-filter-solar-jimco/",
+      "permanent": true
+    },
+    {
+      "source": "/kendari/product.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "spc-filter-033"
+        }
+      ],
+      "destination": "/kendari/produk/fuel-filter-jimco-filter-solar-jimco/",
+      "permanent": true
+    },
+    {
+      "source": "/kendari/produk/fuel-filter-kwk-cx-0710b4-spc-filter-034/",
+      "destination": "/kendari/produk/fuel-filter-kwk-filter-bahan-bakar-kwk/",
+      "permanent": true
+    },
+    {
+      "source": "/kendari/product.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "spc-filter-034"
+        }
+      ],
+      "destination": "/kendari/produk/fuel-filter-kwk-filter-bahan-bakar-kwk/",
+      "permanent": true
+    },
+    {
+      "source": "/kendari/produk/fuel-filter-sakura-f-1004-spc-filter-035/",
+      "destination": "/kendari/produk/fuel-filter-sakura-filter-solar-sakura/",
+      "permanent": true
+    },
+    {
+      "source": "/kendari/product.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "spc-filter-035"
+        }
+      ],
+      "destination": "/kendari/produk/fuel-filter-sakura-filter-solar-sakura/",
+      "permanent": true
+    },
+    {
+      "source": "/kendari/produk/fuel-filter-sakura-f-1004-spc-filter-036/",
+      "destination": "/kendari/produk/fuel-filter-sakura-filter-solar-sakura/",
+      "permanent": true
+    },
+    {
+      "source": "/kendari/product.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "spc-filter-036"
+        }
+      ],
+      "destination": "/kendari/produk/fuel-filter-sakura-filter-solar-sakura/",
+      "permanent": true
+    },
+    {
+      "source": "/kendari/produk/fuel-filter-sakura-f-5701-spc-filter-037/",
+      "destination": "/kendari/produk/fuel-filter-sakura-filter-solar-sakura/",
+      "permanent": true
+    },
+    {
+      "source": "/kendari/product.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "spc-filter-037"
+        }
+      ],
+      "destination": "/kendari/produk/fuel-filter-sakura-filter-solar-sakura/",
+      "permanent": true
+    },
+    {
+      "source": "/kendari/produk/fuel-filter-sakura-fc-1004-spc-filter-038/",
+      "destination": "/kendari/produk/fuel-filter-sakura-filter-solar-sakura/",
+      "permanent": true
+    },
+    {
+      "source": "/kendari/product.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "spc-filter-038"
+        }
+      ],
+      "destination": "/kendari/produk/fuel-filter-sakura-filter-solar-sakura/",
+      "permanent": true
+    },
+    {
+      "source": "/kendari/produk/fuel-filter-sakura-fc-1022-spc-filter-039/",
+      "destination": "/kendari/produk/fuel-filter-sakura-filter-solar-sakura/",
+      "permanent": true
+    },
+    {
+      "source": "/kendari/product.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "spc-filter-039"
+        }
+      ],
+      "destination": "/kendari/produk/fuel-filter-sakura-filter-solar-sakura/",
+      "permanent": true
+    },
+    {
+      "source": "/kendari/produk/fuel-filter-sakura-fc-29080-spc-filter-040/",
+      "destination": "/kendari/produk/fuel-filter-sakura-filter-solar-sakura/",
+      "permanent": true
+    },
+    {
+      "source": "/kendari/product.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "spc-filter-040"
+        }
+      ],
+      "destination": "/kendari/produk/fuel-filter-sakura-filter-solar-sakura/",
+      "permanent": true
+    },
+    {
+      "source": "/kendari/produk/fuel-filter-sakura-fc-5716-spc-filter-041/",
+      "destination": "/kendari/produk/fuel-filter-sakura-filter-solar-sakura/",
+      "permanent": true
+    },
+    {
+      "source": "/kendari/product.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "spc-filter-041"
+        }
+      ],
+      "destination": "/kendari/produk/fuel-filter-sakura-filter-solar-sakura/",
+      "permanent": true
+    },
+    {
+      "source": "/kendari/produk/fuel-filter-sakura-fc6203-spc-filter-042/",
+      "destination": "/kendari/produk/fuel-filter-sakura-filter-solar-sakura/",
+      "permanent": true
+    },
+    {
+      "source": "/kendari/product.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "spc-filter-042"
+        }
+      ],
+      "destination": "/kendari/produk/fuel-filter-sakura-filter-solar-sakura/",
+      "permanent": true
+    },
+    {
+      "source": "/kendari/produk/fuel-filter-sure-sfr1212fw-spc-filter-043/",
+      "destination": "/kendari/produk/fuel-filter-sure-filter-bahan-bakar-sure/",
+      "permanent": true
+    },
+    {
+      "source": "/kendari/product.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "spc-filter-043"
+        }
+      ],
+      "destination": "/kendari/produk/fuel-filter-sure-filter-bahan-bakar-sure/",
+      "permanent": true
+    },
+    {
+      "source": "/kendari/produk/fuel-filter-weichai-1000422384-1000816697-spc-filter-044/",
+      "destination": "/kendari/produk/fuel-filter-weichai-filter-solar-weichai/",
+      "permanent": true
+    },
+    {
+      "source": "/kendari/product.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "spc-filter-044"
+        }
+      ],
+      "destination": "/kendari/produk/fuel-filter-weichai-filter-solar-weichai/",
+      "permanent": true
+    },
+    {
+      "source": "/kendari/produk/fuel-filter-weichai-1000422384-612600080934-spc-filter-045/",
+      "destination": "/kendari/produk/fuel-filter-weichai-filter-solar-weichai/",
+      "permanent": true
+    },
+    {
+      "source": "/kendari/product.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "spc-filter-045"
+        }
+      ],
+      "destination": "/kendari/produk/fuel-filter-weichai-filter-solar-weichai/",
+      "permanent": true
+    },
+    {
+      "source": "/kendari/produk/fuel-filter-weichai-1000622860-spc-filter-046/",
+      "destination": "/kendari/produk/fuel-filter-weichai-filter-solar-weichai/",
+      "permanent": true
+    },
+    {
+      "source": "/kendari/product.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "spc-filter-046"
+        }
+      ],
+      "destination": "/kendari/produk/fuel-filter-weichai-filter-solar-weichai/",
+      "permanent": true
+    },
+    {
+      "source": "/kendari/produk/fuel-filter-weichai-1000700908-spc-filter-047/",
+      "destination": "/kendari/produk/fuel-filter-weichai-filter-solar-weichai/",
+      "permanent": true
+    },
+    {
+      "source": "/kendari/product.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "spc-filter-047"
+        }
+      ],
+      "destination": "/kendari/produk/fuel-filter-weichai-filter-solar-weichai/",
+      "permanent": true
+    },
+    {
+      "source": "/kendari/produk/fuel-filter-weichai-1000700909-spc-filter-048/",
+      "destination": "/kendari/produk/fuel-filter-weichai-filter-solar-weichai/",
+      "permanent": true
+    },
+    {
+      "source": "/kendari/product.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "spc-filter-048"
+        }
+      ],
+      "destination": "/kendari/produk/fuel-filter-weichai-filter-solar-weichai/",
+      "permanent": true
+    },
+    {
+      "source": "/kendari/produk/fuel-filter-weichai-1001959132-620hp-spc-filter-049/",
+      "destination": "/kendari/produk/fuel-filter-weichai-filter-solar-weichai/",
+      "permanent": true
+    },
+    {
+      "source": "/kendari/product.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "spc-filter-049"
+        }
+      ],
+      "destination": "/kendari/produk/fuel-filter-weichai-filter-solar-weichai/",
+      "permanent": true
+    },
+    {
+      "source": "/kendari/produk/fuel-filter-weichai-1002826713-spc-filter-050/",
+      "destination": "/kendari/produk/fuel-filter-weichai-filter-solar-weichai/",
+      "permanent": true
+    },
+    {
+      "source": "/kendari/product.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "spc-filter-050"
+        }
+      ],
+      "destination": "/kendari/produk/fuel-filter-weichai-filter-solar-weichai/",
+      "permanent": true
+    },
+    {
+      "source": "/kendari/produk/fuel-filter-weichai-13020488-spc-filter-051/",
+      "destination": "/kendari/produk/fuel-filter-weichai-filter-solar-weichai/",
+      "permanent": true
+    },
+    {
+      "source": "/kendari/product.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "spc-filter-051"
+        }
+      ],
+      "destination": "/kendari/produk/fuel-filter-weichai-filter-solar-weichai/",
+      "permanent": true
+    },
+    {
+      "source": "/kendari/produk/fuel-filter-weichai-13022658-spc-filter-052/",
+      "destination": "/kendari/produk/fuel-filter-weichai-filter-solar-weichai/",
+      "permanent": true
+    },
+    {
+      "source": "/kendari/product.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "spc-filter-052"
+        }
+      ],
+      "destination": "/kendari/produk/fuel-filter-weichai-filter-solar-weichai/",
+      "permanent": true
+    },
+    {
+      "source": "/kendari/produk/fuel-filter-weichai-612600080934-spc-filter-053/",
+      "destination": "/kendari/produk/fuel-filter-weichai-filter-solar-weichai/",
+      "permanent": true
+    },
+    {
+      "source": "/kendari/product.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "spc-filter-053"
+        }
+      ],
+      "destination": "/kendari/produk/fuel-filter-weichai-filter-solar-weichai/",
+      "permanent": true
+    },
+    {
+      "source": "/kendari/produk/fuel-filter-donaldson-p55-4620-spc-filter-054/",
+      "destination": "/kendari/produk/fuel-filter-donaldson-filter-solar-donaldson/",
+      "permanent": true
+    },
+    {
+      "source": "/kendari/product.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "spc-filter-054"
+        }
+      ],
+      "destination": "/kendari/produk/fuel-filter-donaldson-filter-solar-donaldson/",
+      "permanent": true
+    },
+    {
+      "source": "/kendari/produk/fuel-filter-sakura-fc-6024-spc-filter-055/",
+      "destination": "/kendari/produk/fuel-filter-sakura-filter-solar-sakura/",
+      "permanent": true
+    },
+    {
+      "source": "/kendari/product.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "spc-filter-055"
+        }
+      ],
+      "destination": "/kendari/produk/fuel-filter-sakura-filter-solar-sakura/",
+      "permanent": true
+    },
+    {
+      "source": "/kendari/produk/hydraulic-filter-sakura-hc-5801-spc-filter-056/",
+      "destination": "/kendari/produk/hydraulic-filter-sakura-filter-hidrolik-sakura/",
+      "permanent": true
+    },
+    {
+      "source": "/kendari/product.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "spc-filter-056"
+        }
+      ],
+      "destination": "/kendari/produk/hydraulic-filter-sakura-filter-hidrolik-sakura/",
+      "permanent": true
+    },
+    {
+      "source": "/kendari/produk/oil-filter-sakura-c-1003-spc-filter-057/",
+      "destination": "/kendari/produk/oil-filter-sakura-filter-oli-sakura/",
+      "permanent": true
+    },
+    {
+      "source": "/kendari/product.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "spc-filter-057"
+        }
+      ],
+      "destination": "/kendari/produk/oil-filter-sakura-filter-oli-sakura/",
+      "permanent": true
+    },
+    {
+      "source": "/kendari/produk/oil-filter-sakura-c-1005-spc-filter-058/",
+      "destination": "/kendari/produk/oil-filter-sakura-filter-oli-sakura/",
+      "permanent": true
+    },
+    {
+      "source": "/kendari/product.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "spc-filter-058"
+        }
+      ],
+      "destination": "/kendari/produk/oil-filter-sakura-filter-oli-sakura/",
+      "permanent": true
+    },
+    {
+      "source": "/kendari/produk/oil-filter-sakura-c-6204-spc-filter-059/",
+      "destination": "/kendari/produk/oil-filter-sakura-filter-oli-sakura/",
+      "permanent": true
+    },
+    {
+      "source": "/kendari/product.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "spc-filter-059"
+        }
+      ],
+      "destination": "/kendari/produk/oil-filter-sakura-filter-oli-sakura/",
+      "permanent": true
+    },
+    {
+      "source": "/kendari/produk/oil-filter-weichai-1000736513-spc-filter-060/",
+      "destination": "/kendari/produk/oil-filter-weichai-filter-oli-weichai/",
+      "permanent": true
+    },
+    {
+      "source": "/kendari/product.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "spc-filter-060"
+        }
+      ],
+      "destination": "/kendari/produk/oil-filter-weichai-filter-oli-weichai/",
+      "permanent": true
+    },
+    {
+      "source": "/kendari/produk/oil-filter-weichai-1000736512-w4-6-deutz-226b-spc-filter-061/",
+      "destination": "/kendari/produk/oil-filter-weichai-filter-oli-weichai/",
+      "permanent": true
+    },
+    {
+      "source": "/kendari/product.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "spc-filter-061"
+        }
+      ],
+      "destination": "/kendari/produk/oil-filter-weichai-filter-oli-weichai/",
+      "permanent": true
+    },
+    {
+      "source": "/kendari/produk/oil-filter-weichai-wp2-3-2-1-1000697807-1001807030a-spc-filter-062/",
+      "destination": "/kendari/produk/oil-filter-weichai-filter-oli-weichai/",
+      "permanent": true
+    },
+    {
+      "source": "/kendari/product.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "spc-filter-062"
+        }
+      ],
+      "destination": "/kendari/produk/oil-filter-weichai-filter-oli-weichai/",
+      "permanent": true
+    },
+    {
+      "source": "/kendari/produk/oil-filter-donaldson-j86-10240-spc-filter-063/",
+      "destination": "/kendari/produk/oil-filter-donaldson-filter-oli-donaldson/",
+      "permanent": true
+    },
+    {
+      "source": "/kendari/product.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "spc-filter-063"
+        }
+      ],
+      "destination": "/kendari/produk/oil-filter-donaldson-filter-oli-donaldson/",
+      "permanent": true
+    },
+    {
+      "source": "/kendari/produk/oil-filter-donaldson-j86-10460-spc-filter-064/",
+      "destination": "/kendari/produk/oil-filter-donaldson-filter-oli-donaldson/",
+      "permanent": true
+    },
+    {
+      "source": "/kendari/product.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "spc-filter-064"
+        }
+      ],
+      "destination": "/kendari/produk/oil-filter-donaldson-filter-oli-donaldson/",
+      "permanent": true
+    },
+    {
+      "source": "/kendari/produk/oil-filter-donaldson-j86-10611-spc-filter-065/",
+      "destination": "/kendari/produk/oil-filter-donaldson-filter-oli-donaldson/",
+      "permanent": true
+    },
+    {
+      "source": "/kendari/product.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "spc-filter-065"
+        }
+      ],
+      "destination": "/kendari/produk/oil-filter-donaldson-filter-oli-donaldson/",
+      "permanent": true
+    },
+    {
+      "source": "/kendari/produk/oil-filter-donaldson-p55-0162-spc-filter-066/",
+      "destination": "/kendari/produk/oil-filter-donaldson-filter-oli-donaldson/",
+      "permanent": true
+    },
+    {
+      "source": "/kendari/product.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "spc-filter-066"
+        }
+      ],
+      "destination": "/kendari/produk/oil-filter-donaldson-filter-oli-donaldson/",
+      "permanent": true
+    },
+    {
+      "source": "/kendari/produk/oil-filter-donaldson-p55-1348-spc-filter-067/",
+      "destination": "/kendari/produk/oil-filter-donaldson-filter-oli-donaldson/",
+      "permanent": true
+    },
+    {
+      "source": "/kendari/product.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "spc-filter-067"
+        }
+      ],
+      "destination": "/kendari/produk/oil-filter-donaldson-filter-oli-donaldson/",
+      "permanent": true
+    },
+    {
+      "source": "/kendari/produk/oil-filter-donaldson-p55-3639-spc-filter-068/",
+      "destination": "/kendari/produk/oil-filter-donaldson-filter-oli-donaldson/",
+      "permanent": true
+    },
+    {
+      "source": "/kendari/product.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "spc-filter-068"
+        }
+      ],
+      "destination": "/kendari/produk/oil-filter-donaldson-filter-oli-donaldson/",
+      "permanent": true
+    },
+    {
+      "source": "/kendari/produk/oil-filter-donaldson-p55-3771-spc-filter-069/",
+      "destination": "/kendari/produk/oil-filter-donaldson-filter-oli-donaldson/",
+      "permanent": true
+    },
+    {
+      "source": "/kendari/product.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "spc-filter-069"
+        }
+      ],
+      "destination": "/kendari/produk/oil-filter-donaldson-filter-oli-donaldson/",
+      "permanent": true
+    },
+    {
+      "source": "/kendari/produk/oil-filter-donaldson-p55-4004-spc-filter-070/",
+      "destination": "/kendari/produk/oil-filter-donaldson-filter-oli-donaldson/",
+      "permanent": true
+    },
+    {
+      "source": "/kendari/product.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "spc-filter-070"
+        }
+      ],
+      "destination": "/kendari/produk/oil-filter-donaldson-filter-oli-donaldson/",
+      "permanent": true
+    },
+    {
+      "source": "/kendari/produk/oil-filter-donaldson-p55-4005-spc-filter-071/",
+      "destination": "/kendari/produk/oil-filter-donaldson-filter-oli-donaldson/",
+      "permanent": true
+    },
+    {
+      "source": "/kendari/product.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "spc-filter-071"
+        }
+      ],
+      "destination": "/kendari/produk/oil-filter-donaldson-filter-oli-donaldson/",
+      "permanent": true
+    },
+    {
+      "source": "/kendari/produk/oil-filter-donaldson-p55-4403-spc-filter-072/",
+      "destination": "/kendari/produk/oil-filter-donaldson-filter-oli-donaldson/",
+      "permanent": true
+    },
+    {
+      "source": "/kendari/product.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "spc-filter-072"
+        }
+      ],
+      "destination": "/kendari/produk/oil-filter-donaldson-filter-oli-donaldson/",
+      "permanent": true
+    },
+    {
+      "source": "/kendari/produk/oil-filter-donaldson-p55-5680-spc-filter-073/",
+      "destination": "/kendari/produk/oil-filter-donaldson-filter-oli-donaldson/",
+      "permanent": true
+    },
+    {
+      "source": "/kendari/product.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "spc-filter-073"
+        }
+      ],
+      "destination": "/kendari/produk/oil-filter-donaldson-filter-oli-donaldson/",
+      "permanent": true
+    },
+    {
+      "source": "/kendari/produk/oil-filter-donaldson-p55-6007-spc-filter-074/",
+      "destination": "/kendari/produk/oil-filter-donaldson-filter-oli-donaldson/",
+      "permanent": true
+    },
+    {
+      "source": "/kendari/product.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "spc-filter-074"
+        }
+      ],
+      "destination": "/kendari/produk/oil-filter-donaldson-filter-oli-donaldson/",
+      "permanent": true
+    },
+    {
+      "source": "/kendari/produk/oil-filter-donaldson-p55-8616-spc-filter-075/",
+      "destination": "/kendari/produk/oil-filter-donaldson-filter-oli-donaldson/",
+      "permanent": true
+    },
+    {
+      "source": "/kendari/product.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "spc-filter-075"
+        }
+      ],
+      "destination": "/kendari/produk/oil-filter-donaldson-filter-oli-donaldson/",
+      "permanent": true
+    },
+    {
+      "source": "/kendari/produk/oil-filter-donaldson-p82-7653-spc-filter-076/",
+      "destination": "/kendari/produk/oil-filter-donaldson-filter-oli-donaldson/",
+      "permanent": true
+    },
+    {
+      "source": "/kendari/product.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "spc-filter-076"
+        }
+      ],
+      "destination": "/kendari/produk/oil-filter-donaldson-filter-oli-donaldson/",
+      "permanent": true
+    },
+    {
+      "source": "/kendari/produk/oil-filter-fleetguard-lf670-spc-filter-077/",
+      "destination": "/kendari/produk/oil-filter-fleetguard-filter-oli-fleetguard/",
+      "permanent": true
+    },
+    {
+      "source": "/kendari/product.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "spc-filter-077"
+        }
+      ],
+      "destination": "/kendari/produk/oil-filter-fleetguard-filter-oli-fleetguard/",
+      "permanent": true
+    },
+    {
+      "source": "/kendari/produk/oil-filter-fleetguard-lf777-spc-filter-078/",
+      "destination": "/kendari/produk/oil-filter-fleetguard-filter-oli-fleetguard/",
+      "permanent": true
+    },
+    {
+      "source": "/kendari/product.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "spc-filter-078"
+        }
+      ],
+      "destination": "/kendari/produk/oil-filter-fleetguard-filter-oli-fleetguard/",
+      "permanent": true
+    },
+    {
+      "source": "/kendari/produk/oil-filter-jimco-joc-11001-spc-filter-079/",
+      "destination": "/kendari/produk/oil-filter-jimco-filter-oli-jimco/",
+      "permanent": true
+    },
+    {
+      "source": "/kendari/product.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "spc-filter-079"
+        }
+      ],
+      "destination": "/kendari/produk/oil-filter-jimco-filter-oli-jimco/",
+      "permanent": true
+    },
+    {
+      "source": "/kendari/produk/oil-filter-jimco-joc-13000-spc-filter-080/",
+      "destination": "/kendari/produk/oil-filter-jimco-filter-oli-jimco/",
+      "permanent": true
+    },
+    {
+      "source": "/kendari/product.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "spc-filter-080"
+        }
+      ],
+      "destination": "/kendari/produk/oil-filter-jimco-filter-oli-jimco/",
+      "permanent": true
+    },
+    {
+      "source": "/kendari/produk/oil-filter-jimco-joc-16008-spc-filter-081/",
+      "destination": "/kendari/produk/oil-filter-jimco-filter-oli-jimco/",
+      "permanent": true
+    },
+    {
+      "source": "/kendari/product.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "spc-filter-081"
+        }
+      ],
+      "destination": "/kendari/produk/oil-filter-jimco-filter-oli-jimco/",
+      "permanent": true
+    },
+    {
+      "source": "/kendari/produk/oil-filter-jimco-joc-88018-spc-filter-082/",
+      "destination": "/kendari/produk/oil-filter-jimco-filter-oli-jimco/",
+      "permanent": true
+    },
+    {
+      "source": "/kendari/product.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "spc-filter-082"
+        }
+      ],
+      "destination": "/kendari/produk/oil-filter-jimco-filter-oli-jimco/",
+      "permanent": true
+    },
+    {
+      "source": "/kendari/produk/oil-filter-jimco-joe-88004-1-spc-filter-083/",
+      "destination": "/kendari/produk/oil-filter-jimco-filter-oli-jimco/",
+      "permanent": true
+    },
+    {
+      "source": "/kendari/product.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "spc-filter-083"
+        }
+      ],
+      "destination": "/kendari/produk/oil-filter-jimco-filter-oli-jimco/",
+      "permanent": true
+    },
+    {
+      "source": "/kendari/produk/oil-filter-kwk-jx1008l-spc-filter-084/",
+      "destination": "/kendari/produk/oil-filter-kwk-filter-oli-kwk/",
+      "permanent": true
+    },
+    {
+      "source": "/kendari/product.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "spc-filter-084"
+        }
+      ],
+      "destination": "/kendari/produk/oil-filter-kwk-filter-oli-kwk/",
+      "permanent": true
+    },
+    {
+      "source": "/kendari/produk/oil-filter-sakura-c-1002-spc-filter-085/",
+      "destination": "/kendari/produk/oil-filter-sakura-filter-oli-sakura/",
+      "permanent": true
+    },
+    {
+      "source": "/kendari/product.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "spc-filter-085"
+        }
+      ],
+      "destination": "/kendari/produk/oil-filter-sakura-filter-oli-sakura/",
+      "permanent": true
+    },
+    {
+      "source": "/kendari/produk/oil-filter-sakura-c-1004-spc-filter-086/",
+      "destination": "/kendari/produk/oil-filter-sakura-filter-oli-sakura/",
+      "permanent": true
+    },
+    {
+      "source": "/kendari/product.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "spc-filter-086"
+        }
+      ],
+      "destination": "/kendari/produk/oil-filter-sakura-filter-oli-sakura/",
+      "permanent": true
+    },
+    {
+      "source": "/kendari/produk/oil-filter-sakura-c-1006-spc-filter-087/",
+      "destination": "/kendari/produk/oil-filter-sakura-filter-oli-sakura/",
+      "permanent": true
+    },
+    {
+      "source": "/kendari/product.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "spc-filter-087"
+        }
+      ],
+      "destination": "/kendari/produk/oil-filter-sakura-filter-oli-sakura/",
+      "permanent": true
+    },
+    {
+      "source": "/kendari/produk/oil-filter-sakura-c-1007-spc-filter-088/",
+      "destination": "/kendari/produk/oil-filter-sakura-filter-oli-sakura/",
+      "permanent": true
+    },
+    {
+      "source": "/kendari/product.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "spc-filter-088"
+        }
+      ],
+      "destination": "/kendari/produk/oil-filter-sakura-filter-oli-sakura/",
+      "permanent": true
+    },
+    {
+      "source": "/kendari/produk/oil-filter-sakura-c-1011-spc-filter-089/",
+      "destination": "/kendari/produk/oil-filter-sakura-filter-oli-sakura/",
+      "permanent": true
+    },
+    {
+      "source": "/kendari/product.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "spc-filter-089"
+        }
+      ],
+      "destination": "/kendari/produk/oil-filter-sakura-filter-oli-sakura/",
+      "permanent": true
+    },
+    {
+      "source": "/kendari/produk/oil-filter-sakura-c-1012-spc-filter-090/",
+      "destination": "/kendari/produk/oil-filter-sakura-filter-oli-sakura/",
+      "permanent": true
+    },
+    {
+      "source": "/kendari/product.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "spc-filter-090"
+        }
+      ],
+      "destination": "/kendari/produk/oil-filter-sakura-filter-oli-sakura/",
+      "permanent": true
+    },
+    {
+      "source": "/kendari/produk/oil-filter-sakura-c-1208-spc-filter-091/",
+      "destination": "/kendari/produk/oil-filter-sakura-filter-oli-sakura/",
+      "permanent": true
+    },
+    {
+      "source": "/kendari/product.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "spc-filter-091"
+        }
+      ],
+      "destination": "/kendari/produk/oil-filter-sakura-filter-oli-sakura/",
+      "permanent": true
+    },
+    {
+      "source": "/kendari/produk/oil-filter-sakura-c-5704-spc-filter-092/",
+      "destination": "/kendari/produk/oil-filter-sakura-filter-oli-sakura/",
+      "permanent": true
+    },
+    {
+      "source": "/kendari/product.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "spc-filter-092"
+        }
+      ],
+      "destination": "/kendari/produk/oil-filter-sakura-filter-oli-sakura/",
+      "permanent": true
+    },
+    {
+      "source": "/kendari/produk/oil-filter-sakura-c-6601-spc-filter-093/",
+      "destination": "/kendari/produk/oil-filter-sakura-filter-oli-sakura/",
+      "permanent": true
+    },
+    {
+      "source": "/kendari/product.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "spc-filter-093"
+        }
+      ],
+      "destination": "/kendari/produk/oil-filter-sakura-filter-oli-sakura/",
+      "permanent": true
+    },
+    {
+      "source": "/kendari/produk/oil-filter-sakura-c1305-spc-filter-094/",
+      "destination": "/kendari/produk/oil-filter-sakura-filter-oli-sakura/",
+      "permanent": true
+    },
+    {
+      "source": "/kendari/product.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "spc-filter-094"
+        }
+      ],
+      "destination": "/kendari/produk/oil-filter-sakura-filter-oli-sakura/",
+      "permanent": true
+    },
+    {
+      "source": "/kendari/produk/oil-filter-sakura-o-1006-spc-filter-095/",
+      "destination": "/kendari/produk/oil-filter-sakura-filter-oli-sakura/",
+      "permanent": true
+    },
+    {
+      "source": "/kendari/product.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "spc-filter-095"
+        }
+      ],
+      "destination": "/kendari/produk/oil-filter-sakura-filter-oli-sakura/",
+      "permanent": true
+    },
+    {
+      "source": "/kendari/produk/oil-filter-weichai-1001807030a-spc-filter-096/",
+      "destination": "/kendari/produk/oil-filter-weichai-filter-oli-weichai/",
+      "permanent": true
+    },
+    {
+      "source": "/kendari/product.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "spc-filter-096"
+        }
+      ],
+      "destination": "/kendari/produk/oil-filter-weichai-filter-oli-weichai/",
+      "permanent": true
+    },
+    {
+      "source": "/kendari/produk/oil-filter-donaldson-p55-0520-spc-filter-097/",
+      "destination": "/kendari/produk/oil-filter-donaldson-filter-oli-donaldson/",
+      "permanent": true
+    },
+    {
+      "source": "/kendari/product.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "spc-filter-097"
+        }
+      ],
+      "destination": "/kendari/produk/oil-filter-donaldson-filter-oli-donaldson/",
+      "permanent": true
+    },
+    {
+      "source": "/kendari/produk/oil-filter-sakura-0-1304-spc-filter-098/",
+      "destination": "/kendari/produk/oil-filter-sakura-filter-oli-sakura/",
+      "permanent": true
+    },
+    {
+      "source": "/kendari/product.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "spc-filter-098"
+        }
+      ],
+      "destination": "/kendari/produk/oil-filter-sakura-filter-oli-sakura/",
+      "permanent": true
+    },
+    {
+      "source": "/kendari/produk/oil-filter-weichai-1001807030-spc-filter-099/",
+      "destination": "/kendari/produk/oil-filter-weichai-filter-oli-weichai/",
+      "permanent": true
+    },
+    {
+      "source": "/kendari/product.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "spc-filter-099"
+        }
+      ],
+      "destination": "/kendari/produk/oil-filter-weichai-filter-oli-weichai/",
+      "permanent": true
+    },
+    {
+      "source": "/kendari/produk/oil-filter-sakura-c-10610-spc-filter-100/",
+      "destination": "/kendari/produk/oil-filter-sakura-filter-oli-sakura/",
+      "permanent": true
+    },
+    {
+      "source": "/kendari/product.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "spc-filter-100"
+        }
+      ],
+      "destination": "/kendari/produk/oil-filter-sakura-filter-oli-sakura/",
+      "permanent": true
+    },
+    {
+      "source": "/kendari/produk/fuel-filter-donaldson-p50-5961-f03-2242-spc-filter-101/",
+      "destination": "/kendari/produk/fuel-filter-donaldson-filter-solar-donaldson/",
+      "permanent": true
+    },
+    {
+      "source": "/kendari/product.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "spc-filter-101"
+        }
+      ],
+      "destination": "/kendari/produk/fuel-filter-donaldson-filter-solar-donaldson/",
+      "permanent": true
+    }
+  ]
+}
