@@ -108,13 +108,46 @@
 <script src="js/components.js?v=1.4.0"></script>
 <script src="js/main.js?v=1.4.0"></script>
 <script>
+function selectedDetailSpecification() {
+  const select = document.getElementById('productSpecification');
+  return select ? select.value.trim() : '';
+}
 function addFromDetail() {
   const wrapper = document.getElementById('addToCartWrapper');
   const quantity = document.getElementById('detailQty');
   if (!wrapper || typeof addToCart !== 'function') return;
+  const specification = selectedDetailSpecification();
+  const select = document.getElementById('productSpecification');
+  if (select && !specification) {
+    select.setCustomValidity('Please select a specification / variant.');
+    select.reportValidity();
+    select.addEventListener('change', () => select.setCustomValidity(''), { once: true });
+    select.focus();
+    return;
+  }
+  wrapper.dataset.specification = specification;
   const parsed = Math.max(1, Math.min(999, parseInt(quantity?.value || '1', 10) || 1));
   wrapper.dataset.qty = String(parsed);
   addToCart(wrapper);
+}
+function contactFromDetail() {
+  const wrapper = document.getElementById('addToCartWrapper');
+  if (!wrapper || typeof WhatsAppLead === 'undefined') return;
+  const specification = selectedDetailSpecification();
+  const select = document.getElementById('productSpecification');
+  if (select && !specification) {
+    select.setCustomValidity('Please select a specification / variant.');
+    select.reportValidity();
+    select.addEventListener('change', () => select.setCustomValidity(''), { once: true });
+    select.focus();
+    return;
+  }
+  const quantity = Math.max(1, Math.min(999, parseInt(document.getElementById('detailQty')?.value || '1', 10) || 1));
+  const name = wrapper.dataset.name || 'Product';
+  const message = 'Product: ' + name + '\\nProduct ID: ' + wrapper.dataset.id +
+    (specification ? '\\nSpecification / Variant: ' + specification : '') +
+    '\\nQuantity: ' + quantity + '\\nPlease share price and availability.';
+  WhatsAppLead.open({ phone: wrapper.dataset.phone, message, source: 'product-detail' });
 }
 document.addEventListener('langchange', () => {
   const lang = typeof getCurrentLang === 'function' ? getCurrentLang() : 'en';

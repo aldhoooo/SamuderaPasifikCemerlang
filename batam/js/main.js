@@ -27,6 +27,7 @@ const cart = {
     msg += 'Hello! I would like to inquire about the following products:\n\n';
     this.items.forEach((item, i) => {
       msg += `${i+1}. *${item.name}*\n   Qty: ${item.qty}\n`;
+      if (item.specification) msg += `   Specification / Variant: ${item.specification}\n`;
       if (item.price !== 'POA') msg += `   Unit Price: IDR ${parseFloat(item.price).toFixed(2)}\n   Subtotal: IDR ${(parseFloat(item.price)*item.qty).toFixed(2)}\n`;
       else msg += `   Price: Price on Application\n`;
       msg += '\n';
@@ -81,6 +82,7 @@ const CartUI = {
         <div class="cart-item-img">${item.emoji||'📦'}</div>
         <div class="cart-item-info">
           <div class="cart-item-name">${item.name}</div>
+          ${item.specification ? '<div class="cart-item-spec">Specification: ' + item.specification + '</div>' : ''}
           ${pDisplay}
           <div class="cart-item-qty">
             <button class="qty-btn" onclick="cart.updateQty('${item.id}',-1)">−</button>
@@ -225,11 +227,12 @@ function showToast(msg, type = 'success') {
 function addToCart(el) {
   const card = el.closest ? el.closest('[data-id]') : el;
   const product = {
-    id:    card.dataset.id,
+    id:    card.dataset.id + (card.dataset.specification ? '::' + card.dataset.specification : ''),
     name:  card.dataset.name,
     price: card.dataset.price,
     emoji: card.dataset.emoji || '📦',
     qty:   parseInt(card.dataset.qty || '1'),
+    specification: card.dataset.specification || '',
   };
   cart.add(product);
 
